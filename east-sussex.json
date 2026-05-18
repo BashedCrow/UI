@@ -1,0 +1,1301 @@
+{
+  "county": {
+    "id": "east-sussex",
+    "name": "East Sussex",
+    "icon": "\u269c",
+    "color": "#8b5e10"
+  },
+  "sites": [
+    {
+      "id": "lewes-castle",
+      "name": "Lewes Castle",
+      "era": "Norman, built 1069 AD",
+      "badge": "\ud83c\udff0",
+      "location": "Lewes, East Sussex",
+      "lat": 50.8742,
+      "lng": -0.0024,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Lewes_Castle_barbican.jpg/640px-Lewes_Castle_barbican.jpg",
+      "tagline": "One of only two castles in England with two mottes. A rarity hiding in plain sight.",
+      "description": "Lewes Castle was built by William de Warenne shortly after the Norman Conquest. One of only two castles in England with two mottes, it witnessed the pivotal Battle of Lewes in 1264 which forced the first steps towards parliamentary democracy.",
+      "keyDates": [
+        {
+          "year": "1069",
+          "event": "William de Warenne begins construction"
+        },
+        {
+          "year": "1264",
+          "event": "Battle of Lewes -- Simon de Montfort defeats Henry III"
+        },
+        {
+          "year": "14th century",
+          "event": "The magnificent Barbican gatehouse is added"
+        }
+      ],
+      "heroFact": "The Battle of Lewes in 1264 forced King Henry III to sign the Mise of Lewes, leading directly to the creation of the first English Parliament.",
+      "fullHistory": "Lewes Castle was founded by William de Warenne, one of William the Conqueror's most trusted companions. Built on two mottes -- an extraordinarily rare feature shared only with Lincoln Castle -- it commanded the valley of the River Ouse.\n\nIn 1264 Simon de Montfort defeated King Henry III at the Battle of Lewes fought just outside the town. The king was captured and forced to sign the Mise of Lewes, laying the groundwork for the first Parliament.\n\nThe castle passed through several aristocratic families after the de Warenne line died out in 1347. Today it is managed by the Sussex Archaeological Society.",
+      "directions": {
+        "drive": "Lewes Castle is in the centre of Lewes. Postcode: BN7 1YE.",
+        "train": "Lewes station is a 10-minute walk. Brighton 15 min, London Bridge 70 min.",
+        "bus": "Regular Stagecoach services connect Lewes to Brighton and Eastbourne.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Lewes+Castle,+BN7+1YE",
+          "google": "https://maps.google.com/maps?q=Lewes+Castle+BN7+1YE"
+        }
+      },
+      "openingHours": "Tue-Sun 10am-5:30pm (summer), 10am-4pm (winter)",
+      "fees": "Adults \u00a39 \u00b7 Children \u00a34.50 \u00b7 Family \u00a322",
+      "events": [
+        {
+          "name": "Lewes Bonfire Night Processions",
+          "date": "5 November 2025",
+          "link": "https://www.lewesbonfirecouncil.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "pevensey-castle",
+      "name": "Pevensey Castle",
+      "era": "Roman, built c.290 AD",
+      "badge": "\u2693",
+      "location": "Pevensey, East Sussex",
+      "lat": 50.8189,
+      "lng": 0.3321,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Pevensey_Castle_-_geograph.org.uk_-_1524348.jpg/640px-Pevensey_Castle_-_geograph.org.uk_-_1524348.jpg",
+      "tagline": "Roman walls. Norman towers. 1,700 years of continuous military history on one site.",
+      "description": "Pevensey Castle is one of the most historically layered sites in England. Built as a Roman shore fort around 290 AD, it was later used by the Saxons, then seized by William the Conqueror in 1066 and converted into a Norman castle.",
+      "keyDates": [
+        {
+          "year": "c.290 AD",
+          "event": "Romans build the shore fort of Anderida"
+        },
+        {
+          "year": "491 AD",
+          "event": "Saxon forces massacre the garrison"
+        },
+        {
+          "year": "1066",
+          "event": "William the Conqueror lands nearby and fortifies Pevensey"
+        },
+        {
+          "year": "1940s",
+          "event": "WWII gun emplacements added inside Roman walls"
+        }
+      ],
+      "heroFact": "Pevensey is the only site in Britain where you can stand inside Roman walls, inside a Norman castle, that also contains WWII gun emplacements.",
+      "fullHistory": "Pevensey began as Anderida, one of a series of Roman shore forts. The walls -- up to 4 metres thick -- enclosed nearly 4 hectares.\n\nIn 491 AD Saxon warlords besieged Anderida and slew every inhabitant. The site lay abandoned until 1066, when William landed at Pevensey Bay and immediately built a castle inside the old Roman walls.\n\nDuring World War II, machine gun emplacements were quietly installed within the Roman walls -- a remarkable act of military recycling still visible today.",
+      "directions": {
+        "drive": "Pevensey Castle is in the centre of Pevensey village. Postcode: BN24 5LE.",
+        "train": "Pevensey and Westham station is a 5-minute walk.",
+        "bus": "Stagecoach route 99 connects to Eastbourne and Hastings.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Pevensey+Castle,+BN24+5LE",
+          "google": "https://maps.google.com/maps?q=Pevensey+Castle+BN24+5LE"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (Apr-Sep), 10am-4pm (Oct-Mar)",
+      "fees": "Adults \u00a38 \u00b7 Children \u00a34.80 \u00b7 English Heritage members free",
+      "events": [
+        {
+          "name": "Living History Weekend",
+          "date": "June 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "herstmonceux-castle",
+      "name": "Herstmonceux Castle",
+      "era": "Medieval, built 1441 AD",
+      "badge": "\ud83c\udf39",
+      "location": "Herstmonceux, East Sussex",
+      "lat": 50.8875,
+      "lng": 0.3276,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Herstmonceux_castle_2.jpg/640px-Herstmonceux_castle_2.jpg",
+      "tagline": "One of England's earliest brick buildings. Home to the stars -- literally.",
+      "description": "Herstmonceux Castle was built in 1441, one of the earliest large brick buildings in England. It later became home to the Royal Greenwich Observatory, which relocated here to escape London's light pollution.",
+      "keyDates": [
+        {
+          "year": "1441",
+          "event": "Sir Roger Fiennes builds Herstmonceux in red brick"
+        },
+        {
+          "year": "1948",
+          "event": "The Royal Greenwich Observatory relocates here"
+        },
+        {
+          "year": "1990",
+          "event": "Observatory moves to Canary Islands; Queen's University Canada takes over"
+        }
+      ],
+      "heroFact": "The Royal Greenwich Observatory moved to Herstmonceux to escape London's light pollution. The telescopes that mapped the night sky for decades were housed here.",
+      "fullHistory": "Herstmonceux Castle was built by Sir Roger Fiennes, Treasurer of the Household to Henry VI, in 1441. Using red brick rather than stone, it represented a major innovation in English architecture.\n\nIn 1948 the Royal Greenwich Observatory relocated to Herstmonceux, bringing its telescopes and staff to escape London's growing light pollution. The domes built to house its telescopes are still a distinctive feature of the estate.",
+      "directions": {
+        "drive": "From the A271, follow signs. Postcode: BN27 1RN.",
+        "train": "Nearest station: Pevensey and Westham (6 miles). Taxi recommended.",
+        "bus": "Limited bus service from Hailsham.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Herstmonceux+Castle,+BN27+1RN",
+          "google": "https://maps.google.com/maps?q=Herstmonceux+Castle+BN27+1RN"
+        }
+      },
+      "openingHours": "Gardens: daily Apr-Oct 10am-6pm",
+      "fees": "Gardens: Adults \u00a38 \u00b7 Children \u00a34",
+      "events": [
+        {
+          "name": "Herstmonceux Medieval Festival",
+          "date": "August 2025",
+          "link": "https://www.herstmonceux-castle.com"
+        }
+      ]
+    },
+    {
+      "id": "long-man",
+      "name": "Long Man of Wilmington",
+      "era": "Unknown, Ancient",
+      "badge": "\ud83d\uddff",
+      "location": "Wilmington, East Sussex",
+      "lat": 50.8078,
+      "lng": 0.1905,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Long_Man_of_Wilmington_2016.jpg/640px-Long_Man_of_Wilmington_2016.jpg",
+      "tagline": "72 metres tall. Nobody knows who made him. Or why.",
+      "description": "The Long Man of Wilmington is one of the most mysterious monuments in Britain -- a giant human figure carved into the chalk of the South Downs, holding two long staves. His origins remain completely unknown.",
+      "keyDates": [
+        {
+          "year": "Unknown",
+          "event": "The Long Man is created"
+        },
+        {
+          "year": "1710",
+          "event": "First confirmed historical record in written sources"
+        },
+        {
+          "year": "1874",
+          "event": "Outline reset with 770 white-painted bricks"
+        }
+      ],
+      "heroFact": "Scholars have debated the Long Man's age for over 300 years. The most recent analysis suggests he may be much younger than he looks.",
+      "fullHistory": "The Long Man of Wilmington stands 72 metres tall on the north face of Windover Hill in the South Downs. He holds a staff in each hand and faces directly outward.\n\nHis origins are completely unknown. Theories range from Iron Age to 17th century. The current outline was set in 1874 using 770 white-painted bricks.",
+      "directions": {
+        "drive": "Park in Wilmington village. 15-minute walk. Postcode: BN26 5SW.",
+        "train": "Nearest station: Berwick (2 miles).",
+        "bus": "Bus 125 from Eastbourne to Polegate, then taxi.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Long+Man+of+Wilmington,+BN26+5SW",
+          "google": "https://maps.google.com/maps?q=Long+Man+of+Wilmington"
+        }
+      },
+      "openingHours": "Open access at all times -- free",
+      "fees": "Free",
+      "events": [
+        {
+          "name": "Summer Solstice at the Long Man",
+          "date": "21 June 2025",
+          "link": "https://www.sussexpast.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "old-heathfield",
+      "name": "Old Heathfield and The Half Moon",
+      "era": "Medieval, 1450 AD",
+      "badge": "\ud83c\udf7a",
+      "location": "Heathfield, East Sussex",
+      "lat": 50.9632,
+      "lng": 0.2653,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/The_Half_Moon%2C_Heathfield_%281%29.jpg/640px-The_Half_Moon%2C_Heathfield_%281%29.jpg",
+      "tagline": "A quiet Sussex village. A medieval pub. England's last great rebellion.",
+      "description": "Old Heathfield and the Half Moon pub are connected to Jack Cade's Rebellion of 1450, in which thousands of Kent and Sussex men marched on London to demand reform from Henry VI's corrupt government.",
+      "keyDates": [
+        {
+          "year": "1450",
+          "event": "Jack Cade leads rebellion against Henry VI"
+        },
+        {
+          "year": "1450",
+          "event": "Rebels march on London and capture the city briefly"
+        },
+        {
+          "year": "July 1450",
+          "event": "Cade mortally wounded during his capture"
+        }
+      ],
+      "heroFact": "Jack Cade's rebels actually captured London in 1450. They opened the prisons, executed corrupt ministers on London Bridge, and held the city for days.",
+      "fullHistory": "Old Heathfield is a quiet village in the Wealden hills, connected to one of the most dramatic events of 15th-century England. In 1450, Jack Cade raised a rebellion across Kent and Sussex against the corrupt government of Henry VI.\n\nThe rebels numbered in the thousands and briefly captured London. The rebellion ultimately failed when Cade's forces dispersed. His uprising contributed to the instability that led to the Wars of the Roses.",
+      "directions": {
+        "drive": "Signposted from the B2096 east of Heathfield. Postcode: TN21 9AH.",
+        "train": "Nearest station: Etchingham (4 miles).",
+        "bus": "Limited local bus service from Heathfield.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=The+Half+Moon,+Old+Heathfield,+TN21+9AH",
+          "google": "https://maps.google.com/maps?q=Half+Moon+Old+Heathfield"
+        }
+      },
+      "openingHours": "The Half Moon pub: usual pub hours",
+      "fees": "Free to visit",
+      "events": []
+    },
+    {
+      "id": "battle-abbey",
+      "name": "Battle Abbey",
+      "era": "Norman, built 1070 AD",
+      "badge": "\u271d",
+      "location": "Battle, East Sussex",
+      "lat": 50.9115,
+      "lng": 0.4871,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Battle_Abbey_Gatehouse.jpg/640px-Battle_Abbey_Gatehouse.jpg",
+      "tagline": "Built on the battlefield of 1066. The high altar stood where Harold fell.",
+      "description": "Battle Abbey was built by William the Conqueror as penance for the bloodshed of Hastings. He placed the high altar directly on the spot where King Harold was killed.",
+      "keyDates": [
+        {
+          "year": "14 Oct 1066",
+          "event": "Battle of Hastings fought here. Harold is killed."
+        },
+        {
+          "year": "1070",
+          "event": "William orders the abbey built as penance"
+        },
+        {
+          "year": "1538",
+          "event": "Henry VIII dissolves the abbey"
+        }
+      ],
+      "heroFact": "William was reportedly reluctant to build here as the site had no water supply. The Pope's representative told him to build it anyway -- on that exact spot.",
+      "fullHistory": "The Battle of Hastings on 14 October 1066 lasted most of the day. William ordered an abbey built on the battlefield as penance, with the high altar placed precisely on the spot where Harold fell.\n\nIn 1538 Henry VIII dissolved the monastery. The magnificent gatehouse, sections of the dormitory, and the outline of the great church survive today.",
+      "directions": {
+        "drive": "Battle Abbey is at the top of Battle High Street. Postcode: TN33 0AD.",
+        "train": "Battle station is a 5-minute walk.",
+        "bus": "Stagecoach routes connect Battle to Hastings.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Battle+Abbey,+TN33+0AD",
+          "google": "https://maps.google.com/maps?q=Battle+Abbey+TN33+0AD"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-4pm (Oct-Mar)",
+      "fees": "Adults \u00a313 \u00b7 Children \u00a37.80 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Battle of Hastings Re-enactment",
+          "date": "October 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "newhaven-fort",
+      "name": "Newhaven Fort",
+      "era": "Victorian, 1862-1871 AD",
+      "badge": "\ud83d\udd2d",
+      "location": "Newhaven, East Sussex",
+      "lat": 50.7921,
+      "lng": 0.0563,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Newhaven_Fort_01.jpg/640px-Newhaven_Fort_01.jpg",
+      "tagline": "Built for a French invasion that never came. Used for a war nobody expected.",
+      "description": "Newhaven Fort was built to defend against French invasion. The French never came -- but the fort found its purpose in two world wars, particularly the disastrous Dieppe Raid of 1942.",
+      "keyDates": [
+        {
+          "year": "1862-1871",
+          "event": "Fort constructed to guard against French naval attack"
+        },
+        {
+          "year": "1914-1918",
+          "event": "Used as a coastal defence in WWI"
+        },
+        {
+          "year": "1942",
+          "event": "The Dieppe Raid departs partly from Newhaven"
+        }
+      ],
+      "heroFact": "The Dieppe Raid of 1942 was one of WWII's greatest disasters. Of 6,000 men who landed, nearly 4,000 were killed, wounded or captured in under 10 hours.",
+      "fullHistory": "Newhaven Fort was built following concerns about French military power in the 1860s. The feared invasion never came.\n\nIn August 1942 the fort was part of the infrastructure supporting the Dieppe Raid. The operation was catastrophic. The brutal lessons of Dieppe directly shaped the planning for D-Day in June 1944.",
+      "directions": {
+        "drive": "Well signposted from Newhaven town centre. Postcode: BN9 9DS.",
+        "train": "Newhaven Town station is a 15-minute walk.",
+        "bus": "Regular Stagecoach services to Brighton and Eastbourne.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Newhaven+Fort,+BN9+9DS",
+          "google": "https://maps.google.com/maps?q=Newhaven+Fort+BN9+9DS"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (Mar-Oct)",
+      "fees": "Adults \u00a38.50 \u00b7 Children \u00a35.50 \u00b7 Family \u00a325",
+      "events": [
+        {
+          "name": "WWII Living History Weekend",
+          "date": "September 2025",
+          "link": "https://www.newhavenfort.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "bodiam-castle",
+      "name": "Bodiam Castle",
+      "era": "Medieval, built 1385 AD",
+      "badge": "\ud83d\udca7",
+      "location": "Bodiam, East Sussex",
+      "lat": 51.0005,
+      "lng": 0.5452,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bodiam-castle-10My8-1197.jpg/640px-Bodiam-castle-10My8-1197.jpg",
+      "tagline": "Built in 1385 for war. Too pretty to have ever seen any. Perfect.",
+      "description": "Bodiam Castle is one of the most photographed medieval castles in England -- a perfectly symmetrical fortress surrounded by a wide moat that reflects it flawlessly.",
+      "keyDates": [
+        {
+          "year": "1385",
+          "event": "Sir Edward Dalyngrigge receives royal licence from Richard II"
+        },
+        {
+          "year": "1916",
+          "event": "Lord Curzon purchases and restores the ruinous castle"
+        },
+        {
+          "year": "1925",
+          "event": "Lord Curzon bequeaths Bodiam to the National Trust"
+        }
+      ],
+      "heroFact": "Some historians believe Bodiam was never really a military castle -- built primarily as a statement of wealth, designed to look like a fortress without being one.",
+      "fullHistory": "Bodiam Castle was built in 1385 by Sir Edward Dalyngrigge, a veteran of the Hundred Years War. The castle is almost perfectly symmetrical with a wide water-filled moat.\n\nBy the 17th century Bodiam was ruinous. Lord Curzon bought and restored it in 1916, bequeathing it to the National Trust in 1925.",
+      "directions": {
+        "drive": "Signposted from the A21 and B2244. NT car park on site. Postcode: TN32 5UA.",
+        "train": "Bodiam is on the Kent and East Sussex Railway heritage line.",
+        "bus": "Limited bus service from Hastings.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Bodiam+Castle,+TN32+5UA",
+          "google": "https://maps.google.com/maps?q=Bodiam+Castle+TN32+5UA"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (Mar-Oct), 10am-4pm (Nov-Feb)",
+      "fees": "Adults \u00a313 \u00b7 Children \u00a36.50 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Bodiam Castle Knight Training Days",
+          "date": "School holidays 2025",
+          "link": "https://www.nationaltrust.org.uk/bodiam-castle"
+        }
+      ]
+    },
+    {
+      "id": "camber-castle",
+      "name": "Camber Castle",
+      "era": "Tudor, built 1512 AD",
+      "badge": "\ud83c\udf0a",
+      "location": "Camber, East Sussex",
+      "lat": 50.9256,
+      "lng": 0.7523,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Camber_Castle.jpg/640px-Camber_Castle.jpg",
+      "tagline": "Henry VIII built it to guard the coast. Then the sea left. Now it stands in a field.",
+      "description": "Camber Castle is one of Henry VIII's coastal artillery forts, built to guard against invasion. The sea has since retreated over a mile, leaving the castle stranded in a nature reserve.",
+      "keyDates": [
+        {
+          "year": "1512",
+          "event": "Henry VIII begins construction of Camber Castle"
+        },
+        {
+          "year": "1544",
+          "event": "Major expansion to its current form"
+        },
+        {
+          "year": "1637",
+          "event": "Abandoned as the sea retreats"
+        }
+      ],
+      "heroFact": "Camber Castle was made obsolete not by enemy attack but by geography. The sea simply retreated, leaving it useless for coastal defence.",
+      "fullHistory": "Camber Castle was built by Henry VIII as part of his Device Forts programme. The original castle was a simple round tower, later expanded into a distinctive clover-leaf plan.\n\nAs the sea progressively retreated from Camber, the castle became useless for coastal defence and was abandoned in 1637. It now sits within the Rye Harbour Nature Reserve.",
+      "directions": {
+        "drive": "Park at Rye Harbour village. Walk 1.5 miles along nature reserve path. Postcode: TN31 7TU.",
+        "train": "Rye station is 2 miles from Rye Harbour.",
+        "bus": "No direct bus. Rye served by buses from Hastings.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Camber+Castle,+Rye+Harbour,+TN31+7TU",
+          "google": "https://maps.google.com/maps?q=Camber+Castle+Rye"
+        }
+      },
+      "openingHours": "Grounds open daily. Interior: guided tours only (summer weekends)",
+      "fees": "Free to walk to. Interior tours: Adults \u00a36 \u00b7 Children \u00a34",
+      "events": [
+        {
+          "name": "Camber Castle Guided Tours",
+          "date": "Weekends Apr-Sep 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "hastings-castle",
+      "name": "Hastings Castle",
+      "era": "Norman, built 1066 AD",
+      "badge": "\ud83d\udc51",
+      "location": "Hastings, East Sussex",
+      "lat": 50.8574,
+      "lng": 0.5793,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Hastings_Castle_ruins.jpg/640px-Hastings_Castle_ruins.jpg",
+      "tagline": "The first castle William built on English soil. Shown in the Bayeux Tapestry.",
+      "description": "Hastings Castle was built by William the Conqueror within days of landing in 1066 -- the first castle on English soil. The Bayeux Tapestry shows its construction. The sea has been relentlessly claiming it ever since.",
+      "keyDates": [
+        {
+          "year": "September 1066",
+          "event": "William builds Hastings Castle within days of landing"
+        },
+        {
+          "year": "14 October 1066",
+          "event": "William marches from Hastings to defeat Harold"
+        },
+        {
+          "year": "13th century",
+          "event": "The cliff begins collapsing, taking parts of the castle into the sea"
+        }
+      ],
+      "heroFact": "The Bayeux Tapestry contains a panel labelled 'Here Duke William ordered a castle to be built at Hastings' -- one of very few medieval buildings depicted in a near-contemporary source.",
+      "fullHistory": "Hastings Castle was the very first castle William built on English soil. Within days of landing, a motte-and-bailey castle had been assembled from prefabricated sections brought across the Channel.\n\nThe Bayeux Tapestry records this moment. The castle's greatest enemy has been the sea -- the chalk cliff has eroded for centuries, and much of the castle has fallen into the water.",
+      "directions": {
+        "drive": "Follow the A259 into Hastings. Accessible via West Hill Cliff Railway. Postcode: TN34 3AR.",
+        "train": "Hastings station is a 20-minute walk.",
+        "bus": "Routes 20, 21 and 99 serve Hastings town centre.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Hastings+Castle,+TN34+3AR",
+          "google": "https://maps.google.com/maps?q=Hastings+Castle+TN34+3AR"
+        }
+      },
+      "openingHours": "Daily 10am-5pm Apr-Sep, reduced hours Oct-Mar",
+      "fees": "Adults \u00a37 \u00b7 Children \u00a34.50",
+      "events": [
+        {
+          "name": "1066 Hastings Anniversary Festival",
+          "date": "October 2025",
+          "link": "https://www.discoverhastings.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "ashdown-forest",
+      "name": "Ashdown Forest and Hartfield",
+      "era": "Medieval, Royal Hunting Forest",
+      "badge": "\ud83d\udc3b",
+      "location": "Hartfield, East Sussex",
+      "lat": 51.0762,
+      "lng": 0.0847,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Pooh_sticks_bridge_in_Ashdown_Forest.jpg/640px-Pooh_sticks_bridge_in_Ashdown_Forest.jpg",
+      "tagline": "The real Hundred Acre Wood. A.A. Milne lived here. Pooh was born here.",
+      "description": "Ashdown Forest is 6,500 acres of ancient heathland and the real-life inspiration for the Hundred Acre Wood. A.A. Milne bought Cotchford Farm near Hartfield in 1925 and walked these hills with his son Christopher Robin.",
+      "keyDates": [
+        {
+          "year": "Pre-1066",
+          "event": "Ashdown Forest established as a royal hunting ground"
+        },
+        {
+          "year": "1925",
+          "event": "A.A. Milne purchases Cotchford Farm near Hartfield"
+        },
+        {
+          "year": "1926",
+          "event": "Winnie-the-Pooh published. The Hundred Acre Wood maps onto Ashdown Forest."
+        }
+      ],
+      "heroFact": "The game of Poohsticks was invented on a real bridge in Ashdown Forest by a real boy and his father. That bridge still stands today.",
+      "fullHistory": "Ashdown Forest has been protected land since before the Norman Conquest, reserved as a royal hunting ground. Today it is a Site of Special Scientific Interest.\n\nIn 1925 A.A. Milne bought Cotchford Farm in Hartfield. He walked the heathland with his son Christopher Robin and the boy's stuffed animals. Poohsticks Bridge is a real wooden footbridge, still standing, where father and son invented their famous game.",
+      "directions": {
+        "drive": "From the A22, take the B2026 towards Hartfield. Follow signs to Chuck Hatch car park. Postcode: TN7 4EX.",
+        "train": "Nearest stations: Eridge (5 miles) or East Grinstead (8 miles).",
+        "bus": "Metrobus route 291 from East Grinstead to Hartfield village.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Poohsticks+Bridge,+Hartfield,+TN7+4EX",
+          "google": "https://maps.google.com/maps?q=Poohsticks+Bridge+Ashdown+Forest"
+        }
+      },
+      "openingHours": "Open access at all times -- free",
+      "fees": "Free",
+      "events": [
+        {
+          "name": "World Poohsticks Championships",
+          "date": "March 2026",
+          "link": "https://www.pooh-country.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "rye",
+      "name": "Rye",
+      "era": "Medieval, Cinque Port",
+      "badge": "\ud83c\udfd8",
+      "location": "Rye, East Sussex",
+      "lat": 50.9543,
+      "lng": 0.7305,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Mermaid_Street_Rye.jpg/480px-Mermaid_Street_Rye.jpg",
+      "tagline": "A medieval town that looks exactly as it did 600 years ago. Smugglers included.",
+      "description": "Rye is one of the most extraordinary towns in England -- a hilltop settlement of cobbled streets, leaning timber-framed houses, and ancient inns that appears almost unchanged from the 15th century.",
+      "keyDates": [
+        {
+          "year": "1191",
+          "event": "Rye joins the Cinque Ports confederation"
+        },
+        {
+          "year": "1377",
+          "event": "French forces sack and burn Rye, carrying off the church bells"
+        },
+        {
+          "year": "1740s",
+          "event": "The Hawkhurst Gang use the Mermaid Inn as their base"
+        },
+        {
+          "year": "1898",
+          "event": "Henry James takes up residence at Lamb House"
+        }
+      ],
+      "heroFact": "The Hawkhurst Gang sat in the Mermaid Inn with loaded pistols and drawn cutlasses openly on the table, defying the authorities. The law was simply too frightened to act.",
+      "fullHistory": "Rye's position on a sandstone hill made it one of the most strategically significant ports on the south coast. As a Cinque Port it provided ships and sailors to the Crown in exchange for trading privileges.\n\nThe Mermaid Inn, rebuilt in 1420, became infamous in the 18th century as the headquarters of the Hawkhurst Gang -- a highly organised and violent criminal network who operated with effective impunity. Henry James arrived in 1898 and produced some of the finest novels in English literature in Rye.",
+      "directions": {
+        "drive": "A259 between Hastings (12 miles) and Folkestone. Several car parks in town. Postcode: TN31 7LA.",
+        "train": "Rye station is a 5-minute walk. Trains from Hastings (20 min) and Ashford (30 min).",
+        "bus": "Routes 100 and 101 connect Rye to Hastings and Folkestone.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Rye,+East+Sussex,+TN31+7LA",
+          "google": "https://maps.google.com/maps?q=Rye+East+Sussex"
+        }
+      },
+      "openingHours": "Town open at all times. Rye Castle Museum: Apr-Oct Wed-Sun 10:30am-5pm",
+      "fees": "Town free. Museum: Adults \u00a34 \u00b7 Children \u00a32",
+      "events": [
+        {
+          "name": "Rye Arts Festival",
+          "date": "September 2025",
+          "link": "https://www.ryeartsfestival.org.uk"
+        }
+      ]
+    }
+  ],
+  "quizzes": {
+    "lewes-castle": [
+      {
+        "q": "In what year was Lewes Castle first built?",
+        "opts": [
+          "1069",
+          "1215",
+          "1264",
+          "1348"
+        ],
+        "correct": 0,
+        "fact": "Lewes Castle was built shortly after the Norman Conquest in 1069 by William de Warenne."
+      },
+      {
+        "q": "Who built Lewes Castle?",
+        "opts": [
+          "William de Warenne",
+          "William the Conqueror",
+          "Simon de Montfort",
+          "Henry II"
+        ],
+        "correct": 0,
+        "fact": "William de Warenne, 1st Earl of Surrey, built Lewes Castle after being granted the land following the Conquest."
+      },
+      {
+        "q": "What battle was fought near Lewes in 1264?",
+        "opts": [
+          "Battle of Lewes",
+          "Battle of Hastings",
+          "Battle of Evesham",
+          "Battle of Barnet"
+        ],
+        "correct": 0,
+        "fact": "The Battle of Lewes in 1264 saw Simon de Montfort defeat King Henry III, leading to the first English Parliament."
+      },
+      {
+        "q": "Lewes Castle is unusual because it has how many mottes?",
+        "opts": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "fact": "Lewes Castle is one of only two castles in England with two mottes -- an extremely rare feature."
+      }
+    ],
+    "pevensey-castle": [
+      {
+        "q": "What was Pevensey Castle originally built as?",
+        "opts": [
+          "A Roman fort",
+          "A Saxon burh",
+          "A Norman motte",
+          "A Viking longhouse"
+        ],
+        "correct": 0,
+        "fact": "Pevensey began as Anderida, a Roman shore fort built around 290 AD to defend against Saxon raiders."
+      },
+      {
+        "q": "In what year did William the Conqueror land near Pevensey?",
+        "opts": [
+          "1066",
+          "1069",
+          "1086",
+          "1100"
+        ],
+        "correct": 0,
+        "fact": "William landed at Pevensey Bay on 28 September 1066."
+      },
+      {
+        "q": "What happened to the Roman garrison at Anderida in 491 AD?",
+        "opts": [
+          "It was massacred by Saxons",
+          "It withdrew to France",
+          "It peacefully surrendered",
+          "It was flooded"
+        ],
+        "correct": 0,
+        "fact": "The Anglo-Saxon Chronicle records that in 491, Aelle and Cissa besieged Anderida and slew all the inhabitants."
+      },
+      {
+        "q": "When was Pevensey Castle last used for military purposes?",
+        "opts": [
+          "World War II",
+          "World War I",
+          "The Napoleonic Wars",
+          "The Civil War"
+        ],
+        "correct": 0,
+        "fact": "Machine gun posts were installed at Pevensey during World War II as part of coastal defences."
+      }
+    ],
+    "herstmonceux-castle": [
+      {
+        "q": "In what year was Herstmonceux Castle built?",
+        "opts": [
+          "1441",
+          "1066",
+          "1348",
+          "1509"
+        ],
+        "correct": 0,
+        "fact": "Herstmonceux Castle was built in 1441 by Sir Roger Fiennes."
+      },
+      {
+        "q": "What makes Herstmonceux significant in English architectural history?",
+        "opts": [
+          "It is one of the earliest large brick buildings in England",
+          "It has the tallest keep in Sussex",
+          "It was the first castle with a drawbridge",
+          "It was built by a French architect"
+        ],
+        "correct": 0,
+        "fact": "Herstmonceux is one of the earliest large-scale brick buildings in England."
+      },
+      {
+        "q": "What famous scientific institution was based at Herstmonceux from 1948 to 1990?",
+        "opts": [
+          "The Royal Observatory",
+          "The British Museum",
+          "The Geological Survey",
+          "The National Physical Laboratory"
+        ],
+        "correct": 0,
+        "fact": "The Royal Greenwich Observatory moved to Herstmonceux Castle in 1948 to escape London's light pollution."
+      },
+      {
+        "q": "Which university now occupies Herstmonceux Castle?",
+        "opts": [
+          "Queen's University Canada",
+          "Oxford University",
+          "Sussex University",
+          "Cambridge University"
+        ],
+        "correct": 0,
+        "fact": "Queen's University Canada has operated a study abroad programme at Herstmonceux Castle since 1994."
+      }
+    ],
+    "long-man": [
+      {
+        "q": "How tall is the Long Man of Wilmington?",
+        "opts": [
+          "72 metres",
+          "35 metres",
+          "120 metres",
+          "50 metres"
+        ],
+        "correct": 0,
+        "fact": "The Long Man stands 72 metres tall, making him one of the largest hill figures in the world."
+      },
+      {
+        "q": "What does the Long Man appear to be holding?",
+        "opts": [
+          "Two staves or staffs",
+          "Two swords",
+          "A bow and arrow",
+          "A shield and spear"
+        ],
+        "correct": 0,
+        "fact": "The Long Man holds what appear to be two long staves or staffs."
+      },
+      {
+        "q": "When is the Long Man first recorded in historical sources?",
+        "opts": [
+          "1710",
+          "1066",
+          "1350",
+          "1550"
+        ],
+        "correct": 0,
+        "fact": "The first confirmed historical record of the Long Man is from 1710."
+      },
+      {
+        "q": "What are the Long Man's outlines currently made from?",
+        "opts": [
+          "White-painted bricks",
+          "Chalk",
+          "Lime",
+          "Concrete"
+        ],
+        "correct": 0,
+        "fact": "The current outline consists of 770 white-painted bricks laid in 1874."
+      }
+    ],
+    "old-heathfield": [
+      {
+        "q": "Who was Jack Cade?",
+        "opts": [
+          "A rebel leader who led a 1450 uprising against Henry VI",
+          "A Norman baron",
+          "A Tudor privateer",
+          "A Civil War general"
+        ],
+        "correct": 0,
+        "fact": "Jack Cade led a major popular rebellion in 1450, protesting against corruption under Henry VI."
+      },
+      {
+        "q": "What happened to Jack Cade after his rebellion?",
+        "opts": [
+          "He was captured and killed",
+          "He escaped to France",
+          "He was pardoned by the King",
+          "He died in battle"
+        ],
+        "correct": 0,
+        "fact": "Jack Cade was mortally wounded during his arrest in July 1450 and died before he could be brought to trial."
+      },
+      {
+        "q": "What is the Half Moon pub said to have been?",
+        "opts": [
+          "A meeting place for Jack Cade's rebels",
+          "A Saxon longhouse",
+          "A medieval toll house",
+          "A Tudor hunting lodge"
+        ],
+        "correct": 0,
+        "fact": "Local tradition holds that the Half Moon pub at Old Heathfield was a gathering point for rebels during the Cade uprising."
+      }
+    ],
+    "battle-abbey": [
+      {
+        "q": "Why was Battle Abbey built?",
+        "opts": [
+          "William built it to atone for the deaths at Hastings",
+          "It was a pre-existing monastery",
+          "Henry II ordered it built",
+          "The Pope demanded a new cathedral"
+        ],
+        "correct": 0,
+        "fact": "William the Conqueror ordered Battle Abbey built as an act of penance, placing the high altar on the spot where Harold fell."
+      },
+      {
+        "q": "On what date did the Battle of Hastings take place?",
+        "opts": [
+          "14 October 1066",
+          "28 September 1066",
+          "25 December 1066",
+          "1 November 1066"
+        ],
+        "correct": 0,
+        "fact": "The Battle of Hastings was fought on 14 October 1066."
+      },
+      {
+        "q": "What happened to Battle Abbey during the Dissolution of the Monasteries?",
+        "opts": [
+          "It was dissolved by Henry VIII and given to a courtier",
+          "It was burned down",
+          "It was converted to a cathedral",
+          "It was sold to the French"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII dissolved Battle Abbey in 1538. The estate was given to Sir Anthony Browne who demolished much of it."
+      },
+      {
+        "q": "What is the name of the town that grew up around the abbey?",
+        "opts": [
+          "Battle",
+          "Hastings",
+          "Conquest",
+          "Senlac"
+        ],
+        "correct": 0,
+        "fact": "The town of Battle grew up around the abbey gates and takes its name from the famous battle."
+      }
+    ],
+    "newhaven-fort": [
+      {
+        "q": "When was Newhaven Fort built?",
+        "opts": [
+          "1862-1871",
+          "1940-1945",
+          "1805-1810",
+          "1914-1918"
+        ],
+        "correct": 0,
+        "fact": "Newhaven Fort was constructed between 1862 and 1871 to defend against French invasion."
+      },
+      {
+        "q": "What significant WWII operation departed from Newhaven?",
+        "opts": [
+          "The Dieppe Raid",
+          "D-Day",
+          "Operation Sea Lion",
+          "Operation Market Garden"
+        ],
+        "correct": 0,
+        "fact": "The disastrous Dieppe Raid of 1942 was launched partly from Newhaven."
+      },
+      {
+        "q": "Which country did Victorian planners fear might attack via Newhaven?",
+        "opts": [
+          "France",
+          "Germany",
+          "Russia",
+          "Spain"
+        ],
+        "correct": 0,
+        "fact": "Despite being Britain's ally in the Crimean War, France remained Britain's primary feared enemy for much of the 19th century."
+      },
+      {
+        "q": "What type of fortification is Newhaven Fort?",
+        "opts": [
+          "A Victorian coastal fort",
+          "A medieval castle",
+          "A Saxon burh",
+          "A Tudor blockhouse"
+        ],
+        "correct": 0,
+        "fact": "Newhaven Fort is a classic example of Victorian coastal defence engineering."
+      }
+    ],
+    "bodiam-castle": [
+      {
+        "q": "In what year was Bodiam Castle built?",
+        "opts": [
+          "1385",
+          "1066",
+          "1450",
+          "1280"
+        ],
+        "correct": 0,
+        "fact": "Bodiam Castle was built in 1385 by Sir Edward Dalyngrigge with a royal licence from Richard II."
+      },
+      {
+        "q": "What surrounds Bodiam Castle?",
+        "opts": [
+          "A wide water-filled moat",
+          "A dry moat",
+          "Earthwork ramparts",
+          "A palisade"
+        ],
+        "correct": 0,
+        "fact": "Bodiam is surrounded by a wide water-filled moat that reflects the castle perfectly."
+      },
+      {
+        "q": "Who bought Bodiam Castle in 1916 and gave it to the National Trust?",
+        "opts": [
+          "Lord Curzon",
+          "Lord Kitchener",
+          "Winston Churchill",
+          "Lord Beaverbrook"
+        ],
+        "correct": 0,
+        "fact": "Lord Curzon, former Viceroy of India, bought and restored Bodiam Castle, bequeathing it to the National Trust in 1925."
+      },
+      {
+        "q": "Sir Edward Dalyngrigge made his fortune in which war?",
+        "opts": [
+          "The Hundred Years War",
+          "The Wars of the Roses",
+          "The Crusades",
+          "The Scottish Wars"
+        ],
+        "correct": 0,
+        "fact": "Dalyngrigge was a seasoned knight who made his fortune fighting in France during the Hundred Years War."
+      }
+    ],
+    "camber-castle": [
+      {
+        "q": "Which monarch ordered Camber Castle to be built?",
+        "opts": [
+          "Henry VIII",
+          "Henry VII",
+          "Edward VI",
+          "Elizabeth I"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII ordered Camber Castle built as part of his Device Forts coastal defence programme."
+      },
+      {
+        "q": "Why was Camber Castle abandoned in the 1630s?",
+        "opts": [
+          "The sea had retreated leaving it far from the coast",
+          "It was damaged by storms",
+          "Parliament ordered its demolition",
+          "The garrison mutinied"
+        ],
+        "correct": 0,
+        "fact": "As the sea retreated from Camber, the castle became useless for coastal defence and was abandoned by 1637."
+      },
+      {
+        "q": "Camber Castle was part of a chain of forts. What were they collectively called?",
+        "opts": [
+          "The Device Forts",
+          "The Henrician Castles",
+          "The Channel Defences",
+          "The Tudor Forts"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII's coastal forts are known as Device Forts, built in response to the threat of Catholic invasion."
+      },
+      {
+        "q": "What town is closest to Camber Castle?",
+        "opts": [
+          "Rye",
+          "Hastings",
+          "Winchelsea",
+          "Battle"
+        ],
+        "correct": 0,
+        "fact": "Camber Castle stands near the town of Rye, built at the harbour mouth to protect the important port."
+      }
+    ],
+    "hastings-castle": [
+      {
+        "q": "What makes Hastings Castle historically unique?",
+        "opts": [
+          "It was the first castle William built on English soil",
+          "It is the oldest castle in England",
+          "It has never been repaired",
+          "It was built entirely underground"
+        ],
+        "correct": 0,
+        "fact": "The Bayeux Tapestry literally shows it being built -- constructed in days from prefabricated sections brought from Normandy."
+      },
+      {
+        "q": "Which famous document depicts the construction of Hastings Castle?",
+        "opts": [
+          "The Bayeux Tapestry",
+          "The Domesday Book",
+          "The Anglo-Saxon Chronicle",
+          "The Magna Carta"
+        ],
+        "correct": 0,
+        "fact": "The Bayeux Tapestry contains a panel showing soldiers digging the mound at Hastings."
+      },
+      {
+        "q": "What has been the castle's greatest enemy over the centuries?",
+        "opts": [
+          "The sea eroding the cliff",
+          "Parliamentary forces",
+          "French bombardment",
+          "Neglect"
+        ],
+        "correct": 0,
+        "fact": "The chalk and sandstone cliff has been eroding for centuries, taking sections of the castle into the sea."
+      },
+      {
+        "q": "The Battle of Hastings was actually fought where?",
+        "opts": [
+          "7 miles north of Hastings, at Battle",
+          "On Hastings beach",
+          "At Pevensey",
+          "On the cliffs above Hastings"
+        ],
+        "correct": 0,
+        "fact": "Despite the name, the battle was fought at Senlac Hill, about 7 miles north of Hastings."
+      }
+    ],
+    "ashdown-forest": [
+      {
+        "q": "Which beloved children's book character was inspired by Ashdown Forest?",
+        "opts": [
+          "Winnie-the-Pooh",
+          "Peter Rabbit",
+          "Paddington Bear",
+          "The Gruffalo"
+        ],
+        "correct": 0,
+        "fact": "A.A. Milne lived at Cotchford Farm near Hartfield and based the Hundred Acre Wood on Ashdown Forest."
+      },
+      {
+        "q": "What is the name of the bridge where Poohsticks was invented?",
+        "opts": [
+          "Poohsticks Bridge",
+          "Hartfield Bridge",
+          "Milne's Bridge",
+          "The Forest Bridge"
+        ],
+        "correct": 0,
+        "fact": "Poohsticks Bridge is a real wooden footbridge in Ashdown Forest where A.A. Milne and Christopher Robin played the game."
+      },
+      {
+        "q": "What type of landscape is Ashdown Forest primarily?",
+        "opts": [
+          "Lowland heath",
+          "Coastal marshland",
+          "Ancient woodland",
+          "River valley"
+        ],
+        "correct": 0,
+        "fact": "Ashdown Forest is primarily lowland heathland -- a rare and protected habitat."
+      },
+      {
+        "q": "Ashdown Forest was historically used as what?",
+        "opts": [
+          "A royal hunting forest",
+          "A battlefield",
+          "A Roman settlement",
+          "A Viking trading post"
+        ],
+        "correct": 0,
+        "fact": "Ashdown Forest was a medieval royal hunting forest, preserved for deer and game for the Crown."
+      }
+    ],
+    "rye": [
+      {
+        "q": "What is the name of the famous cobbled street in Rye?",
+        "opts": [
+          "Mermaid Street",
+          "Cobble Lane",
+          "Pilgrims Way",
+          "Fisher Street"
+        ],
+        "correct": 0,
+        "fact": "Mermaid Street is Rye's most photographed street, with dramatic leaning medieval buildings."
+      },
+      {
+        "q": "Which notorious criminal gang used the Mermaid Inn as their base?",
+        "opts": [
+          "The Hawkhurst Gang",
+          "The Rye Rogues",
+          "The Sussex Pirates",
+          "The Marsh Men"
+        ],
+        "correct": 0,
+        "fact": "The Hawkhurst Gang were one of the most violent smuggling gangs in English history."
+      },
+      {
+        "q": "What historical privilege did Rye hold as a Cinque Port?",
+        "opts": [
+          "It provided ships for the King's navy in exchange for trading rights",
+          "It was exempt from all taxation",
+          "It had its own parliament",
+          "It could imprison enemies without trial"
+        ],
+        "correct": 0,
+        "fact": "The Cinque Ports provided the Crown with ships and sailors for defence in exchange for valuable trading privileges."
+      },
+      {
+        "q": "Which famous American author lived in Rye for many years?",
+        "opts": [
+          "Henry James",
+          "Mark Twain",
+          "Ernest Hemingway",
+          "F. Scott Fitzgerald"
+        ],
+        "correct": 0,
+        "fact": "Henry James lived at Lamb House in Rye from 1898 until 1916, writing some of his greatest works there."
+      }
+    ]
+  },
+  "wordSearches": {
+    "lewes-castle": {
+      "words": [
+        "WARENNE",
+        "NORMAN",
+        "BARBICAN",
+        "MOTTE",
+        "SIMON"
+      ],
+      "clues": [
+        "Castle's founding family",
+        "The conquest era",
+        "Famous fortified gate",
+        "The earthen mound",
+        "de Montfort -- rebel leader"
+      ]
+    },
+    "pevensey-castle": {
+      "words": [
+        "ROMAN",
+        "ANDERIDA",
+        "WILLIAM",
+        "SAXONS",
+        "SHORE"
+      ],
+      "clues": [
+        "The empire that built the first fort",
+        "Original Latin name of the fort",
+        "The conqueror who landed here",
+        "Who massacred the garrison in 491 AD",
+        "Type of defensive fort"
+      ]
+    },
+    "herstmonceux-castle": {
+      "words": [
+        "BRICK",
+        "FIENNES",
+        "MOAT",
+        "TUDOR",
+        "OBSERVATORY"
+      ],
+      "clues": [
+        "Unusual building material for 1441",
+        "The family who built the castle",
+        "Water feature surrounding the castle",
+        "The era of its construction",
+        "What moved here from Greenwich in 1948"
+      ]
+    },
+    "long-man": {
+      "words": [
+        "CHALK",
+        "WILMINGTON",
+        "STAVES",
+        "DOWNS",
+        "GIANT"
+      ],
+      "clues": [
+        "Material the figure is cut into",
+        "Village below the hill figure",
+        "What the figure appears to hold",
+        "The hills it stands on",
+        "What the Long Man is"
+      ]
+    },
+    "old-heathfield": {
+      "words": [
+        "CADE",
+        "REBELLION",
+        "HENRY",
+        "WEALD",
+        "KENT"
+      ],
+      "clues": [
+        "Surname of the rebel leader",
+        "What Jack led in 1450",
+        "The King who was challenged",
+        "The forested region this area sits in",
+        "The county where the uprising began"
+      ]
+    },
+    "battle-abbey": {
+      "words": [
+        "HAROLD",
+        "SENLAC",
+        "PENANCE",
+        "MONKS",
+        "CONQUEST"
+      ],
+      "clues": [
+        "The king who fell at Hastings",
+        "Hill where the battle was fought",
+        "Why William built the abbey",
+        "Who lived in the abbey",
+        "William's victory in 1066"
+      ]
+    },
+    "newhaven-fort": {
+      "words": [
+        "DIEPPE",
+        "CANNON",
+        "FRENCH",
+        "CHANNEL",
+        "COASTAL"
+      ],
+      "clues": [
+        "The disastrous 1942 raid",
+        "Artillery weapon the fort was built for",
+        "The nation the fort was built to repel",
+        "The body of water it overlooks",
+        "Type of defensive fortification"
+      ]
+    },
+    "bodiam-castle": {
+      "words": [
+        "MOAT",
+        "RICHARD",
+        "DALYNGRIGGE",
+        "MEDIEVAL",
+        "TOWER"
+      ],
+      "clues": [
+        "Bodiam's famous water feature",
+        "The king who issued the building licence",
+        "The knight who built Bodiam in 1385",
+        "The period it was built in",
+        "One of the four corner structures"
+      ]
+    },
+    "camber-castle": {
+      "words": [
+        "TUDOR",
+        "HENRY",
+        "RYE",
+        "ARTILLERY",
+        "HARBOUR"
+      ],
+      "clues": [
+        "The era when Camber was built",
+        "The monarch who ordered it built",
+        "Nearest town to Camber Castle",
+        "Type of weapons it was built for",
+        "What it was built to protect"
+      ]
+    },
+    "hastings-castle": {
+      "words": [
+        "BAYEUX",
+        "CLIFF",
+        "MOTTE",
+        "HAROLD",
+        "FLEET"
+      ],
+      "clues": [
+        "Famous tapestry depicting the castle",
+        "What the castle stands on",
+        "Earthen mound the castle was built on",
+        "The king defeated nearby",
+        "What William crossed the Channel with"
+      ]
+    },
+    "ashdown-forest": {
+      "words": [
+        "MILNE",
+        "POOH",
+        "HARTFIELD",
+        "HEATHER",
+        "HUNT"
+      ],
+      "clues": [
+        "Author who lived near the forest",
+        "The bear who lived in the Hundred Acre Wood",
+        "Village on the forest edge",
+        "Plant that covers the heathland",
+        "What medieval kings used the forest for"
+      ]
+    },
+    "rye": {
+      "words": [
+        "MERMAID",
+        "SMUGGLER",
+        "LANDGATE",
+        "COBBLED",
+        "CINQUE"
+      ],
+      "clues": [
+        "Famous street and inn in Rye",
+        "What the Hawkhurst Gang were",
+        "Last surviving medieval town gate",
+        "Type of streets Rye is famous for",
+        "The port confederation Rye belonged to"
+      ]
+    }
+  }
+}

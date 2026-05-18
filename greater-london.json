@@ -1,0 +1,1794 @@
+{
+  "county": {
+    "id": "greater-london",
+    "name": "Greater London",
+    "icon": "\ud83c\udfdb",
+    "color": "#1a2a5c"
+  },
+  "sites": [
+    {
+      "id": "tower-of-london",
+      "name": "Tower of London",
+      "era": "Norman, begun 1066 AD",
+      "badge": "\ud83d\udc51",
+      "location": "Tower Hill, London",
+      "lat": 51.5081,
+      "lng": -0.0759,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/640px-Tower_of_London_viewed_from_the_River_Thames.jpg",
+      "tagline": "Palace. Prison. Place of execution. Home of the Crown Jewels. The story of England in stone.",
+      "description": "The Tower of London is the most historically significant building in England. In nearly 1,000 years it has served as a royal palace, a prison for kings and queens, the place of execution of two of Henry VIII's wives, and now the home of the Crown Jewels.",
+      "keyDates": [
+        {
+          "year": "1066",
+          "event": "William the Conqueror begins building the White Tower"
+        },
+        {
+          "year": "1483",
+          "event": "The Princes in the Tower disappear -- murdered or spirited away"
+        },
+        {
+          "year": "1553",
+          "event": "Lady Jane Grey executed after nine days as queen"
+        },
+        {
+          "year": "1941",
+          "event": "Rudolf Hess briefly imprisoned here -- the last state prisoner"
+        }
+      ],
+      "heroFact": "Anne Boleyn and Catherine Howard -- two of Henry VIII's six wives -- were both executed on Tower Green, steps from where they had once celebrated as queens. Both are buried in the Chapel Royal of St Peter ad Vincula inside the Tower.",
+      "fullHistory": "The Tower of London was begun by William the Conqueror immediately after the Conquest, with the White Tower completed around 1097. It was designed as much to overawe London's population as to defend against external enemies.\n\nOver subsequent centuries the Tower expanded into a concentric fortress with multiple towers, each with its own grim history. Anne Boleyn, Catherine Howard, Lady Jane Grey, Thomas More, Thomas Cromwell, and two infant princes all met their ends here or within its walls.\n\nToday the Tower houses the Crown Jewels, including the Koh-i-Noor diamond and St Edward's Crown used at every coronation. The Yeoman Warders -- Beefeaters -- have guarded it since 1485.",
+      "directions": {
+        "drive": "Tower Hill, London. Very limited parking; public transport recommended. EC3N 4AB.",
+        "train": "Tower Hill Underground (District and Circle lines), 5 min walk.",
+        "bus": "Routes 15, 42, 78, 100 serve Tower Hill.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Tower+of+London,+EC3N+4AB",
+          "google": "https://maps.google.com/maps?q=Tower+of+London"
+        }
+      },
+      "openingHours": "Tue-Sat 9am-5:30pm, Sun-Mon 10am-5:30pm",
+      "fees": "Adults \u00a334 \u00b7 Children \u00a317 \u00b7 Historic Royal Palaces members free",
+      "events": [
+        {
+          "name": "Tower of London at Christmas",
+          "date": "November-January 2025",
+          "link": "https://www.hrp.org.uk/tower-of-london"
+        }
+      ]
+    },
+    {
+      "id": "westminster-abbey",
+      "name": "Westminster Abbey",
+      "era": "Norman/Gothic, founded 960 AD",
+      "badge": "\u271d",
+      "location": "Westminster, London",
+      "lat": 51.4994,
+      "lng": -0.1273,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Westminster_Abbey_Exterior%2C_London%2C_UK_-_Diliff.jpg/640px-Westminster_Abbey_Exterior%2C_London%2C_UK_-_Diliff.jpg",
+      "tagline": "Every English monarch crowned here since 1066. Poets, scientists and kings buried here.",
+      "description": "Westminster Abbey has been the coronation church of English and British monarchs since William the Conqueror in 1066. It is also the burial place of 17 monarchs, Chaucer, Newton, Darwin, Dickens, Churchill and countless others who shaped Britain.",
+      "keyDates": [
+        {
+          "year": "1042",
+          "event": "Edward the Confessor begins rebuilding the abbey"
+        },
+        {
+          "year": "1066",
+          "event": "William the Conqueror crowned here -- beginning a tradition unbroken to this day"
+        },
+        {
+          "year": "1953",
+          "event": "Coronation of Elizabeth II -- watched by 27 million on television"
+        },
+        {
+          "year": "2023",
+          "event": "Coronation of King Charles III"
+        }
+      ],
+      "heroFact": "Every English and British monarch since William the Conqueror has been crowned in Westminster Abbey -- an unbroken tradition of nearly 1,000 years. Even during the Reformation, the coronation did not move.",
+      "fullHistory": "Westminster Abbey was founded as a Benedictine monastery around 960 AD. Edward the Confessor rebuilt it magnificently in the 1040s and was buried there in 1066 -- days before the Norman invasion.\n\nWilliam the Conqueror chose Westminster Abbey for his coronation, beginning a tradition maintained by every subsequent monarch. The building visitors see today is largely the Gothic rebuilding begun by Henry III in 1245.\n\nPoets' Corner has accumulated the remains or memorials of the greatest names in English literature and science. Chaucer, Newton, Darwin, Dickens, Hardy and Hawking all have memorials here.",
+      "directions": {
+        "drive": "Westminster, London. No parking; public transport recommended. SW1P 3PA.",
+        "train": "Westminster Underground (Circle, District, Jubilee lines), 5 min walk.",
+        "bus": "Routes 11, 12, 24, 88, 148, 211 serve Westminster.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Westminster+Abbey,+SW1P+3PA",
+          "google": "https://maps.google.com/maps?q=Westminster+Abbey"
+        }
+      },
+      "openingHours": "Mon-Sat 9:30am-3:30pm (last admission). Closed Sun for worship (visitors welcome for services).",
+      "fees": "Adults \u00a327 \u00b7 Children \u00a312 \u00b7 Under 6 free",
+      "events": [
+        {
+          "name": "Christmas Services at Westminster Abbey",
+          "date": "December 2025",
+          "link": "https://www.westminster-abbey.org"
+        }
+      ]
+    },
+    {
+      "id": "st-pauls-cathedral",
+      "name": "St Paul's Cathedral",
+      "era": "Baroque, built 1675-1710 AD",
+      "badge": "\u26ea",
+      "location": "City of London",
+      "lat": 51.5138,
+      "lng": -0.0984,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/St_Paul%27s_Cathedral_from_Tate_Modern.jpg/640px-St_Paul%27s_Cathedral_from_Tate_Modern.jpg",
+      "tagline": "Wren's masterpiece. Where Nelson and Wellington are buried. Where Charles married Diana.",
+      "description": "St Paul's Cathedral is Christopher Wren's greatest achievement, built after the Great Fire of London destroyed the medieval cathedral in 1666. Its dome -- the second largest in the world after St Peter's in Rome -- has defined the London skyline for 300 years.",
+      "keyDates": [
+        {
+          "year": "1666",
+          "event": "Great Fire of London destroys the medieval St Paul's"
+        },
+        {
+          "year": "1675",
+          "event": "Christopher Wren begins the new cathedral"
+        },
+        {
+          "year": "1710",
+          "event": "St Paul's completed -- Wren's masterpiece"
+        },
+        {
+          "year": "1941",
+          "event": "St Paul's survives the Blitz -- becoming a symbol of national defiance"
+        }
+      ],
+      "heroFact": "During the Blitz in 1940-41, St Paul's was hit by bombs twice and surrounded by fire on all sides. Churchill ordered it to be saved at all costs -- its survival became a symbol of British defiance. The photograph of St Paul's standing amid the flames is one of the most famous images of WWII.",
+      "fullHistory": "The medieval St Paul's Cathedral, a massive Gothic building with the tallest spire in England, burned down in the Great Fire of London in 1666. Christopher Wren was commissioned to design a replacement.\n\nWren's design was revolutionary -- a baroque dome inspired by St Peter's in Rome, but distinctly English in character. The cathedral took 35 years to build and Wren lived to see it completed. He is buried in the crypt beneath, with an epitaph that reads 'Si monumentum requiris, circumspice' -- 'If you seek his monument, look around you'.\n\nNelson and Wellington are buried in the crypt. Charles and Diana married here in 1981. The Whispering Gallery inside the dome is one of London's great acoustic curiosities.",
+      "directions": {
+        "drive": "City of London. Very limited parking. EC4M 8AD.",
+        "train": "St Paul's Underground (Central line), 2 min walk. City Thameslink or Blackfriars overground.",
+        "bus": "Routes 4, 11, 15, 23, 26 serve St Paul's.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=St+Pauls+Cathedral,+EC4M+8AD",
+          "google": "https://maps.google.com/maps?q=St+Pauls+Cathedral+London"
+        }
+      },
+      "openingHours": "Mon-Sat 8:30am-4:30pm (last admission). Closed Sun except for services.",
+      "fees": "Adults \u00a323 \u00b7 Children \u00a310.50 \u00b7 Under 6 free",
+      "events": [
+        {
+          "name": "Christmas at St Paul's",
+          "date": "December 2025",
+          "link": "https://www.stpauls.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "greenwich-naval-college",
+      "name": "Old Royal Naval College Greenwich",
+      "era": "Baroque, built 1694-1712 AD",
+      "badge": "\u2693",
+      "location": "Greenwich, London",
+      "lat": 51.4827,
+      "lng": -0.0099,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Old_Royal_Naval_College_%28ORNC%29_from_Island_Gardens.jpg/640px-Old_Royal_Naval_College_%28ORNC%29_from_Island_Gardens.jpg",
+      "tagline": "The finest baroque ensemble in Britain. Where Nelson lay in state. Wren's greatest urban achievement.",
+      "description": "The Old Royal Naval College at Greenwich is the finest baroque architectural ensemble in Britain, designed by Christopher Wren and completed by Hawksmoor and Vanbrugh. It was here that Nelson's body lay in state after Trafalgar, and here that the Painted Hall -- described as the Sistine Chapel of England -- was created.",
+      "keyDates": [
+        {
+          "year": "1694",
+          "event": "William and Mary commission Wren to build the Royal Naval Hospital"
+        },
+        {
+          "year": "1712",
+          "event": "The complex completed by Hawksmoor and Vanbrugh"
+        },
+        {
+          "year": "1806",
+          "event": "Nelson's body lies in state in the Painted Hall after Trafalgar"
+        },
+        {
+          "year": "1997",
+          "event": "UNESCO World Heritage Site designation as part of Maritime Greenwich"
+        }
+      ],
+      "heroFact": "The Painted Hall took artist James Thornhill 19 years to complete. He was paid one pound per square yard for the walls and two pounds for the ceiling. He crawled across scaffolding for nearly two decades to create what is called the Sistine Chapel of England.",
+      "fullHistory": "The Royal Naval Hospital at Greenwich was designed by Christopher Wren as an act of charity for disabled and elderly sailors. He designed it around the Queen's House (which Queen Mary insisted must not be obscured) creating two magnificent baroque wings.\n\nThe Painted Hall -- designed as a dining room but too grand ever to be used -- is one of the most spectacular interiors in England. Artist James Thornhill spent 19 years painting every surface with allegorical scenes celebrating British naval power.\n\nNelson's body lay in state here for three days after Trafalgar in 1806, with thousands queuing to pay respects. The complex is now part of the University of Greenwich and Trinity Laban Conservatoire.",
+      "directions": {
+        "drive": "King William Walk, Greenwich. SE10 9NN.",
+        "train": "Cutty Sark DLR station, 3 min walk. Greenwich rail/DLR, 5 min walk.",
+        "bus": "Routes 177, 180, 188, 199, 386 serve Greenwich.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Old+Royal+Naval+College,+SE10+9NN",
+          "google": "https://maps.google.com/maps?q=Old+Royal+Naval+College+Greenwich"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (grounds). Painted Hall: daily 10am-5pm.",
+      "fees": "Grounds free. Painted Hall: Adults \u00a313 \u00b7 Children \u00a36.50",
+      "events": [
+        {
+          "name": "Greenwich+Docklands International Festival",
+          "date": "June 2025",
+          "link": "https://www.ornc.org"
+        }
+      ]
+    },
+    {
+      "id": "monument-great-fire",
+      "name": "The Monument to the Great Fire",
+      "era": "Baroque, built 1671-1677 AD",
+      "badge": "\ud83d\udd25",
+      "location": "City of London",
+      "lat": 51.5101,
+      "lng": -0.0861,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Monument_to_the_Great_Fire_of_London.jpg/640px-Monument_to_the_Great_Fire_of_London.jpg",
+      "tagline": "202 feet tall. 202 feet from where the Great Fire started. Every inch tells the story.",
+      "description": "The Monument to the Great Fire of London is a hollow Doric column designed by Christopher Wren and Robert Hooke, standing 202 feet tall -- exactly the distance from its base to the bakery in Pudding Lane where the Great Fire began in 1666. It is the tallest isolated stone column in the world.",
+      "keyDates": [
+        {
+          "year": "2 Sep 1666",
+          "event": "Great Fire of London begins in a bakery in Pudding Lane"
+        },
+        {
+          "year": "1671",
+          "event": "Construction of The Monument begins"
+        },
+        {
+          "year": "1677",
+          "event": "Monument completed with 311 steps to the viewing gallery"
+        },
+        {
+          "year": "2021",
+          "event": "Monument reopened after major restoration"
+        }
+      ],
+      "heroFact": "If The Monument were laid on its side, pointing towards Pudding Lane, its tip would touch the exact spot where the Great Fire began. Wren and Hooke designed this geometry deliberately -- it is a scientific instrument as well as a memorial.",
+      "fullHistory": "The Great Fire of London burned for four days in September 1666, destroying 13,200 houses, 87 churches and St Paul's Cathedral. It began in a bakery in Pudding Lane and swept westward through the medieval city driven by an east wind.\n\nChristopher Wren and Robert Hooke designed The Monument as both a memorial and a scientific instrument. The hollow column was used for gravity experiments and barometric pressure measurements. Its height of 202 feet exactly equals the distance to the starting point of the fire.\n\nClimbing the 311 steps to the viewing gallery rewards visitors with spectacular views over the City of London, much changed since 1666 but still following the same medieval street pattern.",
+      "directions": {
+        "drive": "Fish Street Hill, City of London. EC3R 8AH.",
+        "train": "Monument Underground (District and Circle lines), 2 min walk.",
+        "bus": "Routes 15, 17, 521 serve Monument.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=The+Monument,+EC3R+8AH",
+          "google": "https://maps.google.com/maps?q=The+Monument+London"
+        }
+      },
+      "openingHours": "Daily 9:30am-6pm (Apr-Sep), 9:30am-5:30pm (Oct-Mar)",
+      "fees": "Adults \u00a36 \u00b7 Children \u00a33 \u00b7 Joint ticket with Tower Bridge available",
+      "events": []
+    },
+    {
+      "id": "banqueting-house",
+      "name": "Banqueting House",
+      "era": "Stuart, built 1619-1622 AD",
+      "badge": "\ud83d\udc51",
+      "location": "Whitehall, London",
+      "lat": 51.5038,
+      "lng": -0.1264,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Banqueting_house_2.jpg/640px-Banqueting_house_2.jpg",
+      "tagline": "Where Rubens painted the ceiling. Where King Charles I stepped out to his execution.",
+      "description": "Banqueting House is the only remaining part of the Palace of Whitehall, the principal royal residence for 150 years. Designed by Inigo Jones, it was the first purely Renaissance building in England. King Charles I was executed on a scaffold outside its window in 1649.",
+      "keyDates": [
+        {
+          "year": "1619",
+          "event": "Inigo Jones begins designing Banqueting House for James I"
+        },
+        {
+          "year": "1635",
+          "event": "Peter Paul Rubens completes the magnificent ceiling paintings"
+        },
+        {
+          "year": "1649",
+          "event": "King Charles I executed on a scaffold outside the window"
+        },
+        {
+          "year": "1698",
+          "event": "Palace of Whitehall burns down; Banqueting House alone survives"
+        }
+      ],
+      "heroFact": "On 30 January 1649, King Charles I walked through Banqueting House for the last time, past the ceiling Rubens had painted glorifying his father's divine right to rule, and out through a first-floor window onto the scaffold where he was beheaded.",
+      "fullHistory": "Banqueting House was designed by Inigo Jones for James I, introducing pure Italian Renaissance architecture to England for the first time. It was used for court entertainments, royal ceremonies and the spectacular masques of Ben Jonson.\n\nCharles I commissioned Peter Paul Rubens to paint the magnificent ceiling, which depicts the apotheosis of his father James I -- celebrating the divine right of kings. The irony of what followed was profound: the king who commissioned this celebration of royal power was executed outside its window.\n\nThe Palace of Whitehall burned to the ground in 1698, but Banqueting House -- built of stone rather than timber -- survived. It stands today as the most important single building in English architectural history.",
+      "directions": {
+        "drive": "Whitehall, Westminster. SW1A 2ER.",
+        "train": "Westminster or Embankment Underground, 10 min walk. Charing Cross rail, 10 min walk.",
+        "bus": "Routes 3, 11, 12, 24, 53, 87, 88, 159 serve Whitehall.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Banqueting+House,+SW1A+2ER",
+          "google": "https://maps.google.com/maps?q=Banqueting+House+Whitehall"
+        }
+      },
+      "openingHours": "Mon-Sun 10am-5pm (check for closures for government events)",
+      "fees": "Adults \u00a38 \u00b7 Children free",
+      "events": [
+        {
+          "name": "Banqueting House Candlelit Tours",
+          "date": "Various 2025",
+          "link": "https://www.hrp.org.uk/banqueting-house"
+        }
+      ]
+    },
+    {
+      "id": "apsley-house",
+      "name": "Apsley House",
+      "era": "Georgian, rebuilt 1828 AD",
+      "badge": "\u2694",
+      "location": "Hyde Park Corner, London",
+      "lat": 51.5027,
+      "lng": -0.1527,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Apsley_House%2C_London.jpg/640px-Apsley_House%2C_London.jpg",
+      "tagline": "No. 1, London. The Duke of Wellington's home. The greatest military collection in Britain.",
+      "description": "Apsley House was the London home of the Duke of Wellington, hero of Waterloo. Known as 'No. 1, London' because it was the first house encountered after the toll gates, it houses Wellington's extraordinary collection of paintings, silver and porcelain, many given by grateful European monarchs after Napoleon's defeat.",
+      "keyDates": [
+        {
+          "year": "1778",
+          "event": "Apsley House built by Robert Adam for Baron Apsley"
+        },
+        {
+          "year": "1817",
+          "event": "Duke of Wellington purchases the house"
+        },
+        {
+          "year": "1828",
+          "event": "Remodelled by Benjamin Wyatt; Waterloo Gallery added"
+        },
+        {
+          "year": "1947",
+          "event": "Given to the nation by the 7th Duke of Wellington"
+        }
+      ],
+      "heroFact": "Napoleon's marble statue -- 11 feet tall, nude -- stands in the stairwell at Apsley House. Wellington bought it for a bargain price when Napoleon's enemies refused it after his defeat. The conqueror of Napoleon displayed his likeness in his own home.",
+      "fullHistory": "Apsley House was originally built by Robert Adam in the 1770s. The Duke of Wellington purchased it in 1817 after his triumph over Napoleon at Waterloo.\n\nWellington remodelled it lavishly, adding the Waterloo Gallery to display the extraordinary paintings given to him by European monarchs grateful for Napoleon's defeat. The gallery contains works by Velazquez, Rubens and Goya.\n\nThe most extraordinary object in the house is Antonio Canova's colossal nude statue of Napoleon, standing 11 feet tall. Napoleon disliked it intensely; Wellington bought it cheaply and placed it prominently in his stairwell.",
+      "directions": {
+        "drive": "Hyde Park Corner, London. W1J 7NT.",
+        "train": "Hyde Park Corner Underground (Piccadilly line), 2 min walk.",
+        "bus": "Routes 2, 9, 10, 14, 16, 19, 22, 36 serve Hyde Park Corner.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Apsley+House,+W1J+7NT",
+          "google": "https://maps.google.com/maps?q=Apsley+House+London"
+        }
+      },
+      "openingHours": "Wed-Sun 11am-5pm (Apr-Oct), 11am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a312.50 \u00b7 Children \u00a36.30 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Waterloo Day Events",
+          "date": "June 2025",
+          "link": "https://www.english-heritage.org.uk/apsley-house"
+        }
+      ]
+    },
+    {
+      "id": "kenwood-house",
+      "name": "Kenwood House",
+      "era": "Georgian, remodelled 1764-1779",
+      "badge": "\ud83c\udfa8",
+      "location": "Hampstead, London",
+      "lat": 51.5716,
+      "lng": -0.1681,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Kenwood_House_-_geograph.org.uk.jpg/640px-Kenwood_House_-_geograph.org.uk.jpg",
+      "tagline": "Robert Adam's finest interior. The Iveagh Bequest. Rembrandt on Hampstead Heath.",
+      "description": "Kenwood House is a magnificent neoclassical villa on the edge of Hampstead Heath, remodelled by Robert Adam for the Earl of Mansfield. It houses the Iveagh Bequest -- one of the greatest private art collections ever given to the nation -- including works by Rembrandt, Vermeer and Gainsborough.",
+      "keyDates": [
+        {
+          "year": "1764",
+          "event": "Robert Adam begins remodelling Kenwood for the Earl of Mansfield"
+        },
+        {
+          "year": "1781",
+          "event": "Lord Mansfield's ruling in the Somerset case effectively ends slavery in England"
+        },
+        {
+          "year": "1927",
+          "event": "Earl of Iveagh bequeaths the house and art collection to the nation"
+        },
+        {
+          "year": "Present",
+          "event": "Free entry to house and collection; popular summer concerts on the lake"
+        }
+      ],
+      "heroFact": "Lord Mansfield, who owned Kenwood, gave the legal ruling in the Somerset case in 1772 that effectively made slavery unenforceable in England -- one of the first legal blows against the British slave trade.",
+      "fullHistory": "Kenwood House stands on the northern edge of Hampstead Heath with magnificent views across London. Robert Adam remodelled it between 1764 and 1779, creating his characteristic interiors of pastel colours, delicate plasterwork and perfect proportions.\n\nLord Mansfield, the Lord Chief Justice who gave the Somerset ruling, lived here throughout his time on the bench. His great-niece, Dido Elizabeth Belle -- the mixed-race daughter of a naval captain and an enslaved woman -- was raised here and is depicted in a famous portrait.\n\nThe Iveagh Bequest -- left by the Earl of Iveagh in 1927 -- includes Rembrandt's self-portrait, Vermeer's Guitar Player, and works by Reynolds, Gainsborough and Van Dyck. Entry is free.",
+      "directions": {
+        "drive": "Hampstead Lane, London. NW3 7JR.",
+        "train": "Golders Green or Hampstead Underground (Northern line), then walk across the Heath.",
+        "bus": "Routes 210, 214, C11 serve Kenwood.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Kenwood+House,+NW3+7JR",
+          "google": "https://maps.google.com/maps?q=Kenwood+House+Hampstead"
+        }
+      },
+      "openingHours": "House: daily 10am-5pm (Apr-Oct), 10am-4pm (Nov-Mar). Grounds: dawn-dusk.",
+      "fees": "Free",
+      "events": [
+        {
+          "name": "Kenwood Summer Concerts",
+          "date": "June-August 2025",
+          "link": "https://www.english-heritage.org.uk/kenwood"
+        }
+      ]
+    },
+    {
+      "id": "ham-house",
+      "name": "Ham House",
+      "era": "Stuart, built 1610 AD",
+      "badge": "\ud83c\udf39",
+      "location": "Richmond, London",
+      "lat": 51.4388,
+      "lng": -0.3063,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ham_House_from_the_south.jpg/640px-Ham_House_from_the_south.jpg",
+      "tagline": "The most complete Stuart house in England. Where political intrigue met outrageous luxury.",
+      "description": "Ham House is the most complete surviving 17th-century house in England, built in 1610 and lavishly expanded by the Duchess of Lauderdale in the 1670s. Its interiors -- crammed with original furnishings, textiles and paintings -- are among the most authentic Stuart rooms anywhere in the world.",
+      "keyDates": [
+        {
+          "year": "1610",
+          "event": "Ham House built for Sir Thomas Vavasour"
+        },
+        {
+          "year": "1670s",
+          "event": "Elizabeth Murray, Duchess of Lauderdale, transforms it into a palace of luxury"
+        },
+        {
+          "year": "1948",
+          "event": "Given to the National Trust"
+        },
+        {
+          "year": "Present",
+          "event": "One of the best-preserved 17th-century houses in Europe"
+        }
+      ],
+      "heroFact": "The Duchess of Lauderdale was one of the most powerful women in Restoration England, described by contemporaries as 'violent' and 'imperious'. She and her husband were members of the Cabal -- Charles II's inner circle of five advisors whose initials spelled the word.",
+      "fullHistory": "Ham House was built in 1610 on the banks of the Thames at Richmond. It was transformed in the 1670s by Elizabeth Murray, Duchess of Lauderdale, who spent lavishly on making it one of the most fashionable houses in England.\n\nThe Duchess was a formidable political operator, a member of Charles II's inner circle, and a woman of legendary extravagance. She filled Ham House with the finest Dutch and Flemish paintings, the most expensive textiles, and furniture of extraordinary quality.\n\nBecause the house passed quietly through the centuries without major alteration, Ham preserves an extraordinarily complete picture of how a great Stuart house looked and functioned.",
+      "directions": {
+        "drive": "Ham Street, Richmond. TW10 7RS.",
+        "train": "Richmond station (Overground and Underground), then bus or 1.5 mile walk.",
+        "bus": "Route 371 serves Ham.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Ham+House,+TW10+7RS",
+          "google": "https://maps.google.com/maps?q=Ham+House+Richmond"
+        }
+      },
+      "openingHours": "House: Mon-Wed, Sat-Sun 11am-5pm (Mar-Oct). Garden: daily 10am-5pm.",
+      "fees": "Adults \u00a317 \u00b7 Children \u00a38.50 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Ham House Ghost Tours",
+          "date": "October 2025",
+          "link": "https://www.nationaltrust.org.uk/ham-house"
+        }
+      ]
+    },
+    {
+      "id": "syon-house",
+      "name": "Syon House",
+      "era": "Tudor/Georgian, 16th century",
+      "badge": "\ud83e\udd9a",
+      "location": "Brentford, London",
+      "lat": 51.4778,
+      "lng": -0.328,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Syon_House.jpg/640px-Syon_House.jpg",
+      "tagline": "Robert Adam's most dazzling commission. Where Lady Jane Grey accepted the crown. The last ducal residence in London.",
+      "description": "Syon House is the London home of the Dukes of Northumberland and the last great privately owned ducal house in London. Robert Adam transformed its interiors between 1762 and 1769 into a sequence of five rooms that represent the pinnacle of neoclassical design. Lady Jane Grey accepted the English crown here in 1553.",
+      "keyDates": [
+        {
+          "year": "1553",
+          "event": "Lady Jane Grey accepts the crown at Syon House -- she would reign nine days"
+        },
+        {
+          "year": "1762",
+          "event": "Robert Adam begins transforming the interiors for the Duke of Northumberland"
+        },
+        {
+          "year": "1769",
+          "event": "Adam's five state rooms completed -- his greatest domestic achievement"
+        },
+        {
+          "year": "Present",
+          "event": "Still the private home of the Dukes of Northumberland"
+        }
+      ],
+      "heroFact": "Henry VIII's body stopped at Syon overnight on its way to Windsor for burial. By the next morning his coffin had burst open -- a macabre echo of the prophecy made by a friar that dogs would lick his blood.",
+      "fullHistory": "Syon House was originally a medieval convent, dissolved by Henry VIII in 1539. It passed through various royal hands before the Percy family -- Dukes of Northumberland -- acquired it and have held it ever since.\n\nRobert Adam's transformation of the interiors between 1762 and 1769 produced five state rooms of extraordinary variety and brilliance -- the ante-room with its gilded columns, the red drawing room, the long gallery -- each in a different classical style.\n\nThe grounds were landscaped by Capability Brown and include the Great Conservatory, one of the earliest large glass and metal structures in the world.",
+      "directions": {
+        "drive": "London Road, Brentford. TW8 8JF.",
+        "train": "Kew Bridge station, 15 min walk. Gunnersbury Underground (District line), 20 min walk.",
+        "bus": "Routes 237, 267 serve Syon Lane.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Syon+House,+TW8+8JF",
+          "google": "https://maps.google.com/maps?q=Syon+House+Brentford"
+        }
+      },
+      "openingHours": "House: Wed-Thu, Sun 11am-5pm (Mar-Oct). Gardens: daily 10am-5pm.",
+      "fees": "House and gardens: Adults \u00a317 \u00b7 Children \u00a39",
+      "events": [
+        {
+          "name": "Syon Park Fireworks",
+          "date": "November 2025",
+          "link": "https://www.syonpark.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "eltham-palace",
+      "name": "Eltham Palace",
+      "era": "Medieval and Art Deco, 14th century",
+      "badge": "\ud83c\udfad",
+      "location": "Eltham, London",
+      "lat": 51.4505,
+      "lng": 0.0521,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Eltham_Palace.jpg/640px-Eltham_Palace.jpg",
+      "tagline": "A medieval great hall inside an Art Deco mansion. Henry VIII's childhood home meets 1930s Hollywood glamour.",
+      "description": "Eltham Palace is one of the strangest and most fascinating historic houses in England -- a medieval great hall built for Edward IV and Henry VIII's childhood home, now fused with a 1930s Art Deco mansion of extraordinary glamour built by the Courtauld family.",
+      "keyDates": [
+        {
+          "year": "1305",
+          "event": "Palace at Eltham first recorded as a royal residence"
+        },
+        {
+          "year": "1480",
+          "event": "Edward IV builds the magnificent Great Hall"
+        },
+        {
+          "year": "1933",
+          "event": "Stephen and Virginia Courtauld lease the ruined palace and build Art Deco mansion within it"
+        },
+        {
+          "year": "1995",
+          "event": "English Heritage restore the palace; opened to the public"
+        }
+      ],
+      "heroFact": "The Courtaulds kept a pet ring-tailed lemur named Mah-Jongg, who had his own heated quarters next to the owner's bedroom, decorated in the same Art Deco style as the rest of the house.",
+      "fullHistory": "Eltham Palace was a major royal residence from the 14th to early 16th century. Henry VIII spent much of his childhood here before Hampton Court became his preferred residence.\n\nThe palace fell into disuse after Henry VIII and was in ruins by the 17th century. In 1933 Stephen and Virginia Courtauld leased the site and built a glamorous Art Deco mansion within the surviving medieval walls, incorporating the great hall into their design.\n\nThe contrast between the medieval hammer-beam roof of Edward IV's great hall and the streamlined Deco interiors -- black-and-gold bathroom, circular dining room, futuristic entrance hall -- is extraordinary and uniquely English.",
+      "directions": {
+        "drive": "Court Road, Eltham. SE9 5QE.",
+        "train": "Eltham station (Charing Cross line), 10 min walk.",
+        "bus": "Routes 124, 132, 161, 286, 314 serve Eltham.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Eltham+Palace,+SE9+5QE",
+          "google": "https://maps.google.com/maps?q=Eltham+Palace"
+        }
+      },
+      "openingHours": "Sun-Thu 10am-5pm (Apr-Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a317.70 \u00b7 Children \u00a310.60 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Eltham Palace 1930s Weekend",
+          "date": "September 2025",
+          "link": "https://www.english-heritage.org.uk/eltham"
+        }
+      ]
+    },
+    {
+      "id": "kew-palace",
+      "name": "Kew Palace",
+      "era": "Jacobean, built 1631 AD",
+      "badge": "\ud83c\udf3a",
+      "location": "Kew, London",
+      "lat": 51.4843,
+      "lng": -0.2931,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Kew_Palace.jpg/640px-Kew_Palace.jpg",
+      "tagline": "The smallest royal palace. Where George III lost his mind. Where the royal family hid from London.",
+      "description": "Kew Palace is the smallest of the royal palaces, a Jacobean mansion built in 1631 that became a favourite retreat for George III and his family. It was here that George III suffered his famous episodes of madness, and here that Queen Charlotte died in 1818.",
+      "keyDates": [
+        {
+          "year": "1631",
+          "event": "The Dutch House (later Kew Palace) built for Samuel Fortrey"
+        },
+        {
+          "year": "1729",
+          "event": "Royal family begins using Kew as a summer retreat"
+        },
+        {
+          "year": "1788",
+          "event": "George III's first major episode of madness occurs at Kew"
+        },
+        {
+          "year": "1818",
+          "event": "Queen Charlotte dies at Kew Palace"
+        }
+      ],
+      "heroFact": "During George III's episodes of madness at Kew, his physicians applied treatments that today would be considered torture -- restraints, blistering, purging. His illness was probably porphyria, a metabolic condition. The king was treated as a madman who needed to be controlled, not a patient who needed care.",
+      "fullHistory": "The Dutch House was built in 1631 by a London merchant of Dutch origin and acquired by the royal family in 1729 as a summer retreat within the grounds of Kew.\n\nGeorge III and his large family used Kew extensively. The king's episodes of mental illness -- probably caused by porphyria rather than true insanity -- were treated here with the brutal medical practices of the age.\n\nThe palace is set within the Royal Botanic Gardens at Kew, itself a UNESCO World Heritage Site. The combination of the smallest royal palace and the world's most important botanical garden makes Kew one of London's great heritage experiences.",
+      "directions": {
+        "drive": "Kew Road, Richmond. TW9 3AB.",
+        "train": "Kew Gardens Underground (District line), 10 min walk.",
+        "bus": "Routes 65, 110, 237, 267, 391 serve Kew.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Kew+Palace,+TW9+3AB",
+          "google": "https://maps.google.com/maps?q=Kew+Palace+Richmond"
+        }
+      },
+      "openingHours": "Palace: daily 10am-5pm (Apr-Sep). Kew Gardens required for access.",
+      "fees": "Included in Kew Gardens entry: Adults \u00a322 \u00b7 Children \u00a36",
+      "events": [
+        {
+          "name": "Kew Gardens Christmas at Kew",
+          "date": "November-January 2025",
+          "link": "https://www.hrp.org.uk/kew-palace"
+        }
+      ]
+    },
+    {
+      "id": "guildhall",
+      "name": "Guildhall",
+      "era": "Medieval, built 1411-1440 AD",
+      "badge": "\ud83c\udfdb",
+      "location": "City of London",
+      "lat": 51.5155,
+      "lng": -0.0924,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Guildhall_London_-_geograph.org.uk.jpg/640px-Guildhall_London_-_geograph.org.uk.jpg",
+      "tagline": "Heart of the City for 800 years. Where Lady Jane Grey was tried. Where Churchill received the Freedom of London.",
+      "description": "Guildhall has been the seat of the government of the City of London since the 12th century. Its medieval great hall -- the only secular stone building to survive the Great Fire of 1666 -- has been the site of state trials, royal banquets and civic ceremonies for 600 years.",
+      "keyDates": [
+        {
+          "year": "1128",
+          "event": "First recorded Guildhall on this site"
+        },
+        {
+          "year": "1411-1440",
+          "event": "The current great hall built in Perpendicular Gothic style"
+        },
+        {
+          "year": "1553",
+          "event": "Lady Jane Grey tried and condemned at Guildhall"
+        },
+        {
+          "year": "1666",
+          "event": "Great Fire of London destroys the roof but the walls survive"
+        }
+      ],
+      "heroFact": "Guildhall's great hall is the only secular stone structure to have survived the Great Fire of 1666 -- though it lost its roof. The medieval walls, strengthened by later repairs, still stand. In the undercroft beneath, you can still see Roman remains from the ancient amphitheatre of Londinium.",
+      "fullHistory": "The Guildhall has been the administrative centre of the City of London -- the ancient 'Square Mile' -- since at least the 12th century. The current great hall was built between 1411 and 1440 in Perpendicular Gothic style.\n\nIt has been the site of state trials including those of Lady Jane Grey, Anne Askew and Archbishop Cranmer. Henry VIII banqueted here. Nelson was given a state funeral here. Churchill received the Freedom of London in its hall.\n\nBeneath the hall, the Roman amphitheatre of ancient Londinium was discovered in 1988. The remains are visible in the Guildhall Art Gallery below.",
+      "directions": {
+        "drive": "Gresham Street, City of London. EC2V 7HH.",
+        "train": "Bank or St Paul's Underground (Central/Northern lines), 5 min walk. Moorgate Underground, 5 min walk.",
+        "bus": "Routes 8, 25, 56, 100, 242 serve the area.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Guildhall,+EC2V+7HH",
+          "google": "https://maps.google.com/maps?q=Guildhall+London"
+        }
+      },
+      "openingHours": "Mon-Sat 10am-5pm (when not in use for events)",
+      "fees": "Free",
+      "events": [
+        {
+          "name": "Lord Mayor's Show",
+          "date": "November 2025",
+          "link": "https://www.cityoflondon.gov.uk"
+        }
+      ]
+    },
+    {
+      "id": "sutton-house",
+      "name": "Sutton House",
+      "era": "Tudor, built 1535 AD",
+      "badge": "\ud83c\udfe0",
+      "location": "Hackney, London",
+      "lat": 51.5487,
+      "lng": -0.0558,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Sutton_House_Hackney.jpg/640px-Sutton_House_Hackney.jpg",
+      "tagline": "The oldest surviving Tudor house in east London. Hidden in Hackney for 500 years.",
+      "description": "Sutton House is the oldest surviving house in east London, built in 1535 by Sir Ralph Sadleir, secretary of state to Henry VIII. Hidden in plain sight in Hackney, it has survived extraordinary transformations over 500 years -- Georgian alterations, Victorian subdivision, squatters and now National Trust ownership.",
+      "keyDates": [
+        {
+          "year": "1535",
+          "event": "Sir Ralph Sadleir builds the house in Hackney"
+        },
+        {
+          "year": "1550s",
+          "event": "Sutton House passes through several prominent Tudor families"
+        },
+        {
+          "year": "1980s",
+          "event": "Squatters occupy the derelict building and create anarchic murals"
+        },
+        {
+          "year": "1990",
+          "event": "National Trust opens Sutton House to the public"
+        }
+      ],
+      "heroFact": "In the 1980s, when the house was derelict and awaiting demolition, squatters moved in and created extraordinary murals throughout the historic rooms. Rather than destroying them, the National Trust preserved some as a record of the building's 20th-century history.",
+      "fullHistory": "Sutton House was built in 1535 by Sir Ralph Sadleir, one of the most powerful figures in Henry VIII's court. Hackney was then a village of wealthy merchants and courtiers, just outside London.\n\nThe house changed hands many times, its historic interiors surviving various alterations. By the 20th century it was subdivided and later abandoned entirely.\n\nIn the 1980s squatters occupied the empty building and created murals throughout. When the National Trust took over in 1990 they made the remarkable decision to preserve some of these alongside the Tudor linenfold panelling -- creating a house that tells the full story of all its centuries.",
+      "directions": {
+        "drive": "2-4 Homerton High Street, Hackney. E9 6JQ.",
+        "train": "Hackney Central Overground, 5 min walk.",
+        "bus": "Routes 30, 236, 254, 394 serve Hackney.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Sutton+House,+E9+6JQ",
+          "google": "https://maps.google.com/maps?q=Sutton+House+Hackney"
+        }
+      },
+      "openingHours": "Wed-Sun 11am-5pm",
+      "fees": "Adults \u00a38 \u00b7 Children \u00a34 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Sutton House Halloween",
+          "date": "October 2025",
+          "link": "https://www.nationaltrust.org.uk/sutton-house"
+        }
+      ]
+    },
+    {
+      "id": "chiswick-house",
+      "name": "Chiswick House",
+      "era": "Palladian, built 1725-1729",
+      "badge": "\ud83c\udfdb",
+      "location": "Chiswick, London",
+      "lat": 51.4884,
+      "lng": -0.2633,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Chiswick_House_-_geograph.org.uk.jpg/640px-Chiswick_House_-_geograph.org.uk.jpg",
+      "tagline": "The first Palladian villa in England. Built to hold art, host friends and inspire architects for 300 years.",
+      "description": "Chiswick House is the first and finest Palladian villa in England, designed and built by the 3rd Earl of Burlington between 1725 and 1729 as a setting for his art collection and a temple to the arts. It inspired a generation of English architects and helped define the Georgian style.",
+      "keyDates": [
+        {
+          "year": "1725",
+          "event": "Lord Burlington begins designing Chiswick House"
+        },
+        {
+          "year": "1729",
+          "event": "Chiswick House completed; William Kent designs the gardens"
+        },
+        {
+          "year": "1789",
+          "event": "Charles James Fox and other Whig politicians use it as a meeting place"
+        },
+        {
+          "year": "1956",
+          "event": "English Heritage takes over and begins restoration"
+        }
+      ],
+      "heroFact": "Lord Burlington designed Chiswick House himself, inspired by Andrea Palladio's Villa Rotonda in Vicenza. He was 24 years old. The building he created at 24 influenced English architecture for the next 100 years.",
+      "fullHistory": "Lord Burlington designed Chiswick House after his Grand Tour of Italy, where he had studied Palladio's buildings intensely. At 24, he produced a design of extraordinary sophistication -- a small domed villa with a central octagonal hall and richly decorated state rooms.\n\nWilliam Kent designed the gardens, creating one of the earliest landscape gardens in England -- a reaction against the formal French style of Versailles.\n\nChiswick House became a meeting place for the Whig politicians and intellectuals of Georgian England. Fox, Sheridan and Canning all gathered here. Later Dukes of Devonshire added wings (since demolished) and the house fell into decay before English Heritage took it over.",
+      "directions": {
+        "drive": "Burlington Lane, Chiswick. W4 2RP.",
+        "train": "Chiswick station (Overground), 10 min walk. Gunnersbury Underground (District line), 15 min walk.",
+        "bus": "Routes E3, 190, 272 serve Chiswick.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Chiswick+House,+W4+2RP",
+          "google": "https://maps.google.com/maps?q=Chiswick+House+London"
+        }
+      },
+      "openingHours": "House: Wed-Sun 10am-5pm (Apr-Oct). Gardens: daily 7am-dusk.",
+      "fees": "Adults \u00a311 \u00b7 Children \u00a36.60 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Chiswick House and Gardens Festival",
+          "date": "June 2025",
+          "link": "https://www.english-heritage.org.uk/chiswick-house"
+        }
+      ]
+    },
+    {
+      "id": "jewel-tower",
+      "name": "Jewel Tower",
+      "era": "Medieval, built 1365 AD",
+      "badge": "\ud83d\udc8e",
+      "location": "Westminster, London",
+      "lat": 51.4972,
+      "lng": -0.1262,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Jewel_Tower.jpg/640px-Jewel_Tower.jpg",
+      "tagline": "One of only two medieval palace buildings to survive the 1834 Parliament fire. Edward III's private treasury.",
+      "description": "The Jewel Tower is one of the least-visited and most historically significant buildings in London -- one of only two surviving parts of the medieval Palace of Westminster. Built in 1365 to house Edward III's personal treasury, it survived the fire that destroyed Parliament in 1834 and still stands beside the Houses of Parliament.",
+      "keyDates": [
+        {
+          "year": "1365",
+          "event": "Edward III builds the Jewel Tower to house his personal treasure"
+        },
+        {
+          "year": "1621",
+          "event": "Becomes the repository for records of the House of Lords"
+        },
+        {
+          "year": "1834",
+          "event": "Palace of Westminster burns to the ground; the Jewel Tower survives"
+        },
+        {
+          "year": "Present",
+          "event": "One of only two medieval palace buildings remaining"
+        }
+      ],
+      "heroFact": "In 1365, Edward III stored \u00a3200,000 worth of jewels, gold, silver and personal valuables in the Jewel Tower -- in today's money, roughly \u00a3200 million. The moat that surrounds the tower still contains evidence of medieval fish -- Edward stocked it with carp and bream for his table.",
+      "fullHistory": "The Jewel Tower was built in 1365 as a detached treasury for Edward III's personal possessions -- jewels, plate, furs and clothing -- separate from the main Palace of Westminster.\n\nAfter Edward IV it was used for various royal purposes and then, from 1621, as the repository for House of Lords records. Over 4,000 parliamentary records were stored here.\n\nWhen the Palace of Westminster burned down catastrophically in 1834, the Jewel Tower was saved by its thick medieval walls and the moat that still surrounds it. Together with Westminster Hall, it is one of only two medieval palace buildings remaining -- a fragment of what was once the grandest royal palace in England.",
+      "directions": {
+        "drive": "Abingdon Street, Westminster. SW1P 3JX.",
+        "train": "Westminster Underground (Circle, District, Jubilee lines), 5 min walk.",
+        "bus": "Routes 3, 12, 53, 87, 88, 148, 159, 211 serve Westminster.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Jewel+Tower,+SW1P+3JX",
+          "google": "https://maps.google.com/maps?q=Jewel+Tower+Westminster"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-5pm (Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a37.50 \u00b7 Children \u00a34.50 \u00b7 EH members free",
+      "events": []
+    }
+  ],
+  "quizzes": {
+    "tower-of-london": [
+      {
+        "q": "When did William the Conqueror begin building the Tower of London?",
+        "opts": [
+          "1066",
+          "1086",
+          "1100",
+          "1154"
+        ],
+        "correct": 0,
+        "fact": "William the Conqueror began the White Tower immediately after the Conquest in 1066, with construction completed around 1097."
+      },
+      {
+        "q": "Which two of Henry VIII's wives were executed at the Tower?",
+        "opts": [
+          "Anne Boleyn and Catherine Howard",
+          "Catherine of Aragon and Jane Seymour",
+          "Anne of Cleves and Catherine Parr",
+          "Jane Seymour and Anne Boleyn"
+        ],
+        "correct": 0,
+        "fact": "Anne Boleyn and Catherine Howard, Henry's second and fifth wives, were both executed on Tower Green and buried in the Chapel Royal of St Peter ad Vincula."
+      },
+      {
+        "q": "What are the Tower's guards officially called?",
+        "opts": [
+          "Yeoman Warders",
+          "Beefeaters",
+          "Yeomen of the Guard",
+          "Tower Guards"
+        ],
+        "correct": 0,
+        "fact": "The Tower's guards are officially called Yeoman Warders, though they are popularly known as Beefeaters. They have guarded the Tower since 1485."
+      },
+      {
+        "q": "Who was the last prisoner held in the Tower of London?",
+        "opts": [
+          "Rudolf Hess in 1941",
+          "Napoleon Bonaparte",
+          "Adolf Hitler",
+          "Lord Haw-Haw"
+        ],
+        "correct": 0,
+        "fact": "Rudolf Hess, Hitler's deputy, was briefly imprisoned in the Tower in 1941 after flying to Scotland in a bizarre peace mission."
+      }
+    ],
+    "westminster-abbey": [
+      {
+        "q": "Which king was crowned at Westminster Abbey in 1066, beginning a tradition that continues today?",
+        "opts": [
+          "William the Conqueror",
+          "Edward the Confessor",
+          "Harold II",
+          "Henry I"
+        ],
+        "correct": 0,
+        "fact": "William the Conqueror was crowned at Westminster Abbey on Christmas Day 1066, beginning an unbroken tradition of coronations that continues to this day."
+      },
+      {
+        "q": "Who founded Westminster Abbey around 960 AD?",
+        "opts": [
+          "Edward the Confessor",
+          "St Augustine",
+          "William the Conqueror",
+          "King Alfred"
+        ],
+        "correct": 0,
+        "fact": "Westminster Abbey was founded as a Benedictine monastery around 960 AD. Edward the Confessor magnificently rebuilt it in the 1040s and was buried there."
+      },
+      {
+        "q": "What is Poets' Corner?",
+        "opts": [
+          "The area housing remains and memorials to great literary and scientific figures",
+          "A garden outside the abbey",
+          "A medieval library",
+          "A chapter of monks dedicated to literature"
+        ],
+        "correct": 0,
+        "fact": "Poets' Corner is the section of Westminster Abbey where Chaucer, Newton, Darwin, Dickens, Hardy and many others have memorials or are buried."
+      },
+      {
+        "q": "How many monarchs are buried at Westminster Abbey?",
+        "opts": [
+          "17",
+          "10",
+          "25",
+          "8"
+        ],
+        "correct": 0,
+        "fact": "17 monarchs are buried at Westminster Abbey, from Henry III to George II."
+      }
+    ],
+    "st-pauls-cathedral": [
+      {
+        "q": "What destroyed the medieval St Paul's Cathedral in 1666?",
+        "opts": [
+          "The Great Fire of London",
+          "A lightning strike",
+          "Deliberate demolition",
+          "The English Civil War"
+        ],
+        "correct": 0,
+        "fact": "The medieval St Paul's Cathedral, then the tallest building in London, was destroyed in the Great Fire of London on 4 September 1666."
+      },
+      {
+        "q": "Who designed the current St Paul's Cathedral?",
+        "opts": [
+          "Christopher Wren",
+          "Inigo Jones",
+          "Nicholas Hawksmoor",
+          "John Vanbrugh"
+        ],
+        "correct": 0,
+        "fact": "Christopher Wren designed the new St Paul's Cathedral following the Great Fire. It took 35 years to build and was completed in 1710."
+      },
+      {
+        "q": "What does Wren's epitaph in the crypt say in English?",
+        "opts": [
+          "If you seek his monument, look around you",
+          "Here lies Christopher Wren",
+          "Greater love hath no man",
+          "In God we trust"
+        ],
+        "correct": 0,
+        "fact": "Wren's epitaph reads 'Si monumentum requiris, circumspice' -- 'If you seek his monument, look around you.' The cathedral itself is his memorial."
+      },
+      {
+        "q": "St Paul's became a symbol of national defiance during which event?",
+        "opts": [
+          "The Blitz in 1940-41",
+          "The Great Fire of 1666",
+          "The English Civil War",
+          "The First World War"
+        ],
+        "correct": 0,
+        "fact": "During the Blitz, St Paul's was hit twice and surrounded by fire. Churchill ordered it saved at all costs. Its survival became a symbol of British defiance."
+      }
+    ],
+    "greenwich-naval-college": [
+      {
+        "q": "Who commissioned the Old Royal Naval College at Greenwich?",
+        "opts": [
+          "William and Mary",
+          "Charles II",
+          "Henry VIII",
+          "Elizabeth I"
+        ],
+        "correct": 0,
+        "fact": "William and Mary commissioned Christopher Wren to build the Royal Naval Hospital at Greenwich in 1694."
+      },
+      {
+        "q": "What is the Painted Hall sometimes called?",
+        "opts": [
+          "The Sistine Chapel of England",
+          "The English Versailles",
+          "The Naval Pantheon",
+          "The Maritime Museum"
+        ],
+        "correct": 0,
+        "fact": "The Painted Hall is often called the Sistine Chapel of England for its extraordinary painted ceiling and walls by James Thornhill."
+      },
+      {
+        "q": "Who lay in state at the Painted Hall in 1806?",
+        "opts": [
+          "Admiral Nelson after Trafalgar",
+          "The Duke of Wellington after Waterloo",
+          "William IV",
+          "George III"
+        ],
+        "correct": 0,
+        "fact": "Admiral Nelson's body lay in state in the Painted Hall for three days after the Battle of Trafalgar in 1806, with thousands queuing to pay their respects."
+      },
+      {
+        "q": "How long did James Thornhill spend painting the Painted Hall?",
+        "opts": [
+          "19 years",
+          "5 years",
+          "35 years",
+          "10 years"
+        ],
+        "correct": 0,
+        "fact": "James Thornhill spent 19 years painting the Painted Hall, crawling across scaffolding to reach every surface. He was paid one pound per square yard for walls, two for the ceiling."
+      }
+    ],
+    "monument-great-fire": [
+      {
+        "q": "Where did the Great Fire of London begin in 1666?",
+        "opts": [
+          "A bakery in Pudding Lane",
+          "A tavern in Cheapside",
+          "A warehouse on the Thames",
+          "A forge in Smithfield"
+        ],
+        "correct": 0,
+        "fact": "The Great Fire began in a bakery on Pudding Lane on the night of 2 September 1666."
+      },
+      {
+        "q": "How tall is The Monument?",
+        "opts": [
+          "202 feet",
+          "100 feet",
+          "300 feet",
+          "150 feet"
+        ],
+        "correct": 0,
+        "fact": "The Monument stands exactly 202 feet tall -- the same as the distance from its base to the bakery in Pudding Lane where the fire started."
+      },
+      {
+        "q": "How many steps are there inside The Monument?",
+        "opts": [
+          "311",
+          "200",
+          "366",
+          "250"
+        ],
+        "correct": 0,
+        "fact": "The Monument has 311 steps leading to the viewing gallery at the top."
+      },
+      {
+        "q": "Who designed The Monument alongside Christopher Wren?",
+        "opts": [
+          "Robert Hooke",
+          "Nicholas Hawksmoor",
+          "John Vanbrugh",
+          "Inigo Jones"
+        ],
+        "correct": 0,
+        "fact": "The Monument was designed by Christopher Wren and his colleague Robert Hooke, who also used it as a scientific instrument for gravity and barometric experiments."
+      }
+    ],
+    "banqueting-house": [
+      {
+        "q": "Who designed Banqueting House for James I?",
+        "opts": [
+          "Inigo Jones",
+          "Christopher Wren",
+          "Nicholas Hawksmoor",
+          "Robert Adam"
+        ],
+        "correct": 0,
+        "fact": "Inigo Jones designed Banqueting House for James I between 1619 and 1622, introducing pure Italian Renaissance architecture to England."
+      },
+      {
+        "q": "Who painted the magnificent ceiling of Banqueting House?",
+        "opts": [
+          "Peter Paul Rubens",
+          "Anthony van Dyck",
+          "Hans Holbein",
+          "Diego Velazquez"
+        ],
+        "correct": 0,
+        "fact": "Peter Paul Rubens painted the ceiling of Banqueting House between 1630 and 1635, depicting the apotheosis of James I."
+      },
+      {
+        "q": "What historic event took place outside Banqueting House in 1649?",
+        "opts": [
+          "The execution of King Charles I",
+          "The coronation of Charles II",
+          "The Great Fire of London",
+          "The Gunpowder Plot"
+        ],
+        "correct": 0,
+        "fact": "King Charles I walked through Banqueting House for the last time on 30 January 1649, then stepped out through a first-floor window onto the scaffold where he was beheaded."
+      },
+      {
+        "q": "What happened to the Palace of Whitehall in 1698?",
+        "opts": [
+          "It burned to the ground; only Banqueting House survived",
+          "It was demolished by order of Parliament",
+          "It was converted into government offices",
+          "It was given to the Church of England"
+        ],
+        "correct": 0,
+        "fact": "The Palace of Whitehall burned down in 1698. Banqueting House, built of stone, was the only part to survive."
+      }
+    ],
+    "apsley-house": [
+      {
+        "q": "What is Apsley House's famous alternative address?",
+        "opts": [
+          "No. 1, London",
+          "The First House",
+          "Wellington House",
+          "Hyde Park Mansion"
+        ],
+        "correct": 0,
+        "fact": "Apsley House was known as 'No. 1, London' because it was the first house encountered entering London after the toll gates at Hyde Park Corner."
+      },
+      {
+        "q": "Whose colossal nude statue stands in the stairwell of Apsley House?",
+        "opts": [
+          "Napoleon Bonaparte",
+          "Julius Caesar",
+          "Duke of Wellington",
+          "George III"
+        ],
+        "correct": 0,
+        "fact": "A colossal 11-foot nude marble statue of Napoleon by Canova stands in Wellington's stairwell. Napoleon disliked it; Wellington bought it cheaply after Napoleon's defeat."
+      },
+      {
+        "q": "Who was Apsley House originally built for?",
+        "opts": [
+          "Baron Apsley, by Robert Adam",
+          "The Duke of Wellington",
+          "Cardinal Wolsey",
+          "Lord Chatham"
+        ],
+        "correct": 0,
+        "fact": "Apsley House was originally built for Baron Apsley by Robert Adam in the 1770s. Wellington purchased it in 1817."
+      },
+      {
+        "q": "Why did European monarchs give Wellington paintings after 1815?",
+        "opts": [
+          "As gifts of gratitude for defeating Napoleon at Waterloo",
+          "As payment for military service",
+          "Because he specifically requested them",
+          "As diplomatic exchanges"
+        ],
+        "correct": 0,
+        "fact": "European monarchs gave Wellington extraordinary gifts -- including paintings, silver and porcelain -- out of gratitude for his defeat of Napoleon at Waterloo in 1815."
+      }
+    ],
+    "kenwood-house": [
+      {
+        "q": "Who remodelled Kenwood House between 1764 and 1779?",
+        "opts": [
+          "Robert Adam",
+          "Christopher Wren",
+          "Capability Brown",
+          "Humphry Repton"
+        ],
+        "correct": 0,
+        "fact": "Robert Adam remodelled Kenwood for the Earl of Mansfield between 1764 and 1779, creating his characteristic interiors of delicate plasterwork and perfect proportions."
+      },
+      {
+        "q": "What is the Iveagh Bequest?",
+        "opts": [
+          "An art collection including Rembrandt and Vermeer given to the nation in 1927",
+          "A library of medieval manuscripts",
+          "A collection of armour and weapons",
+          "An archive of naval records"
+        ],
+        "correct": 0,
+        "fact": "The Iveagh Bequest was left to the nation by the Earl of Iveagh in 1927. It includes Rembrandt's self-portrait, Vermeer's Guitar Player, and works by Gainsborough and Van Dyck."
+      },
+      {
+        "q": "What significant legal ruling did Lord Mansfield of Kenwood give in 1772?",
+        "opts": [
+          "That slavery was unenforceable in England, in the Somerset case",
+          "That Catholics could vote in England",
+          "That women could own property",
+          "That Parliament could not be dissolved without consent"
+        ],
+        "correct": 0,
+        "fact": "Lord Mansfield gave the Somerset ruling in 1772, effectively making slavery unenforceable in England -- one of the first legal blows against the British slave trade."
+      },
+      {
+        "q": "What is the entry fee for Kenwood House and its art collection?",
+        "opts": [
+          "Free",
+          "Adults \u00a312",
+          "Adults \u00a38",
+          "Adults \u00a316"
+        ],
+        "correct": 0,
+        "fact": "Entry to Kenwood House and the Iveagh Bequest is completely free -- one of the great art experiences in London at no cost."
+      }
+    ],
+    "ham-house": [
+      {
+        "q": "When was Ham House built?",
+        "opts": [
+          "1610",
+          "1660",
+          "1550",
+          "1700"
+        ],
+        "correct": 0,
+        "fact": "Ham House was built in 1610 for Sir Thomas Vavasour, and later transformed by the Duchess of Lauderdale in the 1670s."
+      },
+      {
+        "q": "Who transformed Ham House into a palace of luxury in the 1670s?",
+        "opts": [
+          "Elizabeth Murray, Duchess of Lauderdale",
+          "Catherine of Braganza",
+          "Barbara Villiers",
+          "Lady Castlemaine"
+        ],
+        "correct": 0,
+        "fact": "Elizabeth Murray, Duchess of Lauderdale, transformed Ham House in the 1670s, filling it with the finest Dutch paintings, expensive textiles and extraordinary furniture."
+      },
+      {
+        "q": "Why are Ham House's interiors so historically significant?",
+        "opts": [
+          "They are the most complete surviving 17th-century interiors in England",
+          "They were designed by Christopher Wren",
+          "They contain the oldest wooden floors in England",
+          "They were used for James I's court masques"
+        ],
+        "correct": 0,
+        "fact": "Ham House passed quietly through the centuries without major alteration, preserving an extraordinarily complete picture of how a great Stuart house looked and functioned."
+      },
+      {
+        "q": "What political organisation was the Duchess of Lauderdale part of?",
+        "opts": [
+          "The Cabal -- Charles II's inner circle of five advisors",
+          "The Privy Council",
+          "The Long Parliament",
+          "The Green Ribbon Club"
+        ],
+        "correct": 0,
+        "fact": "The Duchess's husband was a member of the Cabal -- Charles II's inner circle whose initials (Clifford, Arlington, Buckingham, Ashley, Lauderdale) spelled the word."
+      }
+    ],
+    "syon-house": [
+      {
+        "q": "Who accepted the English crown at Syon House in 1553?",
+        "opts": [
+          "Lady Jane Grey",
+          "Mary I",
+          "Elizabeth I",
+          "Catherine Howard"
+        ],
+        "correct": 0,
+        "fact": "Lady Jane Grey accepted the English crown at Syon House in 1553. She reigned for nine days before being overthrown by Mary I."
+      },
+      {
+        "q": "Who transformed Syon's interiors between 1762 and 1769?",
+        "opts": [
+          "Robert Adam",
+          "Capability Brown",
+          "Christopher Wren",
+          "Inigo Jones"
+        ],
+        "correct": 0,
+        "fact": "Robert Adam transformed Syon's interiors for the Duke of Northumberland between 1762 and 1769, creating five state rooms of extraordinary variety and brilliance."
+      },
+      {
+        "q": "What macabre event occurred at Syon when Henry VIII's body stopped there?",
+        "opts": [
+          "His coffin burst open overnight",
+          "His body was found the wrong way round",
+          "The coffin was stolen and recovered",
+          "Lightning struck the chapel"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII's body stopped at Syon overnight on its way to Windsor. By morning his coffin had burst open -- echoing a prophecy made against him by a Franciscan friar."
+      },
+      {
+        "q": "Who landscaped Syon's grounds?",
+        "opts": [
+          "Capability Brown",
+          "Humphry Repton",
+          "William Kent",
+          "Charles Bridgeman"
+        ],
+        "correct": 0,
+        "fact": "Capability Brown landscaped Syon's grounds, and also designed the spectacular Great Conservatory -- one of the earliest large glass and metal structures in the world."
+      }
+    ],
+    "eltham-palace": [
+      {
+        "q": "Who built the great hall at Eltham Palace?",
+        "opts": [
+          "Edward IV",
+          "Henry VIII",
+          "Henry IV",
+          "Richard II"
+        ],
+        "correct": 0,
+        "fact": "Edward IV built the magnificent hammer-beam great hall at Eltham around 1480. Henry VIII spent much of his childhood at the palace."
+      },
+      {
+        "q": "Who built the Art Deco mansion within Eltham Palace in 1933?",
+        "opts": [
+          "Stephen and Virginia Courtauld",
+          "Lord Beaverbrook",
+          "The Duke of Westminster",
+          "Lord Rothermere"
+        ],
+        "correct": 0,
+        "fact": "Stephen and Virginia Courtauld leased the ruined palace in 1933 and built a glamorous Art Deco mansion incorporating the surviving medieval structures."
+      },
+      {
+        "q": "What unusual pet did the Courtaulds keep at Eltham?",
+        "opts": [
+          "A ring-tailed lemur named Mah-Jongg",
+          "A Bengal tiger",
+          "A chimpanzee",
+          "A cassowary"
+        ],
+        "correct": 0,
+        "fact": "The Courtaulds kept a pet ring-tailed lemur named Mah-Jongg, who had his own heated quarters decorated in Art Deco style next to the owners' bedroom."
+      },
+      {
+        "q": "What makes Eltham Palace architecturally unique?",
+        "opts": [
+          "A medieval great hall fused with a 1930s Art Deco mansion",
+          "A Norman keep with a Georgian interior",
+          "A Tudor exterior with a Victorian interior",
+          "A Roman wall within a Victorian building"
+        ],
+        "correct": 0,
+        "fact": "Eltham's extraordinary combination of a medieval hammer-beam great hall and Art Deco 1930s interiors is completely unique in England."
+      }
+    ],
+    "kew-palace": [
+      {
+        "q": "Kew Palace is notable for being what?",
+        "opts": [
+          "The smallest of the royal palaces",
+          "The oldest royal palace",
+          "The only royal palace open every day",
+          "The only royal palace built of brick"
+        ],
+        "correct": 0,
+        "fact": "Kew Palace is the smallest of the royal palaces, a relatively modest Jacobean mansion compared with Hampton Court or Windsor Castle."
+      },
+      {
+        "q": "Which king suffered famous episodes of illness at Kew Palace?",
+        "opts": [
+          "George III",
+          "George IV",
+          "William IV",
+          "George II"
+        ],
+        "correct": 0,
+        "fact": "George III suffered his famous episodes of mental illness -- probably caused by porphyria -- at Kew. His treatments there were brutal by modern standards."
+      },
+      {
+        "q": "When was Kew Palace originally built?",
+        "opts": [
+          "1631",
+          "1689",
+          "1714",
+          "1760"
+        ],
+        "correct": 0,
+        "fact": "The Dutch House (later Kew Palace) was built in 1631 for Samuel Fortrey, a London merchant of Dutch origin."
+      },
+      {
+        "q": "What UNESCO World Heritage Site surrounds Kew Palace?",
+        "opts": [
+          "The Royal Botanic Gardens at Kew",
+          "Richmond Park",
+          "Hampton Court Gardens",
+          "The Thames River Heritage Corridor"
+        ],
+        "correct": 0,
+        "fact": "Kew Palace sits within the Royal Botanic Gardens at Kew, designated a UNESCO World Heritage Site in 2003 for its outstanding botanical and landscape significance."
+      }
+    ],
+    "guildhall": [
+      {
+        "q": "What is the Guildhall the seat of?",
+        "opts": [
+          "The City of London Corporation",
+          "The Houses of Parliament",
+          "The Archbishop of Canterbury",
+          "The Lord Chancellor"
+        ],
+        "correct": 0,
+        "fact": "The Guildhall has been the administrative centre of the City of London -- the ancient Square Mile -- since at least the 12th century."
+      },
+      {
+        "q": "Which famous prisoner was tried and condemned at Guildhall in 1553?",
+        "opts": [
+          "Lady Jane Grey",
+          "Thomas More",
+          "Thomas Cromwell",
+          "Archbishop Cranmer"
+        ],
+        "correct": 0,
+        "fact": "Lady Jane Grey was tried at Guildhall in 1553 and condemned to death, following her nine-day reign as queen."
+      },
+      {
+        "q": "What remarkable discovery was made beneath the Guildhall in 1988?",
+        "opts": [
+          "The Roman amphitheatre of ancient Londinium",
+          "A Viking ship burial",
+          "A Norman crypt",
+          "A medieval plague pit"
+        ],
+        "correct": 0,
+        "fact": "The Roman amphitheatre of ancient Londinium was discovered beneath the Guildhall in 1988. Its remains are now visible in the Guildhall Art Gallery."
+      },
+      {
+        "q": "The Guildhall great hall is the only what to survive the Great Fire of 1666?",
+        "opts": [
+          "Secular stone building",
+          "Medieval church",
+          "Royal residence",
+          "City guild hall"
+        ],
+        "correct": 0,
+        "fact": "The Guildhall great hall is the only secular stone building to have survived the Great Fire of London in 1666 -- though it lost its roof."
+      }
+    ],
+    "sutton-house": [
+      {
+        "q": "When was Sutton House built?",
+        "opts": [
+          "1535",
+          "1600",
+          "1450",
+          "1680"
+        ],
+        "correct": 0,
+        "fact": "Sutton House was built in 1535 by Sir Ralph Sadleir, secretary of state to Henry VIII, in what was then the village of Hackney."
+      },
+      {
+        "q": "What makes Sutton House significant?",
+        "opts": [
+          "It is the oldest surviving house in east London",
+          "It is the oldest house in England",
+          "It was London's first public house",
+          "It was Christopher Wren's home"
+        ],
+        "correct": 0,
+        "fact": "Sutton House is the oldest surviving house in east London, remarkably preserved through 500 years of changing ownership."
+      },
+      {
+        "q": "What unusual decision did the National Trust make about the 1980s squatters' murals?",
+        "opts": [
+          "They preserved some alongside the Tudor features",
+          "They destroyed them all before opening",
+          "They turned them into an exhibition",
+          "They sued the squatters for damages"
+        ],
+        "correct": 0,
+        "fact": "When the National Trust took over in 1990 they preserved some squatters' murals from the 1980s alongside the Tudor linenfold panelling, creating a house that tells the story of all its centuries."
+      },
+      {
+        "q": "For whom did Sir Ralph Sadleir work when he built Sutton House?",
+        "opts": [
+          "Henry VIII",
+          "Henry VII",
+          "Edward VI",
+          "Mary I"
+        ],
+        "correct": 0,
+        "fact": "Sir Ralph Sadleir was secretary of state to Henry VIII, one of the most powerful figures in the Tudor court, when he built Sutton House in 1535."
+      }
+    ],
+    "chiswick-house": [
+      {
+        "q": "Who designed Chiswick House between 1725 and 1729?",
+        "opts": [
+          "The 3rd Earl of Burlington",
+          "Christopher Wren",
+          "Robert Adam",
+          "William Kent"
+        ],
+        "correct": 0,
+        "fact": "Lord Burlington designed Chiswick House himself, aged just 24, inspired by his study of Palladio's buildings during his Grand Tour of Italy."
+      },
+      {
+        "q": "Which Italian architect inspired Chiswick House's design?",
+        "opts": [
+          "Andrea Palladio",
+          "Michelangelo",
+          "Bernini",
+          "Bramante"
+        ],
+        "correct": 0,
+        "fact": "Lord Burlington was inspired by Andrea Palladio, particularly his Villa Rotonda in Vicenza, and designed Chiswick House as England's first Palladian villa."
+      },
+      {
+        "q": "What architectural significance does Chiswick House hold?",
+        "opts": [
+          "It is the first Palladian villa in England",
+          "It is the oldest surviving Georgian house",
+          "It was the first house to use Portland stone",
+          "It was the first house with central heating"
+        ],
+        "correct": 0,
+        "fact": "Chiswick House is the first and finest Palladian villa in England, inspiring a generation of English architects and helping define the Georgian style."
+      },
+      {
+        "q": "Who designed the innovative landscape gardens at Chiswick?",
+        "opts": [
+          "William Kent",
+          "Capability Brown",
+          "Humphry Repton",
+          "Charles Bridgeman"
+        ],
+        "correct": 0,
+        "fact": "William Kent designed the gardens at Chiswick, creating one of the earliest English landscape gardens -- a reaction against the formal French style of Versailles."
+      }
+    ],
+    "jewel-tower": [
+      {
+        "q": "When was the Jewel Tower built?",
+        "opts": [
+          "1365",
+          "1066",
+          "1265",
+          "1485"
+        ],
+        "correct": 0,
+        "fact": "The Jewel Tower was built in 1365 for Edward III as a detached treasury for his personal possessions -- jewels, plate, furs and clothing."
+      },
+      {
+        "q": "What survived the catastrophic Palace of Westminster fire in 1834?",
+        "opts": [
+          "The Jewel Tower and Westminster Hall only",
+          "The entire palace",
+          "Only the Jewel Tower",
+          "Only Westminster Hall"
+        ],
+        "correct": 0,
+        "fact": "When the Palace of Westminster burned down in 1834, only two medieval buildings survived: the Jewel Tower and Westminster Hall."
+      },
+      {
+        "q": "What was the Jewel Tower used for from 1621 onwards?",
+        "opts": [
+          "Repository for House of Lords records",
+          "As a prison for political prisoners",
+          "As a royal wardrobe",
+          "As a treasury for the Bank of England"
+        ],
+        "correct": 0,
+        "fact": "From 1621 the Jewel Tower served as the repository for House of Lords records. Over 4,000 parliamentary records were stored here."
+      },
+      {
+        "q": "What surrounds the Jewel Tower that helped it survive the 1834 fire?",
+        "opts": [
+          "A moat, originally stocked with fish for Edward III's table",
+          "A thick earthwork bank",
+          "A ring of stone walls",
+          "A network of underground tunnels"
+        ],
+        "correct": 0,
+        "fact": "The Jewel Tower is surrounded by a moat that Edward III stocked with carp and bream for his table. The moat helped protect it during the 1834 fire."
+      }
+    ]
+  },
+  "wordSearches": {
+    "tower-of-london": {
+      "words": [
+        "BEEFEATER",
+        "BOLEYN",
+        "CROWN",
+        "RAVEN",
+        "TRAITOR"
+      ],
+      "clues": [
+        "Nickname for the Yeoman Warders",
+        "Queen executed on Tower Green",
+        "The jewels housed in the Tower",
+        "Birds whose presence protects the Tower",
+        "Gate through which prisoners entered by boat"
+      ]
+    },
+    "westminster-abbey": {
+      "words": [
+        "CORONATION",
+        "EDWARD",
+        "CHAUCER",
+        "NEWTON",
+        "GOTHIC"
+      ],
+      "clues": [
+        "What has happened here since 1066",
+        "Confessor who rebuilt the abbey",
+        "Poet buried in Poets Corner",
+        "Scientist with a memorial here",
+        "Architectural style of the building"
+      ]
+    },
+    "st-pauls-cathedral": {
+      "words": [
+        "WREN",
+        "DOME",
+        "NELSON",
+        "BLITZ",
+        "CRYPT"
+      ],
+      "clues": [
+        "Architect who designed the cathedral",
+        "The defining architectural feature",
+        "Admiral buried in the cathedral",
+        "WWII bombing campaign it survived",
+        "Where Wellington and Nelson are buried"
+      ]
+    },
+    "greenwich-naval-college": {
+      "words": [
+        "THORNHILL",
+        "NELSON",
+        "PAINTED",
+        "WREN",
+        "BAROQUE"
+      ],
+      "clues": [
+        "Artist who spent 19 years on the hall",
+        "Admiral who lay in state here",
+        "Type of hall that is its centrepiece",
+        "Architect who designed the complex",
+        "Architectural style of the buildings"
+      ]
+    },
+    "monument-great-fire": {
+      "words": [
+        "PUDDING",
+        "HOOKE",
+        "COLUMN",
+        "WREN",
+        "FIRE"
+      ],
+      "clues": [
+        "Lane where the fire started",
+        "Scientist who co-designed the Monument",
+        "Type of structure it is",
+        "Co-architect of the Monument",
+        "What the monument commemorates"
+      ]
+    },
+    "banqueting-house": {
+      "words": [
+        "JONES",
+        "RUBENS",
+        "CHARLES",
+        "MASQUE",
+        "WHITEHALL"
+      ],
+      "clues": [
+        "Architect who designed the building",
+        "Artist who painted the ceiling",
+        "King executed outside the window",
+        "Court entertainment held inside",
+        "Street where the building stands"
+      ]
+    },
+    "apsley-house": {
+      "words": [
+        "NAPOLEON",
+        "CANOVA",
+        "LONDON",
+        "WATERLOO",
+        "ADAM"
+      ],
+      "clues": [
+        "Whose statue stands in the stairwell",
+        "Sculptor who made the statue",
+        "Number One in this city",
+        "Battle that made Wellington famous",
+        "Architect of the original house"
+      ]
+    },
+    "kenwood-house": {
+      "words": [
+        "REMBRANDT",
+        "IVEAGH",
+        "MANSFIELD",
+        "ADAM",
+        "HEATH"
+      ],
+      "clues": [
+        "Artist whose self-portrait is here",
+        "Earl who gave the collection to the nation",
+        "Lord Chief Justice who owned Kenwood",
+        "Architect who remodelled the house",
+        "Common the house overlooks"
+      ]
+    },
+    "ham-house": {
+      "words": [
+        "LAUDERDALE",
+        "STUART",
+        "THAMES",
+        "CHARLES",
+        "DUTCH"
+      ],
+      "clues": [
+        "Duchess who made it a palace",
+        "Era of the finest interiors",
+        "River the house sits beside",
+        "King whose circle the duchess joined",
+        "Paintings that fill the house"
+      ]
+    },
+    "syon-house": {
+      "words": [
+        "ADAM",
+        "PERCY",
+        "JANE",
+        "HENRY",
+        "BROWN"
+      ],
+      "clues": [
+        "Architect who designed the interiors",
+        "Family name of the Dukes of Northumberland",
+        "First name of the nine-day queen",
+        "King whose body burst overnight",
+        "Designer of the grounds"
+      ]
+    },
+    "eltham-palace": {
+      "words": [
+        "EDWARD",
+        "DECO",
+        "COURTAULD",
+        "LEMUR",
+        "HAMMER"
+      ],
+      "clues": [
+        "King who built the great hall",
+        "Art movement of the 1933 mansion",
+        "Family who rebuilt it in the 1930s",
+        "Exotic pet kept in Art Deco quarters",
+        "Type of beam roof in the great hall"
+      ]
+    },
+    "kew-palace": {
+      "words": [
+        "GEORGE",
+        "DUTCH",
+        "ROYAL",
+        "BOTANIC",
+        "PORPHYRIA"
+      ],
+      "clues": [
+        "King who suffered illness here",
+        "Style of the original house",
+        "Type of palace it is",
+        "Type of gardens that surround it",
+        "Probable cause of George III's illness"
+      ]
+    },
+    "guildhall": {
+      "words": [
+        "CITY",
+        "ROMAN",
+        "JANE",
+        "BEEFEATER",
+        "GOTHIC"
+      ],
+      "clues": [
+        "The ancient Square Mile it governs",
+        "Civilisation whose amphitheatre lies beneath",
+        "Queen tried and condemned here",
+        "Not the Tower guards but a... (wrong answer trap)",
+        "Architectural style of the great hall"
+      ]
+    },
+    "sutton-house": {
+      "words": [
+        "SADLEIR",
+        "HACKNEY",
+        "TUDOR",
+        "SQUATTER",
+        "LINENFOLD"
+      ],
+      "clues": [
+        "Courtier who built the house",
+        "Borough where it stands",
+        "Architectural era of the building",
+        "1980s occupants who left murals",
+        "Type of Tudor wall panelling inside"
+      ]
+    },
+    "chiswick-house": {
+      "words": [
+        "BURLINGTON",
+        "PALLADIO",
+        "KENT",
+        "DOME",
+        "VILLA"
+      ],
+      "clues": [
+        "Earl who designed the house",
+        "Italian architect who inspired it",
+        "Designer of the landscape gardens",
+        "Feature inspired by the Pantheon",
+        "Type of house it is"
+      ]
+    },
+    "jewel-tower": {
+      "words": [
+        "EDWARD",
+        "MOAT",
+        "LORDS",
+        "WESTMINSTER",
+        "TREASURY"
+      ],
+      "clues": [
+        "King who built the tower",
+        "Water feature that helped it survive fire",
+        "Parliamentary chamber it served",
+        "Palace it was part of",
+        "Original purpose of the tower"
+      ]
+    }
+  }
+}

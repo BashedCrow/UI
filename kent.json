@@ -1,0 +1,1354 @@
+{
+  "county": {
+    "id": "kent",
+    "name": "Kent",
+    "icon": "\ud83c\udff0",
+    "color": "#1a3a6a"
+  },
+  "sites": [
+    {
+      "id": "dover-castle",
+      "name": "Dover Castle",
+      "era": "Norman, begun 1168 AD",
+      "badge": "\ud83c\udff0",
+      "location": "Dover, Kent",
+      "lat": 51.1279,
+      "lng": 1.3214,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Dover_castle_from_the_air.jpg/640px-Dover_castle_from_the_air.jpg",
+      "tagline": "The key to England. Every conqueror who eyed Britain had to reckon with Dover.",
+      "description": "Dover Castle has guarded the shortest sea crossing to Europe for over 2,000 years. Built on an Iron Age hillfort, transformed by Henry II, expanded through every subsequent era, it houses the secret WWII tunnels from which Dunkirk was coordinated.",
+      "keyDates": [
+        {
+          "year": "1168",
+          "event": "Henry II begins the great stone keep"
+        },
+        {
+          "year": "1216",
+          "event": "Withstands siege by Prince Louis of France"
+        },
+        {
+          "year": "1940",
+          "event": "Operation Dynamo -- Dunkirk evacuation coordinated from the tunnels"
+        }
+      ],
+      "heroFact": "The evacuation of 338,000 Allied troops from Dunkirk in 1940 was coordinated from tunnels deep beneath Dover Castle. Without it, Britain may not have survived.",
+      "fullHistory": "Dover Castle sits on the White Cliffs commanding the Strait of Dover, the narrowest point between England and France. An Iron Age fort and Roman lighthouse stood here long before the Normans arrived.\n\nHenry II built the great keep in the 1180s -- one of the most sophisticated fortifications in medieval Europe. The castle withstood a major French siege in 1216. Successive monarchs added to its defences through every century.\n\nIn WWII, Admiral Ramsay coordinated Operation Dynamo -- the Dunkirk evacuation -- from tunnels carved into the chalk. The secret wartime tunnels are now one of the castle's most dramatic attractions.",
+      "directions": {
+        "drive": "Follow signs from Dover town centre and A2. CT16 1HU.",
+        "train": "Dover Priory station, 30 min walk or taxi.",
+        "bus": "Regular buses from Dover town centre.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Dover+Castle,+CT16+1HU",
+          "google": "https://maps.google.com/maps?q=Dover+Castle+CT16+1HU"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-5pm (Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a326 \u00b7 Children \u00a315.60 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Siege of Dover Castle",
+          "date": "July 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "canterbury-cathedral",
+      "name": "Canterbury Cathedral",
+      "era": "Saxon/Norman, founded 597 AD",
+      "badge": "\u271d",
+      "location": "Canterbury, Kent",
+      "lat": 51.2797,
+      "lng": 1.0829,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg/640px-Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg",
+      "tagline": "Where Thomas Becket was murdered. The most important church in England.",
+      "description": "Canterbury Cathedral is the mother church of the Church of England and the seat of the Archbishop of Canterbury. Founded in 597 AD, it is where Thomas Becket was murdered in 1170, where Chaucer's pilgrims journeyed, and where English Christianity was born.",
+      "keyDates": [
+        {
+          "year": "597 AD",
+          "event": "St Augustine founds the first church at Canterbury"
+        },
+        {
+          "year": "1170",
+          "event": "Archbishop Thomas Becket is murdered in the cathedral"
+        },
+        {
+          "year": "1174",
+          "event": "The choir destroyed by fire and rebuilt in Gothic style"
+        },
+        {
+          "year": "1988",
+          "event": "Designated a UNESCO World Heritage Site"
+        }
+      ],
+      "heroFact": "Four knights murdered Archbishop Thomas Becket inside his own cathedral in 1170, believing they were acting on King Henry II's wishes. Henry did public penance at Becket's tomb, walking barefoot through Canterbury.",
+      "fullHistory": "Canterbury Cathedral was founded by St Augustine in 597 AD when Pope Gregory sent him to convert the English. It became the mother church of English Christianity.\n\nIn 1170 Archbishop Thomas Becket was murdered at the altar by four knights acting on what they believed were Henry II's wishes. Becket was canonised within three years and his shrine became the most visited pilgrimage site in medieval England -- immortalised in Chaucer's Canterbury Tales.\n\nThe cathedral was rebuilt in magnificent Gothic style after a fire in 1174. Its stained glass is among the finest medieval glass in Europe.",
+      "directions": {
+        "drive": "Canterbury city centre, well signposted. CT1 2EH.",
+        "train": "Canterbury East or Canterbury West stations, 10 min walk.",
+        "bus": "Regular services from London Victoria and surrounding towns.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Canterbury+Cathedral,+CT1+2EH",
+          "google": "https://maps.google.com/maps?q=Canterbury+Cathedral"
+        }
+      },
+      "openingHours": "Mon-Sat 9am-5:30pm, Sun 12:30-2:30pm",
+      "fees": "Adults \u00a316 \u00b7 Children \u00a310 \u00b7 Under 5 free",
+      "events": [
+        {
+          "name": "Canterbury Festival",
+          "date": "October 2025",
+          "link": "https://www.canterburyfestival.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "leeds-castle",
+      "name": "Leeds Castle",
+      "era": "Medieval, built 1119 AD",
+      "badge": "\ud83e\udda2",
+      "location": "Maidstone, Kent",
+      "lat": 51.2482,
+      "lng": 0.6272,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Leeds_Castle_main.jpg/640px-Leeds_Castle_main.jpg",
+      "tagline": "Called the loveliest castle in the world. Six medieval queens called it home.",
+      "description": "Leeds Castle sits on two islands in a Kent lake and has been described as the loveliest castle in the world. It was the home of six medieval queens of England and was transformed by Henry VIII as a palace for Catherine of Aragon.",
+      "keyDates": [
+        {
+          "year": "1119",
+          "event": "First stone castle built for Robert de Crevecoeur"
+        },
+        {
+          "year": "1278",
+          "event": "Eleanor of Castile acquires it -- beginning its royal queenly associations"
+        },
+        {
+          "year": "1520",
+          "event": "Henry VIII stays here en route to the Field of the Cloth of Gold"
+        },
+        {
+          "year": "1974",
+          "event": "Given to the Leeds Castle Foundation; opened to the public"
+        }
+      ],
+      "heroFact": "Six consecutive medieval queens of England owned or lived at Leeds Castle -- Eleanor of Castile, Margaret of France, Isabella of France, Philippa of Hainault, Joan of Navarre, and Catherine of Aragon.",
+      "fullHistory": "Leeds Castle was built by Robert de Crevecoeur in 1119 on two islands in the River Len. Its island setting made it both beautiful and highly defensible.\n\nIn 1278 Eleanor of Castile, queen to Edward I, acquired the castle, beginning its remarkable association with English queens. Henry VIII added extensively to the buildings and used it as a luxurious palace and hunting lodge.\n\nAfter centuries of private ownership, the castle was given to the Leeds Castle Foundation in 1974 and opened to the public. Its gardens, lake and parkland make it one of Kent's most visited attractions.",
+      "directions": {
+        "drive": "M20 Junction 8, follow brown signs. ME17 1PL.",
+        "train": "Bearsted station, then castle shuttle bus.",
+        "bus": "National Express and local services from Maidstone.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Leeds+Castle,+ME17+1PL",
+          "google": "https://maps.google.com/maps?q=Leeds+Castle+Kent"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (summer), 10am-4pm (winter)",
+      "fees": "Adults \u00a330 \u00b7 Children \u00a318 \u00b7 Family \u00a385",
+      "events": [
+        {
+          "name": "Leeds Castle Open Air Concert",
+          "date": "July 2025",
+          "link": "https://www.leeds-castle.com"
+        }
+      ]
+    },
+    {
+      "id": "hever-castle",
+      "name": "Hever Castle",
+      "era": "Medieval, built 1270 AD",
+      "badge": "\u2764",
+      "location": "Hever, Kent",
+      "lat": 51.1879,
+      "lng": 0.1003,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hever_Castle_01.jpg/640px-Hever_Castle_01.jpg",
+      "tagline": "Anne Boleyn grew up here. Henry VIII came courting. The rest is history.",
+      "description": "Hever Castle was the childhood home of Anne Boleyn, the second wife of Henry VIII and mother of Elizabeth I. Built in 1270, it later fell into ruin before being lavishly restored by William Waldorf Astor in the early 20th century.",
+      "keyDates": [
+        {
+          "year": "1270",
+          "event": "The original gatehouse and walled bailey built"
+        },
+        {
+          "year": "1462",
+          "event": "The Boleyn family acquires Hever Castle"
+        },
+        {
+          "year": "1536",
+          "event": "Anne Boleyn executed; Henry VIII seizes Hever"
+        },
+        {
+          "year": "1903",
+          "event": "William Waldorf Astor buys and lavishly restores the castle"
+        }
+      ],
+      "heroFact": "Henry VIII courted Anne Boleyn at Hever Castle between 1526 and 1532, writing her passionate love letters. Within four years of their marriage she was executed on his orders.",
+      "fullHistory": "Hever Castle began as a simple fortified house in 1270. The Boleyn family acquired it in 1462 and it became the childhood home of Anne Boleyn.\n\nHenry VIII came to Hever to court Anne between 1526 and 1532. Their marriage transformed England -- Henry broke with Rome to marry her, triggering the English Reformation. Anne gave birth to Elizabeth, the future Elizabeth I. In 1536 Henry had Anne executed on charges widely believed to be fabricated.\n\nThe castle fell into disrepair over the following centuries until American millionaire William Waldorf Astor bought it in 1903 and spent lavishly on restoration and the creation of spectacular gardens.",
+      "directions": {
+        "drive": "B2026 to Hever village. TN8 7NG.",
+        "train": "Hever station, 1 mile walk.",
+        "bus": "Limited local services from Edenbridge.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Hever+Castle,+TN8+7NG",
+          "google": "https://maps.google.com/maps?q=Hever+Castle+TN8+7NG"
+        }
+      },
+      "openingHours": "Daily 10:30am-6pm (Mar-Oct), 10:30am-4pm (Nov-Feb)",
+      "fees": "Adults \u00a322 \u00b7 Children \u00a313 \u00b7 Family \u00a360",
+      "events": [
+        {
+          "name": "Hever Castle Jousting Tournament",
+          "date": "August 2025",
+          "link": "https://www.hevercastle.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "chatham-dockyard",
+      "name": "Chatham Historic Dockyard",
+      "era": "Tudor, founded 1567 AD",
+      "badge": "\u2693",
+      "location": "Chatham, Kent",
+      "lat": 51.3939,
+      "lng": 0.5419,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Chatham_Historic_Dockyard.jpg/640px-Chatham_Historic_Dockyard.jpg",
+      "tagline": "Where Nelson's HMS Victory was built. The yard that ruled the waves for 400 years.",
+      "description": "Chatham Historic Dockyard was one of the most important naval establishments in the world for over 400 years. HMS Victory -- Nelson's flagship at Trafalgar -- was built here in 1765. The dockyard closed in 1984 and is now one of the best-preserved historic naval sites in the world.",
+      "keyDates": [
+        {
+          "year": "1567",
+          "event": "Royal Navy establishes the dockyard at Chatham"
+        },
+        {
+          "year": "1765",
+          "event": "HMS Victory launched from Chatham -- Nelson's future flagship"
+        },
+        {
+          "year": "1805",
+          "event": "Battle of Trafalgar fought; Victory returns to Portsmouth"
+        },
+        {
+          "year": "1984",
+          "event": "Dockyard closes; preserved as a museum"
+        }
+      ],
+      "heroFact": "HMS Victory, the most famous warship in British history, was built at Chatham in 1765. She is still commissioned as an active Royal Navy vessel -- the oldest naval ship still in service anywhere in the world.",
+      "fullHistory": "Chatham Dockyard was established by Henry VIII in the 1540s and formally commissioned in 1567. For over 400 years it was one of the principal bases of the Royal Navy.\n\nHMS Victory was launched from Chatham in 1765, though she is most associated with Portsmouth where she is now preserved. At Chatham, dozens of ships of the line that fought in every major naval engagement from the Armada to Trafalgar were built.\n\nThe dockyard closed in 1984 and has been preserved as a living museum, with its Georgian and Victorian buildings, dry docks and ropemaking facilities all intact.",
+      "directions": {
+        "drive": "Signposted from M2 and Chatham town centre. ME4 4TZ.",
+        "train": "Chatham station, 15 min walk.",
+        "bus": "Regular local bus services.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Chatham+Historic+Dockyard,+ME4+4TZ",
+          "google": "https://maps.google.com/maps?q=Chatham+Historic+Dockyard"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a328 \u00b7 Children \u00a318 \u00b7 Family \u00a378",
+      "events": [
+        {
+          "name": "Trafalgar Festival",
+          "date": "October 2025",
+          "link": "https://www.thedockyard.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "rochester-castle",
+      "name": "Rochester Castle",
+      "era": "Norman, built 1087 AD",
+      "badge": "\ud83d\uddfc",
+      "location": "Rochester, Kent",
+      "lat": 51.3893,
+      "lng": 0.5007,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Rochester_Castle_2013.jpg/640px-Rochester_Castle_2013.jpg",
+      "tagline": "The finest Norman keep in England. Besieged by King John using the fat of forty pigs.",
+      "description": "Rochester Castle has one of the finest Norman keeps in England, standing 34 metres tall with walls 3.7 metres thick. Its most dramatic moment came in 1215 when King John besieged rebel barons who had taken refuge inside, using a remarkable method to bring down the tower.",
+      "keyDates": [
+        {
+          "year": "1087",
+          "event": "First stone keep begun by Bishop Gundulf"
+        },
+        {
+          "year": "1215",
+          "event": "King John besieges rebel barons inside the castle"
+        },
+        {
+          "year": "1264",
+          "event": "Simon de Montfort takes the castle during the Barons' War"
+        },
+        {
+          "year": "1870s",
+          "event": "Ruins given to the town of Rochester"
+        }
+      ],
+      "heroFact": "In 1215 King John undermined Rochester's tower using a tunnel propped with timber, then ordered the fat of 40 pigs used to set the timber alight. The southeast corner of the keep collapsed -- and was rebuilt round rather than square.",
+      "fullHistory": "Rochester Castle was built to guard the strategically vital crossing of the Medway on the road from London to the coast. Bishop Gundulf began the keep in 1087, and it was substantially completed by William of Corbeil in the 1120s.\n\nIn 1215, following the sealing of Magna Carta, rebel barons seized Rochester Castle. King John besieged them and used a remarkable technique -- mining under the corner tower and using pig fat to fire the timbers. The corner tower collapsed. The rebels surrendered. The rebuilt southeastern tower is round rather than square, still visible today.\n\nThe castle fell into disrepair in later centuries and the shell is now maintained by English Heritage.",
+      "directions": {
+        "drive": "Rochester city centre, well signposted. ME1 1SW.",
+        "train": "Rochester station, 5 min walk.",
+        "bus": "Regular services from Chatham and Maidstone.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Rochester+Castle,+ME1+1SW",
+          "google": "https://maps.google.com/maps?q=Rochester+Castle"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-5pm (Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a39 \u00b7 Children \u00a35.40 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Rochester Dickens Festival",
+          "date": "June 2025",
+          "link": "https://www.visitmedway.org"
+        }
+      ]
+    },
+    {
+      "id": "knole-house",
+      "name": "Knole House",
+      "era": "Medieval / Tudor, 1456 AD",
+      "badge": "\ud83e\udd8c",
+      "location": "Sevenoaks, Kent",
+      "lat": 51.2665,
+      "lng": 0.1783,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Knole_House.jpg/640px-Knole_House.jpg",
+      "tagline": "The largest private house in England. 365 rooms, 52 staircases, 7 courtyards.",
+      "description": "Knole is one of England's largest houses, with 365 rooms, 52 staircases and 7 courtyards -- allegedly one for each day, week and day of the year. Home of the Sackville family for 400 years, it is a complete English time capsule spanning six centuries.",
+      "keyDates": [
+        {
+          "year": "1456",
+          "event": "Archbishop Thomas Bourchier builds the first great house"
+        },
+        {
+          "year": "1566",
+          "event": "Elizabeth I gives Knole to Thomas Sackville"
+        },
+        {
+          "year": "1928",
+          "event": "Knole inspires Virginia Woolf's novel Orlando"
+        },
+        {
+          "year": "1946",
+          "event": "Given to the National Trust"
+        }
+      ],
+      "heroFact": "Virginia Woolf set her novel Orlando at Knole, writing it as a love letter to her friend Vita Sackville-West, who had grown up there but could not inherit it because she was a woman.",
+      "fullHistory": "Knole was built by Archbishop Thomas Bourchier in 1456 and remained an archiepiscopal palace until Elizabeth I gave it to Thomas Sackville in 1566. The Sackville family -- later Earls of Dorset and Barons Sackville -- have been associated with it ever since.\n\nThe house is remarkable not just for its size but for its contents, which include one of the most important collections of 17th-century furniture and textiles in England, preserved largely unaltered.\n\nVita Sackville-West, the poet and gardener, grew up at Knole and was heartbroken when she could not inherit it under the law of male primogeniture. Her friend Virginia Woolf immortalised both Vita and Knole in the novel Orlando.",
+      "directions": {
+        "drive": "M25 Junction 5, follow signs to Sevenoaks. TN15 0RP.",
+        "train": "Sevenoaks station, 1.5 miles walk or taxi.",
+        "bus": "Local bus from Sevenoaks.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Knole+House,+TN15+0RP",
+          "google": "https://maps.google.com/maps?q=Knole+House+Sevenoaks"
+        }
+      },
+      "openingHours": "House: Wed-Sun 11am-5pm (Mar-Oct). Park: daily dawn-dusk.",
+      "fees": "Adults \u00a316 \u00b7 Children \u00a38 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Knole Park Deer Rut Season",
+          "date": "October 2025",
+          "link": "https://www.nationaltrust.org.uk/knole"
+        }
+      ]
+    },
+    {
+      "id": "ightham-mote",
+      "name": "Ightham Mote",
+      "era": "Medieval, built c.1320 AD",
+      "badge": "\ud83d\udca7",
+      "location": "Ightham, Kent",
+      "lat": 51.2384,
+      "lng": 0.2102,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ightham_Mote_-_geograph.org.uk.jpg/640px-Ightham_Mote_-_geograph.org.uk.jpg",
+      "tagline": "The most complete medieval manor house in England. Perfectly preserved in a hidden Kent valley.",
+      "description": "Ightham Mote is a moated medieval manor house that has survived almost unchanged since the 14th century. Hidden in a quiet Kent valley, it represents the most complete example of a medieval moated manor in England, with original Great Hall, chapel and courtyard intact.",
+      "keyDates": [
+        {
+          "year": "c.1320",
+          "event": "The first buildings of Ightham Mote constructed"
+        },
+        {
+          "year": "1521",
+          "event": "Sir Richard Clement adds the magnificent Tudor chapel"
+        },
+        {
+          "year": "1953",
+          "event": "American businessman Charles Henry Robinson buys it and saves it"
+        },
+        {
+          "year": "1985",
+          "event": "Given to the National Trust; major restoration begins"
+        }
+      ],
+      "heroFact": "Ightham Mote was saved from ruin by an American, Charles Henry Robinson, who fell in love with it on a visit in 1953. He spent 30 years restoring it before leaving it to the National Trust.",
+      "fullHistory": "Ightham Mote was built around 1320 and has been continuously occupied for over 700 years. Its name comes from 'mote' meaning a meeting place, not from the moat that surrounds it (though the moat is original).\n\nUnlike many medieval houses that were demolished or heavily rebuilt, Ightham Mote survived through benign neglect and the efforts of successive owners who valued its medieval character. Sir Richard Clement added the stunning painted Tudor chapel in 1521.\n\nBy the 20th century the house was in serious decay. American visitor Charles Robinson bought it in 1953 and devoted the rest of his life to its restoration, leaving it to the National Trust in 1985.",
+      "directions": {
+        "drive": "Signposted from A25 between Sevenoaks and Borough Green. TN15 9HH.",
+        "train": "Borough Green station, 2.5 miles. Taxi recommended.",
+        "bus": "Limited local service from Sevenoaks.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Ightham+Mote,+TN15+9HH",
+          "google": "https://maps.google.com/maps?q=Ightham+Mote+Kent"
+        }
+      },
+      "openingHours": "House: Sat-Wed 11am-5pm (Mar-Oct). Garden: daily 10am-5pm.",
+      "fees": "Adults \u00a315 \u00b7 Children \u00a37.50 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Medieval Living History at Ightham",
+          "date": "August 2025",
+          "link": "https://www.nationaltrust.org.uk/ightham-mote"
+        }
+      ]
+    },
+    {
+      "id": "richborough-roman-fort",
+      "name": "Richborough Roman Fort",
+      "era": "Roman, built 43 AD",
+      "badge": "\ud83c\udfdb",
+      "location": "Sandwich, Kent",
+      "lat": 51.3084,
+      "lng": 1.342,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Richborough_Roman_Fort_from_the_air.jpg/640px-Richborough_Roman_Fort_from_the_air.jpg",
+      "tagline": "Where Rome entered Britain. The gateway to an empire for nearly 400 years.",
+      "description": "Richborough Roman Fort is where the Roman invasion of Britain began in 43 AD. The massive walls of the fort that grew from the invasion beachhead still stand, alongside the foundation of a triumphal arch that once celebrated Rome's conquest of Britain.",
+      "keyDates": [
+        {
+          "year": "43 AD",
+          "event": "Emperor Claudius's invasion force of 40,000 lands at Richborough"
+        },
+        {
+          "year": "c.80 AD",
+          "event": "A massive triumphal arch erected to celebrate the conquest"
+        },
+        {
+          "year": "c.280 AD",
+          "event": "The great stone fort walls constructed"
+        },
+        {
+          "year": "410 AD",
+          "event": "Roman forces withdraw from Britain"
+        }
+      ],
+      "heroFact": "The triumphal arch at Richborough was the grandest monument in Roman Britain -- clad in Italian marble and bronze, it could be seen for miles. Only its concrete core survives, but it stood over 25 metres tall.",
+      "fullHistory": "Richborough, known to the Romans as Rutupiae, was the principal entry point to Roman Britain for nearly 400 years. The Emperor Claudius's invasion force landed here in 43 AD.\n\nTo celebrate the conquest, the Romans built a magnificent triumphal arch clad in Italian marble and Carrara marble statuary. It was the first thing visitors from Rome would see as they arrived in Britain, and the last thing they saw when they left.\n\nThe massive stone walls of the fort that now dominate the site were built around 280 AD to defend against Saxon raiders. Within 130 years the Roman occupation of Britain had ended.",
+      "directions": {
+        "drive": "Follow signs from Sandwich town centre. CT13 9JW.",
+        "train": "Sandwich station, 1.5 miles. Taxi recommended.",
+        "bus": "Limited local service from Sandwich.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Richborough+Roman+Fort,+CT13+9JW",
+          "google": "https://maps.google.com/maps?q=Richborough+Roman+Fort"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-5pm (Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a38 \u00b7 Children \u00a34.80 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Roman Living History Day",
+          "date": "May 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "sissinghurst-castle",
+      "name": "Sissinghurst Castle Garden",
+      "era": "Tudor, 16th century",
+      "badge": "\ud83c\udf39",
+      "location": "Cranbrook, Kent",
+      "lat": 51.1091,
+      "lng": 0.5739,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Sissinghurst_Castle_Garden.jpg/640px-Sissinghurst_Castle_Garden.jpg",
+      "tagline": "Created by Vita Sackville-West. The most influential garden in 20th-century England.",
+      "description": "Sissinghurst Castle Garden was created by writer and gardener Vita Sackville-West and her husband Harold Nicolson from the 1930s. A series of outdoor 'rooms' around a Tudor tower, it became the most visited and imitated garden in England.",
+      "keyDates": [
+        {
+          "year": "1560s",
+          "event": "Tudor buildings constructed at Sissinghurst"
+        },
+        {
+          "year": "1930",
+          "event": "Vita Sackville-West and Harold Nicolson buy the ruined estate"
+        },
+        {
+          "year": "1930s-1960s",
+          "event": "Vita creates the garden 'rooms' including the famous White Garden"
+        },
+        {
+          "year": "1967",
+          "event": "Given to the National Trust on Vita's death"
+        }
+      ],
+      "heroFact": "Vita Sackville-West wrote her famous gardening column for The Observer from Sissinghurst for 15 years, making the White Garden one of the most copied garden designs in the world.",
+      "fullHistory": "Sissinghurst Castle was built in the 1560s and later fell into ruin, used as a prison for French captives during the Seven Years War and then as a farm.\n\nIn 1930 Vita Sackville-West and her husband Harold Nicolson bought the abandoned estate. Vita had grown up at Knole but could not inherit it. At Sissinghurst she created the garden of her dreams -- a series of outdoor 'rooms' each with a different character, connected by hedges and paths.\n\nThe famous White Garden -- planted entirely with white and silver flowers and foliage -- became the most influential garden in England and has been imitated worldwide.",
+      "directions": {
+        "drive": "A262 to Sissinghurst village. TN17 2AB.",
+        "train": "Staplehurst station, 8 miles. Taxi recommended.",
+        "bus": "Limited local service from Cranbrook.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Sissinghurst+Castle+Garden,+TN17+2AB",
+          "google": "https://maps.google.com/maps?q=Sissinghurst+Castle+Garden"
+        }
+      },
+      "openingHours": "Daily 11am-5:30pm (Mar-Oct). Closed Nov-Feb.",
+      "fees": "Adults \u00a318 \u00b7 Children \u00a39 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Sissinghurst Spring Plant Fair",
+          "date": "April 2025",
+          "link": "https://www.nationaltrust.org.uk/sissinghurst"
+        }
+      ]
+    },
+    {
+      "id": "walmer-castle",
+      "name": "Walmer Castle",
+      "era": "Tudor, built 1539 AD",
+      "badge": "\u2694",
+      "location": "Walmer, Kent",
+      "lat": 51.1966,
+      "lng": 1.4027,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Walmer_Castle.jpg/640px-Walmer_Castle.jpg",
+      "tagline": "Where the Duke of Wellington died. Henry VIII's fort became England's most gracious official residence.",
+      "description": "Walmer Castle was built by Henry VIII in 1539 as one of his Device Forts against French invasion. It became the official residence of the Lord Warden of the Cinque Ports and was home to William Pitt the Younger, the Duke of Wellington, and Winston Churchill.",
+      "keyDates": [
+        {
+          "year": "1539",
+          "event": "Henry VIII builds Walmer Castle as a coastal artillery fort"
+        },
+        {
+          "year": "1708",
+          "event": "Becomes the official residence of the Lord Warden of the Cinque Ports"
+        },
+        {
+          "year": "1852",
+          "event": "Duke of Wellington dies at Walmer Castle"
+        },
+        {
+          "year": "1941",
+          "event": "Winston Churchill uses Walmer as a wartime retreat"
+        }
+      ],
+      "heroFact": "The Duke of Wellington -- the hero of Waterloo -- died at Walmer Castle in 1852 while eating breakfast in his favourite chair. The chair and the room are preserved exactly as they were.",
+      "fullHistory": "Walmer Castle was built by Henry VIII in 1539 as a circular artillery fort to guard the Downs anchorage. Like Camber Castle to the south, it is one of his 'Device Forts'.\n\nIn 1708 the castle was converted into the official residence of the Lord Warden of the Cinque Ports, one of the most ancient offices in England. The role is now largely ceremonial but the castle remains the Lord Warden's official home.\n\nThe Duke of Wellington was Lord Warden from 1829 until his death in 1852. He loved the castle and died there at breakfast. His rooms are preserved exactly as he left them, including the famous iron camp bed he used throughout his campaigns.",
+      "directions": {
+        "drive": "A258 to Walmer village. CT14 7LJ.",
+        "train": "Walmer station, 10 min walk.",
+        "bus": "Regular services from Dover and Deal.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Walmer+Castle,+CT14+7LJ",
+          "google": "https://maps.google.com/maps?q=Walmer+Castle+Kent"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Sep), 10am-4pm (Oct-Nov). Closed Dec-Mar.",
+      "fees": "Adults \u00a312 \u00b7 Children \u00a37.20 \u00b7 EH members free",
+      "events": [
+        {
+          "name": "Walmer Castle Garden Party",
+          "date": "June 2025",
+          "link": "https://www.english-heritage.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "tonbridge-castle",
+      "name": "Tonbridge Castle",
+      "era": "Norman, built 1066 AD",
+      "badge": "\ud83c\udfef",
+      "location": "Tonbridge, Kent",
+      "lat": 51.1966,
+      "lng": 0.2719,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tonbridge_castle_and_gatehouse.jpg/640px-Tonbridge_castle_and_gatehouse.jpg",
+      "tagline": "One of the finest Norman gatehouses in England. Built the year England was conquered.",
+      "description": "Tonbridge Castle was built immediately after the Norman Conquest to control the vital River Medway crossing on the road from London to the coast. Its massive 13th-century gatehouse is one of the finest examples of Norman military architecture in England.",
+      "keyDates": [
+        {
+          "year": "1066",
+          "event": "William the Conqueror grants land to Richard FitzGilbert who builds the first castle"
+        },
+        {
+          "year": "1088",
+          "event": "Castle besieged during the rebellion against William Rufus"
+        },
+        {
+          "year": "13th century",
+          "event": "The massive stone gatehouse constructed"
+        },
+        {
+          "year": "1793",
+          "event": "A Georgian mansion built within the old walls"
+        }
+      ],
+      "heroFact": "In 1088, just two years after the Conquest, Tonbridge Castle was the focal point of a rebellion against William Rufus. The new king personally led the siege and captured it within two days.",
+      "fullHistory": "Tonbridge Castle was built by Richard FitzGilbert immediately after the Conquest to control the Medway crossing. It was strategically vital -- whoever held Tonbridge controlled movement between London and the Kent coast.\n\nThe castle played a significant role in the rebellions that followed the Conquest, being besieged multiple times. The great stone gatehouse, built in the 13th century, was one of the most formidable in England.\n\nBy the Georgian period the castle was largely ruinous, and a mansion was built within the old walls. The gatehouse survives as a remarkable monument and now houses a local history exhibition.",
+      "directions": {
+        "drive": "Tonbridge town centre, well signposted. TN9 1BG.",
+        "train": "Tonbridge station, 10 min walk.",
+        "bus": "Regular services from Tunbridge Wells and Maidstone.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Tonbridge+Castle,+TN9+1BG",
+          "google": "https://maps.google.com/maps?q=Tonbridge+Castle"
+        }
+      },
+      "openingHours": "Mon-Sat 10am-4pm. Gatehouse and grounds open daily.",
+      "fees": "Adults \u00a34 \u00b7 Children \u00a32 \u00b7 Grounds free",
+      "events": [
+        {
+          "name": "Tonbridge Castle Medieval Fair",
+          "date": "September 2025",
+          "link": "https://www.tonbridgecastle.org"
+        }
+      ]
+    }
+  ],
+  "quizzes": {
+    "dover-castle": [
+      {
+        "q": "Which WWII operation was coordinated from the tunnels beneath Dover Castle?",
+        "opts": [
+          "Operation Dynamo -- the Dunkirk evacuation",
+          "D-Day landings",
+          "Operation Sea Lion",
+          "Operation Overlord"
+        ],
+        "correct": 0,
+        "fact": "Admiral Ramsay coordinated the evacuation of 338,000 Allied troops from Dunkirk in 1940 from tunnels carved into the chalk beneath Dover Castle."
+      },
+      {
+        "q": "Which English king built the great stone keep at Dover?",
+        "opts": [
+          "Henry II",
+          "William the Conqueror",
+          "Richard I",
+          "John"
+        ],
+        "correct": 0,
+        "fact": "Henry II built the great keep at Dover between 1168 and 1186, making it one of the most sophisticated fortifications in medieval Europe."
+      },
+      {
+        "q": "What was Dover's strategic importance?",
+        "opts": [
+          "It guards the shortest sea crossing to Europe",
+          "It was England's largest port",
+          "It controlled the Thames estuary",
+          "It was the capital of Roman Britain"
+        ],
+        "correct": 0,
+        "fact": "Dover commands the Strait of Dover, the narrowest crossing between England and France -- just 21 miles wide."
+      },
+      {
+        "q": "In what year did Dover Castle withstand a major siege by Prince Louis of France?",
+        "opts": [
+          "1216",
+          "1066",
+          "1415",
+          "1588"
+        ],
+        "correct": 0,
+        "fact": "In 1216, during the First Barons' War, Prince Louis of France besieged Dover Castle but failed to take it, thanks to the heroic defence of Hubert de Burgh."
+      }
+    ],
+    "canterbury-cathedral": [
+      {
+        "q": "Who was murdered in Canterbury Cathedral in 1170?",
+        "opts": [
+          "Thomas Becket",
+          "Thomas More",
+          "Thomas Cromwell",
+          "Thomas Cranmer"
+        ],
+        "correct": 0,
+        "fact": "Archbishop Thomas Becket was murdered at the altar by four knights who believed they were acting on Henry II's wishes."
+      },
+      {
+        "q": "What year did St Augustine found the first church at Canterbury?",
+        "opts": [
+          "597 AD",
+          "664 AD",
+          "1066 AD",
+          "1170 AD"
+        ],
+        "correct": 0,
+        "fact": "St Augustine founded the first church at Canterbury in 597 AD when Pope Gregory sent him to convert the pagan English."
+      },
+      {
+        "q": "Which famous literary work features pilgrims journeying to Canterbury?",
+        "opts": [
+          "The Canterbury Tales",
+          "The Pilgrim's Progress",
+          "Paradise Lost",
+          "Piers Plowman"
+        ],
+        "correct": 0,
+        "fact": "Geoffrey Chaucer's Canterbury Tales, written in the 14th century, features a group of pilgrims travelling to Becket's shrine."
+      },
+      {
+        "q": "Canterbury Cathedral is the seat of which religious leader?",
+        "opts": [
+          "The Archbishop of Canterbury",
+          "The Bishop of London",
+          "The Cardinal of England",
+          "The Pope's Legate"
+        ],
+        "correct": 0,
+        "fact": "Canterbury Cathedral is the seat of the Archbishop of Canterbury, the spiritual leader of the Church of England."
+      }
+    ],
+    "leeds-castle": [
+      {
+        "q": "How many medieval queens of England called Leeds Castle home?",
+        "opts": [
+          "Six",
+          "Three",
+          "Two",
+          "Eight"
+        ],
+        "correct": 0,
+        "fact": "Six consecutive medieval queens owned or lived at Leeds Castle -- from Eleanor of Castile to Catherine of Aragon."
+      },
+      {
+        "q": "When was Leeds Castle first built?",
+        "opts": [
+          "1119",
+          "1066",
+          "1265",
+          "1399"
+        ],
+        "correct": 0,
+        "fact": "The first stone castle at Leeds was built by Robert de Crevecoeur in 1119."
+      },
+      {
+        "q": "Why is Leeds Castle's setting unusual?",
+        "opts": [
+          "It sits on two islands in a lake",
+          "It is built into a cliff face",
+          "It has no outer walls",
+          "It is entirely underground"
+        ],
+        "correct": 0,
+        "fact": "Leeds Castle is built on two natural islands in the River Len, making it both beautiful and highly defensible."
+      },
+      {
+        "q": "Which king stayed at Leeds Castle en route to the Field of the Cloth of Gold?",
+        "opts": [
+          "Henry VIII",
+          "Henry V",
+          "Richard II",
+          "Edward IV"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII stayed at Leeds Castle in 1520 on his way to the spectacular meeting with Francis I of France."
+      }
+    ],
+    "hever-castle": [
+      {
+        "q": "Whose childhood home was Hever Castle?",
+        "opts": [
+          "Anne Boleyn",
+          "Catherine of Aragon",
+          "Jane Seymour",
+          "Mary Queen of Scots"
+        ],
+        "correct": 0,
+        "fact": "Hever Castle was the childhood home of Anne Boleyn, Henry VIII's second wife and mother of Elizabeth I."
+      },
+      {
+        "q": "Between what years did Henry VIII court Anne Boleyn at Hever?",
+        "opts": [
+          "1526-1532",
+          "1509-1515",
+          "1533-1536",
+          "1520-1525"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII came to Hever to court Anne Boleyn between 1526 and 1532, writing her dozens of passionate love letters."
+      },
+      {
+        "q": "Who lavishly restored Hever Castle in the early 20th century?",
+        "opts": [
+          "William Waldorf Astor",
+          "Lord Curzon",
+          "the National Trust",
+          "Edward VII"
+        ],
+        "correct": 0,
+        "fact": "American millionaire William Waldorf Astor bought Hever in 1903 and spent enormously on restoring the castle and creating the gardens."
+      },
+      {
+        "q": "What was the consequence for England of Henry VIII's desire to marry Anne Boleyn?",
+        "opts": [
+          "The English Reformation -- break with Rome",
+          "The Dissolution of Parliament",
+          "The English Civil War",
+          "The Spanish Armada"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII broke with the Roman Catholic Church and created the Church of England specifically so he could divorce Catherine of Aragon and marry Anne Boleyn."
+      }
+    ],
+    "chatham-dockyard": [
+      {
+        "q": "Which famous warship was built at Chatham in 1765?",
+        "opts": [
+          "HMS Victory",
+          "HMS Warrior",
+          "HMS Dreadnought",
+          "HMS Belfast"
+        ],
+        "correct": 0,
+        "fact": "HMS Victory, Nelson's flagship at the Battle of Trafalgar, was launched from Chatham Dockyard in 1765."
+      },
+      {
+        "q": "When was Chatham Dockyard established?",
+        "opts": [
+          "1567",
+          "1485",
+          "1642",
+          "1800"
+        ],
+        "correct": 0,
+        "fact": "The Royal Navy established the dockyard at Chatham in 1567, though Henry VIII had used the site from the 1540s."
+      },
+      {
+        "q": "What happened at Chatham in 1984?",
+        "opts": [
+          "The dockyard closed and was preserved as a museum",
+          "A major fire destroyed the ropemaking facility",
+          "The last warship was launched",
+          "The site was sold to developers"
+        ],
+        "correct": 0,
+        "fact": "Chatham Dockyard closed in 1984 after over 400 years of naval shipbuilding, and has been preserved as a world-class heritage attraction."
+      },
+      {
+        "q": "HMS Victory is significant because she is still what?",
+        "opts": [
+          "A commissioned Royal Navy vessel -- the oldest in service",
+          "A floating museum in Portsmouth harbour",
+          "The property of the National Maritime Museum",
+          "Kept in dry dock for preservation only"
+        ],
+        "correct": 0,
+        "fact": "HMS Victory is still officially commissioned as an active Royal Navy vessel, making her the oldest naval ship in service anywhere in the world."
+      }
+    ],
+    "rochester-castle": [
+      {
+        "q": "How tall is the keep at Rochester Castle?",
+        "opts": [
+          "34 metres",
+          "20 metres",
+          "50 metres",
+          "15 metres"
+        ],
+        "correct": 0,
+        "fact": "Rochester Castle's keep stands 34 metres tall with walls 3.7 metres thick, making it one of the finest Norman keeps in England."
+      },
+      {
+        "q": "What unusual method did King John use to bring down Rochester's tower in 1215?",
+        "opts": [
+          "He used pig fat to fire the timber props in a mine",
+          "He used Greek fire",
+          "He diverted the river to flood the foundations",
+          "He used a giant trebuchet"
+        ],
+        "correct": 0,
+        "fact": "John mined under the corner tower, propped the tunnel with timber, then used the fat of 40 pigs to set the timber alight. The tower collapsed."
+      },
+      {
+        "q": "Why is the southeastern tower of Rochester Castle round when the others are square?",
+        "opts": [
+          "It was rebuilt after being brought down during the 1215 siege",
+          "It was always designed to be round",
+          "It was rebuilt after a fire",
+          "It was added later by a different architect"
+        ],
+        "correct": 0,
+        "fact": "The southeastern tower was brought down by John's mining attack in 1215. When rebuilt, it was made round -- the stronger shape -- rather than square."
+      },
+      {
+        "q": "Who began building Rochester Castle's stone keep?",
+        "opts": [
+          "Bishop Gundulf",
+          "William the Conqueror",
+          "Henry I",
+          "King Stephen"
+        ],
+        "correct": 0,
+        "fact": "Bishop Gundulf of Rochester began the first stone keep in 1087, and it was substantially completed by William of Corbeil in the 1120s."
+      }
+    ],
+    "knole-house": [
+      {
+        "q": "How many rooms does Knole House allegedly contain?",
+        "opts": [
+          "365",
+          "100",
+          "500",
+          "250"
+        ],
+        "correct": 0,
+        "fact": "Knole allegedly has 365 rooms, 52 staircases and 7 courtyards -- one for each day, week and day of the year."
+      },
+      {
+        "q": "Which queen gave Knole to Thomas Sackville?",
+        "opts": [
+          "Elizabeth I",
+          "Mary I",
+          "Anne",
+          "Victoria"
+        ],
+        "correct": 0,
+        "fact": "Elizabeth I gave Knole to Thomas Sackville in 1566, beginning the long Sackville family association with the house."
+      },
+      {
+        "q": "Which novel was inspired by Knole House?",
+        "opts": [
+          "Orlando by Virginia Woolf",
+          "Rebecca by Daphne du Maurier",
+          "Brideshead Revisited by Evelyn Waugh",
+          "The Go-Between by L.P. Hartley"
+        ],
+        "correct": 0,
+        "fact": "Virginia Woolf wrote Orlando as a love letter to her friend Vita Sackville-West, who had grown up at Knole but could not inherit it."
+      },
+      {
+        "q": "Why could Vita Sackville-West not inherit Knole?",
+        "opts": [
+          "Because she was a woman and the law required male inheritance",
+          "Because she had sold her inheritance rights",
+          "Because she had been disinherited",
+          "Because she gave it to the National Trust"
+        ],
+        "correct": 0,
+        "fact": "The law of male primogeniture meant that Knole passed to a male cousin rather than to Vita, who had grown up there and loved it deeply."
+      }
+    ],
+    "ightham-mote": [
+      {
+        "q": "Approximately when was Ightham Mote first built?",
+        "opts": [
+          "c.1320",
+          "1066",
+          "1485",
+          "1200"
+        ],
+        "correct": 0,
+        "fact": "The first buildings at Ightham Mote were constructed around 1320, making it over 700 years old."
+      },
+      {
+        "q": "What does 'Mote' in Ightham Mote mean?",
+        "opts": [
+          "A meeting place",
+          "A defensive ditch",
+          "A hilltop",
+          "A watchtower"
+        ],
+        "correct": 0,
+        "fact": "'Mote' comes from an Old English word meaning a meeting place or assembly -- not from the moat that surrounds the house."
+      },
+      {
+        "q": "Who saved Ightham Mote from ruin in 1953?",
+        "opts": [
+          "American businessman Charles Henry Robinson",
+          "The National Trust",
+          "Lord Curzon",
+          "The Sackville family"
+        ],
+        "correct": 0,
+        "fact": "American visitor Charles Henry Robinson bought Ightham Mote in 1953 and spent 30 years restoring it before leaving it to the National Trust."
+      },
+      {
+        "q": "What was added to Ightham Mote by Sir Richard Clement in 1521?",
+        "opts": [
+          "A magnificent painted Tudor chapel",
+          "The great hall",
+          "The outer moat",
+          "The main gatehouse"
+        ],
+        "correct": 0,
+        "fact": "Sir Richard Clement added the stunning painted Tudor chapel in 1521, which remains one of Ightham Mote's greatest treasures."
+      }
+    ],
+    "richborough-roman-fort": [
+      {
+        "q": "What historic event happened at Richborough in 43 AD?",
+        "opts": [
+          "The Roman invasion of Britain began here",
+          "Julius Caesar landed here",
+          "The Romans withdrew from Britain",
+          "Boudicca's revolt was defeated here"
+        ],
+        "correct": 0,
+        "fact": "Emperor Claudius's invasion force of 40,000 men landed at Richborough in 43 AD, beginning nearly 400 years of Roman rule in Britain."
+      },
+      {
+        "q": "What spectacular monument was built at Richborough to celebrate the conquest of Britain?",
+        "opts": [
+          "A massive triumphal arch clad in Italian marble",
+          "A temple to the Emperor Claudius",
+          "A lighthouse visible from France",
+          "A amphitheatre for 10,000 spectators"
+        ],
+        "correct": 0,
+        "fact": "The Romans built a magnificent triumphal arch at Richborough, clad in Italian and Carrara marble, standing over 25 metres tall."
+      },
+      {
+        "q": "What was Richborough known as in Roman times?",
+        "opts": [
+          "Rutupiae",
+          "Londinium",
+          "Dubris",
+          "Regulbium"
+        ],
+        "correct": 0,
+        "fact": "Richborough was known to the Romans as Rutupiae and was the principal entry point to Roman Britain."
+      },
+      {
+        "q": "Why were the massive stone walls of Richborough built around 280 AD?",
+        "opts": [
+          "To defend against Saxon raiders",
+          "To protect a new Roman settlement",
+          "To celebrate a military victory",
+          "To house a large garrison"
+        ],
+        "correct": 0,
+        "fact": "The great walls of the Saxon Shore fort at Richborough were built around 280 AD specifically to defend against increasing Saxon raiding."
+      }
+    ],
+    "sissinghurst-castle": [
+      {
+        "q": "Who created the garden at Sissinghurst?",
+        "opts": [
+          "Vita Sackville-West and Harold Nicolson",
+          "Gertrude Jekyll and Edwin Lutyens",
+          "Capability Brown",
+          "The National Trust"
+        ],
+        "correct": 0,
+        "fact": "Vita Sackville-West and her husband Harold Nicolson created the Sissinghurst garden from the 1930s onwards."
+      },
+      {
+        "q": "What is Sissinghurst's most famous garden feature?",
+        "opts": [
+          "The White Garden -- planted entirely with white and silver plants",
+          "The Rose Garden",
+          "The Yew Walk",
+          "The Moat Garden"
+        ],
+        "correct": 0,
+        "fact": "The White Garden at Sissinghurst, planted entirely with white and silver flowers and foliage, is the most copied garden design in the world."
+      },
+      {
+        "q": "Where did Vita Sackville-West grow up?",
+        "opts": [
+          "Knole House",
+          "Sissinghurst",
+          "Hever Castle",
+          "Chartwell"
+        ],
+        "correct": 0,
+        "fact": "Vita grew up at Knole House in Sevenoaks, but could not inherit it because she was a woman. She created Sissinghurst as her own garden legacy."
+      },
+      {
+        "q": "What was Sissinghurst used for during the Seven Years War?",
+        "opts": [
+          "A prison for French captives",
+          "A military hospital",
+          "A naval supply depot",
+          "A cavalry barracks"
+        ],
+        "correct": 0,
+        "fact": "Sissinghurst was used as a prison for French prisoners of war during the Seven Years War (1756-1763), and the prisoners caused extensive damage."
+      }
+    ],
+    "walmer-castle": [
+      {
+        "q": "Who built Walmer Castle?",
+        "opts": [
+          "Henry VIII",
+          "Edward VI",
+          "Elizabeth I",
+          "Henry VII"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII built Walmer Castle in 1539 as part of his Device Forts coastal defence programme."
+      },
+      {
+        "q": "What official role does Walmer Castle serve?",
+        "opts": [
+          "The residence of the Lord Warden of the Cinque Ports",
+          "The headquarters of the Kent county council",
+          "A Royal Navy command post",
+          "The summer residence of the Archbishop of Canterbury"
+        ],
+        "correct": 0,
+        "fact": "Since 1708 Walmer Castle has been the official residence of the Lord Warden of the Cinque Ports."
+      },
+      {
+        "q": "Which famous duke died at Walmer Castle in 1852?",
+        "opts": [
+          "The Duke of Wellington",
+          "The Duke of Marlborough",
+          "The Duke of Cumberland",
+          "The Duke of Cambridge"
+        ],
+        "correct": 0,
+        "fact": "The Duke of Wellington, hero of Waterloo, died at Walmer Castle in 1852 while eating breakfast. His rooms are preserved exactly as he left them."
+      },
+      {
+        "q": "What is preserved in Wellington's rooms at Walmer?",
+        "opts": [
+          "The iron camp bed he used throughout his campaigns",
+          "His original uniform and medals",
+          "His personal library",
+          "His campaign maps and despatches"
+        ],
+        "correct": 0,
+        "fact": "Wellington's iron camp bed -- which he used throughout his military campaigns -- is preserved in his rooms at Walmer Castle."
+      }
+    ],
+    "tonbridge-castle": [
+      {
+        "q": "Why was Tonbridge Castle built in 1066?",
+        "opts": [
+          "To control the vital River Medway crossing",
+          "To defend the Kent coast",
+          "To house a Norman garrison",
+          "To serve as a royal palace"
+        ],
+        "correct": 0,
+        "fact": "Tonbridge Castle was built to control the strategically vital Medway crossing on the road from London to the Kent coast."
+      },
+      {
+        "q": "What happened at Tonbridge Castle in 1088?",
+        "opts": [
+          "It was besieged during a rebellion against William Rufus",
+          "It was destroyed by fire",
+          "It was captured by French forces",
+          "It was rebuilt in stone for the first time"
+        ],
+        "correct": 0,
+        "fact": "In 1088 Tonbridge Castle was the focal point of a rebellion against William Rufus. The king personally led the siege and captured it within two days."
+      },
+      {
+        "q": "What makes Tonbridge Castle's gatehouse notable?",
+        "opts": [
+          "It is one of the finest Norman gatehouses in England",
+          "It is the tallest medieval tower in Kent",
+          "It was built without mortar",
+          "It contains a Roman hypocaust heating system"
+        ],
+        "correct": 0,
+        "fact": "Tonbridge Castle's 13th-century gatehouse is considered one of the finest examples of Norman military architecture in England."
+      },
+      {
+        "q": "What was built within Tonbridge Castle's walls in 1793?",
+        "opts": [
+          "A Georgian mansion",
+          "A Victorian barracks",
+          "A medieval great hall",
+          "A Norman chapel"
+        ],
+        "correct": 0,
+        "fact": "A Georgian mansion was built within the old castle walls in 1793, when the medieval castle was largely ruinous."
+      }
+    ]
+  },
+  "wordSearches": {
+    "dover-castle": {
+      "words": [
+        "DUNKIRK",
+        "HENRY",
+        "TUNNELS",
+        "DOVER",
+        "CHANNEL"
+      ],
+      "clues": [
+        "The 1940 evacuation coordinated here",
+        "King who built the great keep",
+        "Secret WWII passages beneath the castle",
+        "The town and castle name",
+        "The stretch of water it guards"
+      ]
+    },
+    "canterbury-cathedral": {
+      "words": [
+        "BECKET",
+        "PILGRIMS",
+        "AUGUSTINE",
+        "CHAUCER",
+        "SHRINE"
+      ],
+      "clues": [
+        "The murdered archbishop",
+        "Who journeyed here for centuries",
+        "Who founded the church in 597 AD",
+        "Author of the Canterbury Tales",
+        "What Becket's tomb became"
+      ]
+    },
+    "leeds-castle": {
+      "words": [
+        "QUEENS",
+        "ISLAND",
+        "ELEANOR",
+        "MOAT",
+        "HENRY"
+      ],
+      "clues": [
+        "Six of these called Leeds home",
+        "What the castle is built on",
+        "First queen to own it",
+        "The defensive water feature",
+        "The king who used it as a palace"
+      ]
+    },
+    "hever-castle": {
+      "words": [
+        "BOLEYN",
+        "HENRY",
+        "ASTOR",
+        "TUDOR",
+        "ANNE"
+      ],
+      "clues": [
+        "Family who owned the castle",
+        "The king who came courting",
+        "American who restored the castle",
+        "The era it was built in",
+        "The queen who grew up here"
+      ]
+    },
+    "chatham-dockyard": {
+      "words": [
+        "VICTORY",
+        "NELSON",
+        "NAVY",
+        "TRAFALGAR",
+        "ROPE"
+      ],
+      "clues": [
+        "Famous warship built here",
+        "Admiral associated with the ship",
+        "The service the dockyard served",
+        "Battle where Victory fought",
+        "Product made in the ropery"
+      ]
+    },
+    "rochester-castle": {
+      "words": [
+        "JOHN",
+        "TOWER",
+        "SIEGE",
+        "MEDWAY",
+        "PIGS"
+      ],
+      "clues": [
+        "King who besieged the castle",
+        "The surviving great structure",
+        "What John did in 1215",
+        "The river the castle guards",
+        "Used to fire the mine in 1215"
+      ]
+    },
+    "knole-house": {
+      "words": [
+        "SACKVILLE",
+        "WOOLF",
+        "ORLANDO",
+        "DEER",
+        "ROOMS"
+      ],
+      "clues": [
+        "Family associated with Knole",
+        "Author inspired by the house",
+        "Novel set at Knole",
+        "Animals in the vast park",
+        "Allegedly 365 of these"
+      ]
+    },
+    "ightham-mote": {
+      "words": [
+        "MOAT",
+        "MANOR",
+        "CHAPEL",
+        "TUDOR",
+        "MOTE"
+      ],
+      "clues": [
+        "Water surrounding the house",
+        "Type of house it is",
+        "Beautiful addition of 1521",
+        "Era of the painted interior",
+        "Old word for meeting place"
+      ]
+    },
+    "richborough-roman-fort": {
+      "words": [
+        "RUTUPIAE",
+        "ROMAN",
+        "ARCH",
+        "INVASION",
+        "SAXON"
+      ],
+      "clues": [
+        "Roman name for Richborough",
+        "The civilisation that built it",
+        "The triumphal monument erected here",
+        "What 43 AD saw at this site",
+        "Who the walls were built to repel"
+      ]
+    },
+    "sissinghurst-castle": {
+      "words": [
+        "VITA",
+        "WHITE",
+        "GARDEN",
+        "HAROLD",
+        "ROOMS"
+      ],
+      "clues": [
+        "First name of the creator",
+        "Colour theme of the famous garden",
+        "What Sissinghurst is famous for",
+        "Vita's husband and co-creator",
+        "The outdoor 'spaces' they designed"
+      ]
+    },
+    "walmer-castle": {
+      "words": [
+        "WELLINGTON",
+        "WARDEN",
+        "CINQUE",
+        "HENRY",
+        "IRON"
+      ],
+      "clues": [
+        "Duke who died here in 1852",
+        "Part of the Lord Warden title",
+        "The ports confederation",
+        "The king who built the castle",
+        "Material of Wellington's famous bed"
+      ]
+    },
+    "tonbridge-castle": {
+      "words": [
+        "MEDWAY",
+        "GATEHOUSE",
+        "NORMAN",
+        "SIEGE",
+        "KENT"
+      ],
+      "clues": [
+        "River the castle controlled",
+        "The outstanding surviving structure",
+        "The conquest era",
+        "What happened here in 1088",
+        "The county the castle is in"
+      ]
+    }
+  }
+}

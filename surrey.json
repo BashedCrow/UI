@@ -1,0 +1,1342 @@
+{
+  "county": {
+    "id": "surrey",
+    "name": "Surrey",
+    "icon": "\ud83c\udf3f",
+    "color": "#2d5a1b"
+  },
+  "sites": [
+    {
+      "id": "guildford-castle",
+      "name": "Guildford Castle",
+      "era": "Norman, built c.1066 AD",
+      "badge": "\ud83c\udff0",
+      "location": "Guildford, Surrey",
+      "lat": 51.2365,
+      "lng": -0.5767,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Guildford_Castle_Keep.jpg/640px-Guildford_Castle_Keep.jpg",
+      "tagline": "William the Conqueror's first Surrey castle. A flint keep on a hill above the River Wey.",
+      "description": "Guildford Castle was one of the first castles built after the Norman Conquest, commanding the crossing of the River Wey. Its distinctive pale flint keep still stands and offers panoramic views across Surrey.",
+      "keyDates": [
+        {
+          "year": "c.1066",
+          "event": "William the Conqueror orders a castle built at Guildford"
+        },
+        {
+          "year": "12th century",
+          "event": "The stone keep constructed in distinctive pale flint"
+        },
+        {
+          "year": "1216",
+          "event": "King John dies shortly after surrendering his castles including Guildford"
+        },
+        {
+          "year": "1885",
+          "event": "Castle grounds opened as a public garden"
+        }
+      ],
+      "heroFact": "Henry III loved Guildford Castle so much he spent more on it than any other royal castle. He installed his own bath -- one of the first recorded royal bathrooms in England.",
+      "fullHistory": "Guildford Castle was built by William the Conqueror to control the gap in the North Downs where the River Wey cuts through, on the ancient Harrow Way route from Winchester to Canterbury.\n\nHenry III made Guildford one of his favourite residences, spending lavishly on comfortable royal apartments and installing a private bath -- one of the earliest recorded in an English royal residence.\n\nThe castle fell into disuse after the medieval period. Today the keep and grounds form a public park in the heart of Guildford.",
+      "directions": {
+        "drive": "Guildford town centre, well signposted. GU1 3SX.",
+        "train": "Guildford station, 10 min walk.",
+        "bus": "Regular services across Surrey.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Guildford+Castle,+GU1+3SX",
+          "google": "https://maps.google.com/maps?q=Guildford+Castle"
+        }
+      },
+      "openingHours": "Grounds: daily dawn-dusk. Keep: Apr-Sep 10am-5pm.",
+      "fees": "Grounds free. Keep: Adults \u00a34 \u00b7 Children \u00a32",
+      "events": [
+        {
+          "name": "Guildford Medieval Fair",
+          "date": "August 2025",
+          "link": "https://www.guildford.gov.uk"
+        }
+      ]
+    },
+    {
+      "id": "box-hill",
+      "name": "Box Hill",
+      "era": "Ancient, National Trust since 1914",
+      "badge": "\ud83c\udf3f",
+      "location": "Dorking, Surrey",
+      "lat": 51.2529,
+      "lng": -0.3077,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Box_Hill_Surrey.jpg/640px-Box_Hill_Surrey.jpg",
+      "tagline": "Jane Austen's picnic spot. 400 feet above the Mole Valley. One of England's great viewpoints.",
+      "description": "Box Hill is one of the most famous viewpoints in southern England, rising 400 feet above the River Mole on a dramatic chalk escarpment covered with ancient box trees. It appears in Jane Austen's Emma and hosted the cycling road race at the 2012 London Olympics.",
+      "keyDates": [
+        {
+          "year": "1814",
+          "event": "Jane Austen sets the famous picnic scene in Emma on Box Hill"
+        },
+        {
+          "year": "1914",
+          "event": "Box Hill given to the National Trust as one of its earliest acquisitions"
+        },
+        {
+          "year": "2012",
+          "event": "Box Hill hosts the cycling road race at the London Olympics"
+        }
+      ],
+      "heroFact": "The 2012 Olympic cycling road race used Box Hill's famous zigzag road, with the world watching. The hill has been attracting visitors since the 18th century.",
+      "fullHistory": "Box Hill takes its name from the ancient box trees that clothe its steep chalk slopes -- one of the most extensive natural box tree woodlands in Britain.\n\nIt became a fashionable excursion from London in the 18th century. Jane Austen used it as the setting for the ill-fated picnic in Emma, where Emma Woodhouse makes a cruel remark to Miss Bates.\n\nThe National Trust acquired Box Hill in 1914. Today it draws over a million visitors a year, with spectacular views across the Surrey Hills and Weald.",
+      "directions": {
+        "drive": "A24 from Dorking, follow brown signs. RH5 6BY.",
+        "train": "Box Hill and Westhumble station, 1.5 miles walk.",
+        "bus": "Bus 465 from Kingston and Guildford.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Box+Hill,+RH5+6BY",
+          "google": "https://maps.google.com/maps?q=Box+Hill+Surrey"
+        }
+      },
+      "openingHours": "Open access at all times. Visitor centre: daily 10am-5pm.",
+      "fees": "Free (car park charge applies)",
+      "events": [
+        {
+          "name": "Box Hill Cycling Sportive",
+          "date": "June 2025",
+          "link": "https://www.nationaltrust.org.uk/box-hill"
+        }
+      ]
+    },
+    {
+      "id": "reigate-priory",
+      "name": "Reigate Priory",
+      "era": "Medieval, founded c.1200 AD",
+      "badge": "\ud83c\udfdb",
+      "location": "Reigate, Surrey",
+      "lat": 51.2378,
+      "lng": -0.207,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Reigate_Priory.jpg/640px-Reigate_Priory.jpg",
+      "tagline": "Founded by crusaders. Home of the Howards. Now a school with a remarkable past.",
+      "description": "Reigate Priory was founded around 1200 by William de Warenne, possibly as penance for his father's part in the murder of Thomas Becket. Lord Howard of Effingham, who commanded the fleet against the Spanish Armada, lived here.",
+      "keyDates": [
+        {
+          "year": "c.1200",
+          "event": "Augustinian priory founded by William de Warenne"
+        },
+        {
+          "year": "1541",
+          "event": "Dissolved by Henry VIII; sold to Lord William Howard"
+        },
+        {
+          "year": "1588",
+          "event": "Lord Howard of Effingham defeats the Armada from this base"
+        },
+        {
+          "year": "1945",
+          "event": "Becomes Reigate Priory School"
+        }
+      ],
+      "heroFact": "Lord Howard of Effingham, commander of the English fleet that defeated the Spanish Armada in 1588, lived at Reigate Priory. The house that helped defeat the Armada.",
+      "fullHistory": "Reigate Priory was founded as an Augustinian house around 1200. After the Dissolution it passed to the Howard family, who transformed it into a comfortable country mansion.\n\nLord Howard of Effingham, who commanded the English fleet against the Spanish Armada in 1588, made Reigate Priory his home. The house contains a remarkable painted Tudor ceiling and a Holbein fireplace.\n\nThe priory is now a primary school, but its museum opens to the public on selected days.",
+      "directions": {
+        "drive": "Reigate town centre, well signposted. RH2 8RE.",
+        "train": "Reigate station, 10 min walk.",
+        "bus": "Regular services from Redhill and Guildford.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Reigate+Priory,+RH2+8RE",
+          "google": "https://maps.google.com/maps?q=Reigate+Priory"
+        }
+      },
+      "openingHours": "Museum: select Saturdays 10am-4pm. Check website.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "farnham-castle",
+      "name": "Farnham Castle",
+      "era": "Norman, built 1138 AD",
+      "badge": "\ud83c\udfef",
+      "location": "Farnham, Surrey",
+      "lat": 51.2162,
+      "lng": -0.8024,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Farnham_Castle.jpg/640px-Farnham_Castle.jpg",
+      "tagline": "800 years of bishops. The longest-occupied castle in Surrey.",
+      "description": "Farnham Castle was built in 1138 by Bishop Henry of Blois and was the residence of the Bishops of Winchester for over 800 years -- the longest continuous occupation of any castle in Surrey.",
+      "keyDates": [
+        {
+          "year": "1138",
+          "event": "Bishop Henry of Blois builds the first castle"
+        },
+        {
+          "year": "1155",
+          "event": "Henry II orders the castle demolished; it is soon rebuilt"
+        },
+        {
+          "year": "1648",
+          "event": "Besieged and slighted during the Civil War"
+        },
+        {
+          "year": "1927",
+          "event": "Bishops of Winchester leave; castle opened to visitors"
+        }
+      ],
+      "heroFact": "Bishop Henry of Blois, who built Farnham Castle, was the grandson of William the Conqueror and the brother of King Stephen -- arguably the most powerful churchman in 12th-century England.",
+      "fullHistory": "Farnham Castle was built by Bishop Henry of Blois, grandson of William the Conqueror and brother of King Stephen. He wielded enormous political as well as ecclesiastical power.\n\nThe castle served as the principal residence of the Bishops of Winchester for over 800 years, making it one of the longest continuously occupied residences in England.\n\nDuring the Civil War the castle was besieged and partially slighted by Parliamentary forces. It has been a conference centre since the bishops departed in 1927.",
+      "directions": {
+        "drive": "A325 into Farnham. Castle Hill. GU9 0AG.",
+        "train": "Farnham station, 10 min walk.",
+        "bus": "Regular services from Guildford and Aldershot.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Farnham+Castle,+GU9+0AG",
+          "google": "https://maps.google.com/maps?q=Farnham+Castle"
+        }
+      },
+      "openingHours": "Keep: Wed-Sun 10am-4pm. Grounds accessible daily.",
+      "fees": "Keep: Adults \u00a35 \u00b7 Children \u00a33",
+      "events": [
+        {
+          "name": "Farnham Medieval Market",
+          "date": "September 2025",
+          "link": "https://www.farnhamcastle.com"
+        }
+      ]
+    },
+    {
+      "id": "polesden-lacey",
+      "name": "Polesden Lacey",
+      "era": "Regency, rebuilt 1906",
+      "badge": "\ud83c\udf38",
+      "location": "Great Bookham, Surrey",
+      "lat": 51.2881,
+      "lng": -0.3578,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Polesden_Lacey_-_geograph.org.uk.jpg/640px-Polesden_Lacey_-_geograph.org.uk.jpg",
+      "tagline": "Where the future King George VI honeymooned. Edwardian glamour in the Surrey Hills.",
+      "description": "Polesden Lacey is a magnificent Edwardian house famous as the home of society hostess Mrs Ronald Greville. The future King George VI and Queen Elizabeth honeymooned here in 1923.",
+      "keyDates": [
+        {
+          "year": "1902",
+          "event": "Mrs Ronald Greville purchases Polesden Lacey"
+        },
+        {
+          "year": "1906",
+          "event": "House remodelled in lavish Edwardian style"
+        },
+        {
+          "year": "1923",
+          "event": "The Duke and Duchess of York honeymoon here"
+        },
+        {
+          "year": "1942",
+          "event": "Mrs Greville leaves Polesden Lacey to the National Trust"
+        }
+      ],
+      "heroFact": "Mrs Ronald Greville was the most powerful society hostess of Edwardian England. Kings, prime ministers and ambassadors competed for invitations to her weekends at Polesden Lacey.",
+      "fullHistory": "Polesden Lacey began as a Regency villa, but Mrs Ronald Greville -- heiress to the McEwan brewing fortune -- transformed it into one of the grandest houses in Surrey.\n\nMrs Greville was the supreme society hostess of her age. The future George VI and Queen Elizabeth chose Polesden Lacey for their honeymoon in 1923.\n\nOn her death in 1942, Mrs Greville left the house and its extraordinary collection of paintings, silver and porcelain to the National Trust.",
+      "directions": {
+        "drive": "A246 Great Bookham, follow signs. RH5 6BD.",
+        "train": "Boxhill and Westhumble or Leatherhead stations, both 3-4 miles.",
+        "bus": "Bus 433 from Guildford.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Polesden+Lacey,+RH5+6BD",
+          "google": "https://maps.google.com/maps?q=Polesden+Lacey"
+        }
+      },
+      "openingHours": "House: Wed-Sun 11am-5pm (Mar-Oct). Grounds: daily 9am-5pm.",
+      "fees": "Adults \u00a316 \u00b7 Children \u00a38 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Polesden Lacey Open Air Theatre",
+          "date": "June-July 2025",
+          "link": "https://www.nationaltrust.org.uk/polesden-lacey"
+        }
+      ]
+    },
+    {
+      "id": "loseley-park",
+      "name": "Loseley Park",
+      "era": "Elizabethan, built 1562 AD",
+      "badge": "\ud83e\udd99",
+      "location": "Guildford, Surrey",
+      "lat": 51.2019,
+      "lng": -0.6021,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Loseley_house.jpg/640px-Loseley_house.jpg",
+      "tagline": "Built from stone salvaged from Waverley Abbey. Visited by every Tudor monarch.",
+      "description": "Loseley Park is a magnificent Elizabethan manor built in 1562 from stone partly salvaged from the dissolved Waverley Abbey. It was visited by Elizabeth I, James I and Edward VI, and has remained in the More-Molyneux family for 450 years.",
+      "keyDates": [
+        {
+          "year": "1562",
+          "event": "Sir William More builds Loseley House"
+        },
+        {
+          "year": "1576",
+          "event": "Elizabeth I stays at Loseley on one of her royal progresses"
+        },
+        {
+          "year": "1600s",
+          "event": "James I visits multiple times for hunting"
+        },
+        {
+          "year": "Present",
+          "event": "Still owned by the More-Molyneux family after 450 years"
+        }
+      ],
+      "heroFact": "Elizabeth I visited Loseley three times on her royal progresses through Surrey. Hosting the Queen was an enormous honour -- and an enormous expense.",
+      "fullHistory": "Loseley Park was built by Sir William More in 1562, using stone partly salvaged from the recently dissolved Waverley Abbey. The great hall retains its original oak panelling and carved chalk fireplace.\n\nElizabeth I stayed on three of her progresses through Surrey; James I came regularly to hunt in the surrounding deer park.\n\nUnusually, Loseley has remained in the same family for over 450 years. The More-Molyneux family still live here and open the house and gardens to visitors.",
+      "directions": {
+        "drive": "B3000 south of Guildford, signposted. GU3 1HS.",
+        "train": "Guildford station, 3 miles. Taxi recommended.",
+        "bus": "Limited local service.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Loseley+Park,+GU3+1HS",
+          "google": "https://maps.google.com/maps?q=Loseley+Park+Guildford"
+        }
+      },
+      "openingHours": "House and gardens: select days May-Sep. Check website.",
+      "fees": "Adults \u00a312 \u00b7 Children \u00a36",
+      "events": [
+        {
+          "name": "Loseley Park Music Festival",
+          "date": "July 2025",
+          "link": "https://www.loseleypark.com"
+        }
+      ]
+    },
+    {
+      "id": "waverley-abbey",
+      "name": "Waverley Abbey",
+      "era": "Medieval, founded 1128 AD",
+      "badge": "\u271d",
+      "location": "Farnham, Surrey",
+      "lat": 51.1944,
+      "lng": -0.773,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Waverley_Abbey_ruins.jpg/640px-Waverley_Abbey_ruins.jpg",
+      "tagline": "England's first Cistercian abbey. Scott's inspiration. A serene ruin by the Wey.",
+      "description": "Waverley Abbey was the first Cistercian monastery founded in England, established in 1128. Its impressive ruins stand beside the River Wey, and inspired Sir Walter Scott to name his famous series of novels after it.",
+      "keyDates": [
+        {
+          "year": "1128",
+          "event": "First Cistercian monastery in England founded at Waverley"
+        },
+        {
+          "year": "1536",
+          "event": "Dissolved by Henry VIII; stone used to build Loseley Park"
+        },
+        {
+          "year": "1814",
+          "event": "Sir Walter Scott names his first novel Waverley after the abbey"
+        },
+        {
+          "year": "1914",
+          "event": "Ruins used as a military hospital in WWI"
+        }
+      ],
+      "heroFact": "Sir Walter Scott named his groundbreaking series of historical novels after Waverley Abbey -- novels that invented the modern historical fiction genre.",
+      "fullHistory": "Waverley Abbey was founded in 1128 by Cistercian monks from Normandy, becoming the mother house of the Cistercian order in England.\n\nDissolved by Henry VIII in 1536, much of the stone was taken to build Loseley Park. The ruins by the River Wey are still impressive.\n\nSir Walter Scott visited and named his first novel after the abbey. The Waverley novels transformed historical fiction and influenced every subsequent writer in the genre.",
+      "directions": {
+        "drive": "B3001 east of Farnham. Small car park on site. GU9 8EP.",
+        "train": "Farnham station, 2 miles.",
+        "bus": "Limited local service.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Waverley+Abbey,+GU9+8EP",
+          "google": "https://maps.google.com/maps?q=Waverley+Abbey+Surrey"
+        }
+      },
+      "openingHours": "Open access at all times.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "clandon-park",
+      "name": "Clandon Park",
+      "era": "Georgian, built c.1730 AD",
+      "badge": "\ud83c\udfdb",
+      "location": "West Clandon, Surrey",
+      "lat": 51.2581,
+      "lng": -0.4949,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Clandon_Park_house.jpg/640px-Clandon_Park_house.jpg",
+      "tagline": "A Palladian masterpiece gutted by fire in 2015. Now rising from the ashes.",
+      "description": "Clandon Park is a magnificent Palladian mansion built around 1730. In 2015 a catastrophic fire destroyed the interior. The National Trust is now undertaking one of the most ambitious heritage restoration projects in British history.",
+      "keyDates": [
+        {
+          "year": "c.1730",
+          "event": "Giacomo Leoni builds Clandon Park for the 2nd Baron Onslow"
+        },
+        {
+          "year": "1956",
+          "event": "Given to the National Trust by the 6th Earl of Onslow"
+        },
+        {
+          "year": "2015",
+          "event": "Devastating fire guts the interior"
+        },
+        {
+          "year": "2023",
+          "event": "Major restoration begins"
+        }
+      ],
+      "heroFact": "Despite the catastrophic fire, firefighters saved over 95% of Clandon's contents -- furniture, paintings and ceramics collected over 300 years.",
+      "fullHistory": "Clandon Park was designed by Venetian architect Giacomo Leoni for the 2nd Baron Onslow around 1730. Its Marble Hall -- two storeys of white plasterwork -- was one of the grandest rooms in English domestic architecture.\n\nOn 29 April 2015 fire swept through the house in hours. The interior was devastated, but staff and firefighters evacuated the majority of the collections.\n\nThe National Trust launched a major restoration project, asking whether to rebuild as it was or give the house a new story. The ongoing restoration will reveal the fire's history while restoring the great rooms.",
+      "directions": {
+        "drive": "A247 West Clandon, well signposted. GU4 7RQ.",
+        "train": "Clandon station, 5 min walk.",
+        "bus": "Bus 463 from Guildford.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Clandon+Park,+GU4+7RQ",
+          "google": "https://maps.google.com/maps?q=Clandon+Park+Surrey"
+        }
+      },
+      "openingHours": "Grounds open daily. House: restoration in progress.",
+      "fees": "Grounds free. Check website for house access.",
+      "events": [
+        {
+          "name": "Clandon Park Restoration Open Day",
+          "date": "2025 dates TBC",
+          "link": "https://www.nationaltrust.org.uk/clandon-park"
+        }
+      ]
+    },
+    {
+      "id": "painshill-park",
+      "name": "Painshill Park",
+      "era": "Georgian, created 1738-1773",
+      "badge": "\ud83c\udf0a",
+      "location": "Cobham, Surrey",
+      "lat": 51.3282,
+      "lng": -0.4069,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Painshill_Park.jpg/640px-Painshill_Park.jpg",
+      "tagline": "Follies, a crystal grotto, and a serpentine lake. Created by one man's obsession.",
+      "description": "Painshill Park is one of the greatest 18th-century landscape gardens in Europe, created between 1738 and 1773 by Charles Hamilton. A 158-acre theatrical landscape of follies, a Gothic temple, a ruined abbey, a Chinese bridge and a spectacular crystal grotto surrounds a serpentine lake.",
+      "keyDates": [
+        {
+          "year": "1738",
+          "event": "Charles Hamilton begins transforming barren heathland"
+        },
+        {
+          "year": "1773",
+          "event": "Hamilton runs out of money and sells the estate"
+        },
+        {
+          "year": "1981",
+          "event": "Painshill Park Trust begins major restoration"
+        },
+        {
+          "year": "Present",
+          "event": "Fully restored and open to the public"
+        }
+      ],
+      "heroFact": "Charles Hamilton planted the first vines in Surrey at Painshill and made wine for 30 years. Georgian writers declared it the finest wine in England.",
+      "fullHistory": "Painshill Park was the creation of Charles Hamilton, a younger son who leased bare Surrey heathland in 1738 and over 35 years transformed it into one of the most theatrical landscape gardens in Europe.\n\nHamilton planted vineyards, built Gothic follies and a hermitage complete with a paid hermit. The jewel of the garden is the crystal grotto -- a cave encrusted with crystals and glass that glitters like a fairy palace.\n\nHamilton eventually ran out of money and sold in 1773. The garden fell into decay until the Painshill Park Trust began restoration in 1981.",
+      "directions": {
+        "drive": "A245 Cobham, well signposted. KT11 1JE.",
+        "train": "Cobham and Stoke d'Abernon station, 1.5 miles.",
+        "bus": "Bus 456 from Guildford and Kingston.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Painshill+Park,+KT11+1JE",
+          "google": "https://maps.google.com/maps?q=Painshill+Park+Cobham"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Oct), 10am-4pm (Nov-Mar)",
+      "fees": "Adults \u00a314 \u00b7 Children \u00a37 \u00b7 Family \u00a338",
+      "events": [
+        {
+          "name": "Painshill Lantern Festival",
+          "date": "December 2025",
+          "link": "https://www.painshill.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "hampton-court-palace",
+      "name": "Hampton Court Palace",
+      "era": "Tudor, begun 1515 AD",
+      "badge": "\ud83d\udc51",
+      "location": "East Molesey, Surrey",
+      "lat": 51.4036,
+      "lng": -0.3368,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Hampton_Court_Palace_from_the_air.jpg/640px-Hampton_Court_Palace_from_the_air.jpg",
+      "tagline": "Where Henry VIII feasted, Katherine Howard screamed, and England's greatest maze was planted.",
+      "description": "Hampton Court Palace is the greatest Tudor palace in England. Built by Cardinal Wolsey and seized by Henry VIII, it was home to six of his wives, witnessed multiple royal tragedies, and has one of the world's most famous hedge mazes.",
+      "keyDates": [
+        {
+          "year": "1515",
+          "event": "Cardinal Wolsey begins building Hampton Court Palace"
+        },
+        {
+          "year": "1529",
+          "event": "Henry VIII seizes the palace from the fallen Wolsey"
+        },
+        {
+          "year": "1540s",
+          "event": "Henry VIII adds the Great Hall and transforms the palace"
+        },
+        {
+          "year": "1689",
+          "event": "William and Mary commission Wren to remodel the east wing"
+        }
+      ],
+      "heroFact": "Katherine Howard -- Henry VIII's fifth wife -- allegedly broke free when arrested and ran screaming down the gallery to plead with Henry. Her ghost reportedly haunts the Haunted Gallery still.",
+      "fullHistory": "Hampton Court Palace was begun by Cardinal Thomas Wolsey in 1515 as the grandest private house in England. When Wolsey fell from royal favour in 1529, Henry VIII seized it.\n\nHenry transformed it into a magnificent royal palace. Six of his wives lived here. The palace witnessed the birth of Edward VI, the arrest of Katherine Howard, and countless episodes of Tudor politics.\n\nWilliam and Mary commissioned Christopher Wren to rebuild the east wing in baroque style, creating the elegant contrast between Tudor and baroque that makes Hampton Court unique.",
+      "directions": {
+        "drive": "A308 East Molesey, well signposted. KT8 9AU.",
+        "train": "Hampton Court station, 5 min walk. Trains from London Waterloo (35 min).",
+        "bus": "Regular services from Kingston and Richmond.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Hampton+Court+Palace,+KT8+9AU",
+          "google": "https://maps.google.com/maps?q=Hampton+Court+Palace"
+        }
+      },
+      "openingHours": "Daily 10am-6pm (Apr-Oct), 10am-4:30pm (Nov-Mar)",
+      "fees": "Adults \u00a329 \u00b7 Children \u00a314.50 \u00b7 Historic Royal Palaces members free",
+      "events": [
+        {
+          "name": "Hampton Court Palace Flower Show",
+          "date": "July 2025",
+          "link": "https://www.hrp.org.uk/hampton-court-palace"
+        }
+      ]
+    },
+    {
+      "id": "leith-hill-tower",
+      "name": "Leith Hill Tower",
+      "era": "Georgian, built 1765 AD",
+      "badge": "\ud83d\uddfc",
+      "location": "Coldharbour, Surrey",
+      "lat": 51.1777,
+      "lng": -0.3707,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Leith_Hill_tower.jpg/640px-Leith_Hill_tower.jpg",
+      "tagline": "Stand on top and you can see 13 counties. The highest point in south-east England.",
+      "description": "Leith Hill is the highest point in south-east England at 294 metres. The Gothic tower on its summit was built in 1765 by eccentric Richard Hull, who is buried beneath it upside down. From the top you can see 13 counties and, on a clear day, the English Channel.",
+      "keyDates": [
+        {
+          "year": "1765",
+          "event": "Richard Hull builds the Gothic tower on Leith Hill summit"
+        },
+        {
+          "year": "1864",
+          "event": "The tower extended to its current height"
+        },
+        {
+          "year": "1923",
+          "event": "Given to the National Trust"
+        },
+        {
+          "year": "2012",
+          "event": "Tower restored and reopened to the public"
+        }
+      ],
+      "heroFact": "Richard Hull built the tower, then left instructions to be buried beneath it upside down -- believing that on the Day of Judgement the world would turn over and he would end up the right way up.",
+      "fullHistory": "Leith Hill has been a viewpoint for walkers since the 18th century. Richard Hull built the Gothic tower in 1765 specifically to raise the summit above 1,000 feet.\n\nHull was buried beneath the tower according to his eccentric instructions. The tower was extended in 1864 and is now maintained by the National Trust.\n\nThe view from the top is extraordinary -- on clear days the English Channel is visible to the south and the towers of London to the north. The surrounding woodland is one of the finest bluebell woods in England.",
+      "directions": {
+        "drive": "Minor roads to Coldharbour village, then walk. RH5 6LU.",
+        "train": "Holmwood station, 2.5 miles. Dorking station, 4 miles.",
+        "bus": "Limited local service from Dorking.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Leith+Hill+Tower,+RH5+6LU",
+          "google": "https://maps.google.com/maps?q=Leith+Hill+Tower+Surrey"
+        }
+      },
+      "openingHours": "Tower: Sat-Sun and bank holidays 10am-3pm. Hill: always open.",
+      "fees": "Tower: \u00a32 donation. Hill: free.",
+      "events": [
+        {
+          "name": "Leith Hill Bluebell Season",
+          "date": "April-May 2025",
+          "link": "https://www.nationaltrust.org.uk/leith-hill"
+        }
+      ]
+    },
+    {
+      "id": "nonsuch-palace",
+      "name": "Nonsuch Palace",
+      "era": "Tudor, built 1538 AD",
+      "badge": "\ud83c\udfda",
+      "location": "Cheam, Surrey",
+      "lat": 51.3536,
+      "lng": -0.2314,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Nonsuch_Palace.jpg/640px-Nonsuch_Palace.jpg",
+      "tagline": "The most extravagant palace ever built in England. Demolished for gambling debts. Gone without a trace.",
+      "description": "Nonsuch Palace was Henry VIII's most ambitious building project -- a fantastical pleasure palace decorated with carved panels and gilded stucco. He boasted there was none such like it anywhere. It was demolished in 1682 to pay gambling debts.",
+      "keyDates": [
+        {
+          "year": "1538",
+          "event": "Henry VIII begins Nonsuch Palace, demolishing a village to clear the site"
+        },
+        {
+          "year": "1556",
+          "event": "Mary I gives it away; Elizabeth I buys it back"
+        },
+        {
+          "year": "1670",
+          "event": "Charles II gives it to his mistress Barbara Villiers"
+        },
+        {
+          "year": "1682",
+          "event": "Barbara Villiers demolishes it to pay her gambling debts"
+        }
+      ],
+      "heroFact": "Henry VIII demolished an entire village -- Cuddington -- to build Nonsuch Palace. Not a single stone of the most extravagant palace in Tudor England survives above ground.",
+      "fullHistory": "Henry VIII began Nonsuch Palace in 1538, demolishing the village of Cuddington and its church to clear the site. The palace was decorated with carved slate panels and gilded stucco figures -- unprecedented Renaissance decoration in England.\n\nHenry named it Nonsuch as a boast that nothing like it existed anywhere. Elizabeth I owned and visited it regularly.\n\nAfter the Restoration Charles II gave it to his mistress Barbara Villiers, who demolished it in 1682 to pay gambling debts. Archaeological excavations have revealed the foundations beneath what is now Nonsuch Park.",
+      "directions": {
+        "drive": "Ewell Road, Cheam. Nonsuch Park is well signposted. SM3 8AB.",
+        "train": "Cheam station, 15 min walk. Ewell West station, 15 min walk.",
+        "bus": "Regular services from Sutton and Kingston.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Nonsuch+Park,+SM3+8AB",
+          "google": "https://maps.google.com/maps?q=Nonsuch+Park+Cheam"
+        }
+      },
+      "openingHours": "Park open daily dawn-dusk.",
+      "fees": "Free",
+      "events": [
+        {
+          "name": "Nonsuch Park Events",
+          "date": "Various 2025",
+          "link": "https://www.nonsuchpark.co.uk"
+        }
+      ]
+    }
+  ],
+  "quizzes": {
+    "guildford-castle": [
+      {
+        "q": "Who ordered Guildford Castle to be built?",
+        "opts": [
+          "William the Conqueror",
+          "Henry II",
+          "King Stephen",
+          "Bishop Henry of Blois"
+        ],
+        "correct": 0,
+        "fact": "William the Conqueror ordered a castle built at Guildford to control the River Wey crossing on the road south from London."
+      },
+      {
+        "q": "Which king installed one of the first recorded royal bathrooms at Guildford?",
+        "opts": [
+          "Henry III",
+          "Henry II",
+          "Edward I",
+          "Richard I"
+        ],
+        "correct": 0,
+        "fact": "Henry III loved Guildford Castle and installed a private bath -- one of the earliest recorded in an English royal building."
+      },
+      {
+        "q": "What material is the Guildford Castle keep built from?",
+        "opts": [
+          "Pale local flint",
+          "Portland stone",
+          "Kentish ragstone",
+          "Brick"
+        ],
+        "correct": 0,
+        "fact": "Guildford's keep is built from distinctive pale local flint, giving it a unique appearance among Surrey castles."
+      },
+      {
+        "q": "What happened to the castle grounds in 1885?",
+        "opts": [
+          "Opened as a public garden",
+          "Sold for housing",
+          "Given to the National Trust",
+          "Converted to a museum"
+        ],
+        "correct": 0,
+        "fact": "The castle grounds were opened as a public garden in 1885, one of the earliest public parks in Surrey."
+      }
+    ],
+    "box-hill": [
+      {
+        "q": "Which Jane Austen novel features a picnic scene on Box Hill?",
+        "opts": [
+          "Emma",
+          "Pride and Prejudice",
+          "Persuasion",
+          "Sense and Sensibility"
+        ],
+        "correct": 0,
+        "fact": "Jane Austen set the ill-fated picnic scene in Emma on Box Hill, where Emma makes a cruel remark to Miss Bates."
+      },
+      {
+        "q": "What international sporting event used Box Hill in 2012?",
+        "opts": [
+          "The London Olympics cycling road race",
+          "The Tour de France",
+          "The Commonwealth Games",
+          "The World Championships"
+        ],
+        "correct": 0,
+        "fact": "The 2012 London Olympics cycling road race used Box Hill's famous zigzag road."
+      },
+      {
+        "q": "How high is Box Hill above the River Mole?",
+        "opts": [
+          "400 feet",
+          "200 feet",
+          "600 feet",
+          "100 feet"
+        ],
+        "correct": 0,
+        "fact": "Box Hill rises 400 feet above the River Mole on a dramatic chalk escarpment."
+      },
+      {
+        "q": "What trees give Box Hill its name?",
+        "opts": [
+          "Ancient box trees",
+          "Beech trees",
+          "Yew trees",
+          "Oak trees"
+        ],
+        "correct": 0,
+        "fact": "Box Hill is named after the ancient box trees that clothe its steep chalk slopes."
+      }
+    ],
+    "reigate-priory": [
+      {
+        "q": "Who founded Reigate Priory around 1200?",
+        "opts": [
+          "William de Warenne, Earl of Surrey",
+          "The Bishop of Winchester",
+          "Thomas Becket",
+          "King John"
+        ],
+        "correct": 0,
+        "fact": "Reigate Priory was founded around 1200 by William de Warenne, Earl of Surrey."
+      },
+      {
+        "q": "Which commander who defeated the Spanish Armada lived at Reigate Priory?",
+        "opts": [
+          "Lord Howard of Effingham",
+          "Sir Francis Drake",
+          "Sir Walter Raleigh",
+          "Admiral Blake"
+        ],
+        "correct": 0,
+        "fact": "Lord Howard of Effingham, who commanded the English fleet against the Spanish Armada in 1588, made Reigate Priory his home."
+      },
+      {
+        "q": "What is unusual about Reigate Priory today?",
+        "opts": [
+          "It is a working primary school with a museum inside",
+          "It is still an active priory",
+          "It is a luxury hotel",
+          "It is a government building"
+        ],
+        "correct": 0,
+        "fact": "Reigate Priory has been a primary school since 1945, but its museum opens to the public on selected days."
+      },
+      {
+        "q": "When was Reigate Priory dissolved?",
+        "opts": [
+          "1541",
+          "1536",
+          "1539",
+          "1545"
+        ],
+        "correct": 0,
+        "fact": "Reigate Priory was dissolved by Henry VIII in 1541 and sold to Lord William Howard."
+      }
+    ],
+    "farnham-castle": [
+      {
+        "q": "Who built Farnham Castle in 1138?",
+        "opts": [
+          "Bishop Henry of Blois",
+          "Henry II",
+          "William the Conqueror",
+          "The Bishop of Winchester"
+        ],
+        "correct": 0,
+        "fact": "Bishop Henry of Blois built Farnham Castle in 1138. He was the grandson of William the Conqueror and brother of King Stephen."
+      },
+      {
+        "q": "How long did the Bishops of Winchester use Farnham Castle?",
+        "opts": [
+          "Over 800 years",
+          "200 years",
+          "400 years",
+          "100 years"
+        ],
+        "correct": 0,
+        "fact": "The Bishops of Winchester used Farnham Castle as their principal residence for over 800 years."
+      },
+      {
+        "q": "What happened to Farnham Castle in 1648?",
+        "opts": [
+          "It was besieged and slighted during the Civil War",
+          "It was given to the National Trust",
+          "It was converted to a prison",
+          "It was demolished"
+        ],
+        "correct": 0,
+        "fact": "During the Civil War, Parliamentary forces besieged and partially slighted Farnham Castle in 1648."
+      },
+      {
+        "q": "What was exceptional about Bishop Henry of Blois?",
+        "opts": [
+          "He was the grandson of William the Conqueror and brother of King Stephen",
+          "He was the son of Henry I",
+          "He was the nephew of Thomas Becket",
+          "He was the cousin of Richard I"
+        ],
+        "correct": 0,
+        "fact": "Henry of Blois was the grandson of William the Conqueror and brother of King Stephen -- the most powerful churchman in 12th-century England."
+      }
+    ],
+    "polesden-lacey": [
+      {
+        "q": "Who was the famous hostess who owned Polesden Lacey?",
+        "opts": [
+          "Mrs Ronald Greville",
+          "Lady Astor",
+          "Mrs Keppel",
+          "Lady Cunard"
+        ],
+        "correct": 0,
+        "fact": "Mrs Ronald Greville was the supreme society hostess of Edwardian England."
+      },
+      {
+        "q": "Which royal couple honeymooned at Polesden Lacey in 1923?",
+        "opts": [
+          "The Duke and Duchess of York, future George VI and Queen Elizabeth",
+          "Prince Edward and Mrs Simpson",
+          "Prince George and Princess Marina",
+          "The Prince of Wales and Lady Diana"
+        ],
+        "correct": 0,
+        "fact": "The Duke and Duchess of York -- the future King George VI and Queen Elizabeth -- honeymooned at Polesden Lacey in 1923."
+      },
+      {
+        "q": "What was Mrs Greville's fortune built on?",
+        "opts": [
+          "The McEwan brewing business",
+          "Coal mining",
+          "Cotton mills",
+          "Banking"
+        ],
+        "correct": 0,
+        "fact": "Mrs Greville was the heiress to the McEwan brewing fortune."
+      },
+      {
+        "q": "When did Polesden Lacey come to the National Trust?",
+        "opts": [
+          "1942, on Mrs Greville's death",
+          "1956",
+          "1914",
+          "1930"
+        ],
+        "correct": 0,
+        "fact": "Mrs Greville left Polesden Lacey to the National Trust on her death in 1942."
+      }
+    ],
+    "loseley-park": [
+      {
+        "q": "When was Loseley Park built?",
+        "opts": [
+          "1562",
+          "1485",
+          "1620",
+          "1700"
+        ],
+        "correct": 0,
+        "fact": "Sir William More built Loseley House in 1562, using stone partly salvaged from the dissolved Waverley Abbey."
+      },
+      {
+        "q": "Which monarch visited Loseley Park three times on royal progresses?",
+        "opts": [
+          "Elizabeth I",
+          "Henry VIII",
+          "James I",
+          "Charles I"
+        ],
+        "correct": 0,
+        "fact": "Elizabeth I visited Loseley three times on her royal progresses through Surrey."
+      },
+      {
+        "q": "What is remarkable about Loseley Park's ownership?",
+        "opts": [
+          "It has remained in the same family for over 450 years",
+          "It has never been sold",
+          "It was given to the National Trust in 1900",
+          "It is owned by the Crown"
+        ],
+        "correct": 0,
+        "fact": "The More-Molyneux family have owned Loseley Park for over 450 years."
+      },
+      {
+        "q": "Where did some of the stone for Loseley come from?",
+        "opts": [
+          "Waverley Abbey",
+          "Guildford Castle",
+          "Farnham Castle",
+          "The Roman road at Stane Street"
+        ],
+        "correct": 0,
+        "fact": "Stone salvaged from the dissolved Waverley Abbey was used in building Loseley Park in 1562."
+      }
+    ],
+    "waverley-abbey": [
+      {
+        "q": "What was significant about Waverley Abbey when founded in 1128?",
+        "opts": [
+          "It was the first Cistercian monastery in England",
+          "It was the largest monastery in Surrey",
+          "It was founded by a Norman king",
+          "It was built on a Roman site"
+        ],
+        "correct": 0,
+        "fact": "Waverley Abbey was the first Cistercian monastery founded in England, established by monks from Normandy in 1128."
+      },
+      {
+        "q": "Who named his famous novels after Waverley Abbey?",
+        "opts": [
+          "Sir Walter Scott",
+          "Charles Dickens",
+          "Thomas Hardy",
+          "Henry Fielding"
+        ],
+        "correct": 0,
+        "fact": "Sir Walter Scott named his groundbreaking series of historical novels after Waverley Abbey, beginning with Waverley in 1814."
+      },
+      {
+        "q": "What happened to Waverley Abbey's stone after the Dissolution?",
+        "opts": [
+          "It was used to build Loseley Park",
+          "It was thrown into the River Wey",
+          "It was sold to France",
+          "It was used for Guildford Cathedral"
+        ],
+        "correct": 0,
+        "fact": "After the Dissolution in 1536, much of Waverley Abbey's stone was taken to build Loseley Park."
+      },
+      {
+        "q": "What was Waverley Abbey used for during WWI?",
+        "opts": [
+          "A military hospital",
+          "A prisoner of war camp",
+          "A training ground",
+          "An ammunition depot"
+        ],
+        "correct": 0,
+        "fact": "The ruins of Waverley Abbey were used as a military hospital during World War I."
+      }
+    ],
+    "clandon-park": [
+      {
+        "q": "Who designed Clandon Park around 1730?",
+        "opts": [
+          "Giacomo Leoni",
+          "Christopher Wren",
+          "John Vanbrugh",
+          "Nicholas Hawksmoor"
+        ],
+        "correct": 0,
+        "fact": "Venetian architect Giacomo Leoni designed Clandon Park for the 2nd Baron Onslow around 1730."
+      },
+      {
+        "q": "What happened to Clandon Park in April 2015?",
+        "opts": [
+          "A catastrophic fire gutted the interior",
+          "A flood destroyed the ground floor",
+          "A roof collapse damaged the main hall",
+          "A gas explosion destroyed the east wing"
+        ],
+        "correct": 0,
+        "fact": "On 29 April 2015 fire swept through Clandon Park in hours, devastating the interior."
+      },
+      {
+        "q": "What percentage of Clandon's contents were saved from the fire?",
+        "opts": [
+          "Over 95%",
+          "Around 50%",
+          "Less than 10%",
+          "Around 75%"
+        ],
+        "correct": 0,
+        "fact": "Despite the fire, staff and firefighters managed to save over 95% of Clandon's furniture, paintings and ceramics."
+      },
+      {
+        "q": "What is happening at Clandon Park now?",
+        "opts": [
+          "One of the most ambitious heritage restoration projects in Britain",
+          "It is being demolished",
+          "It has been converted to flats",
+          "It is being rebuilt as an exact replica"
+        ],
+        "correct": 0,
+        "fact": "The National Trust is undertaking a major restoration, asking whether to rebuild as it was or give the house a new story."
+      }
+    ],
+    "painshill-park": [
+      {
+        "q": "Who created Painshill Park between 1738 and 1773?",
+        "opts": [
+          "The Hon. Charles Hamilton",
+          "Capability Brown",
+          "Humphry Repton",
+          "William Kent"
+        ],
+        "correct": 0,
+        "fact": "Charles Hamilton, a younger son with no estate of his own, created Painshill Park over 35 years of obsessive work."
+      },
+      {
+        "q": "What is the most famous feature inside Painshill's grotto?",
+        "opts": [
+          "Crystals and glass that glitter like a fairy palace",
+          "An underground lake",
+          "A Roman mosaic floor",
+          "A collection of fossils"
+        ],
+        "correct": 0,
+        "fact": "The crystal grotto at Painshill is encrusted with crystals, calcite and glass that glitters dramatically in lamplight."
+      },
+      {
+        "q": "Why did Charles Hamilton sell Painshill in 1773?",
+        "opts": [
+          "He ran out of money",
+          "He died",
+          "He emigrated to America",
+          "He gave it to the Crown"
+        ],
+        "correct": 0,
+        "fact": "Charles Hamilton spent so lavishly on creating Painshill that he eventually ran out of money and was forced to sell."
+      },
+      {
+        "q": "What unusual crop did Hamilton grow at Painshill?",
+        "opts": [
+          "Grapes for wine",
+          "Rice",
+          "Tobacco",
+          "Cotton"
+        ],
+        "correct": 0,
+        "fact": "Charles Hamilton planted the first vines in Surrey at Painshill and made wine for 30 years, which Georgian writers declared the finest in England."
+      }
+    ],
+    "hampton-court-palace": [
+      {
+        "q": "Who originally built Hampton Court Palace?",
+        "opts": [
+          "Cardinal Wolsey",
+          "Henry VIII",
+          "William and Mary",
+          "Christopher Wren"
+        ],
+        "correct": 0,
+        "fact": "Cardinal Thomas Wolsey began building Hampton Court Palace in 1515 as the grandest private house in England."
+      },
+      {
+        "q": "How did Henry VIII come to own Hampton Court?",
+        "opts": [
+          "He seized it from the fallen Cardinal Wolsey",
+          "He bought it",
+          "He built it himself",
+          "He inherited it"
+        ],
+        "correct": 0,
+        "fact": "When Cardinal Wolsey fell from royal favour in 1529, Henry VIII seized Hampton Court and made it his principal royal residence."
+      },
+      {
+        "q": "Which of Henry VIII's wives is associated with a ghost at Hampton Court?",
+        "opts": [
+          "Katherine Howard",
+          "Anne Boleyn",
+          "Jane Seymour",
+          "Catherine of Aragon"
+        ],
+        "correct": 0,
+        "fact": "Katherine Howard allegedly ran screaming down the gallery to plead with Henry VIII in 1541. Her ghost reportedly haunts the Haunted Gallery."
+      },
+      {
+        "q": "Who remodelled Hampton Court's east wing in baroque style?",
+        "opts": [
+          "William and Mary using Christopher Wren",
+          "Charles II",
+          "George I",
+          "Queen Anne"
+        ],
+        "correct": 0,
+        "fact": "William and Mary commissioned Christopher Wren to rebuild the east wing in baroque style in the 1690s."
+      }
+    ],
+    "leith-hill-tower": [
+      {
+        "q": "How high is Leith Hill -- the highest point in south-east England?",
+        "opts": [
+          "294 metres",
+          "194 metres",
+          "394 metres",
+          "150 metres"
+        ],
+        "correct": 0,
+        "fact": "Leith Hill stands 294 metres above sea level -- the highest point in south-east England."
+      },
+      {
+        "q": "Who built the tower on Leith Hill in 1765?",
+        "opts": [
+          "Richard Hull",
+          "Charles Hamilton",
+          "William More",
+          "The National Trust"
+        ],
+        "correct": 0,
+        "fact": "Richard Hull, who owned the surrounding estate, built the Gothic tower in 1765."
+      },
+      {
+        "q": "What eccentric instruction did Richard Hull leave regarding his burial?",
+        "opts": [
+          "To be buried upside down beneath the tower",
+          "To be buried at the summit without a marker",
+          "To have his ashes scattered from the tower",
+          "To be buried facing France"
+        ],
+        "correct": 0,
+        "fact": "Hull left instructions to be buried upside down beneath the tower, believing the world would invert on Judgement Day."
+      },
+      {
+        "q": "How many counties can be seen from the top of the tower?",
+        "opts": [
+          "13",
+          "7",
+          "20",
+          "5"
+        ],
+        "correct": 0,
+        "fact": "From the top of Leith Hill Tower, 13 counties are visible on a clear day, and the English Channel can be seen to the south."
+      }
+    ],
+    "nonsuch-palace": [
+      {
+        "q": "Who built Nonsuch Palace in 1538?",
+        "opts": [
+          "Henry VIII",
+          "Elizabeth I",
+          "Cardinal Wolsey",
+          "Thomas Cromwell"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII began Nonsuch Palace in 1538, demolishing the village of Cuddington to clear the site."
+      },
+      {
+        "q": "Why was Nonsuch Palace given its unusual name?",
+        "opts": [
+          "Henry VIII boasted there was none such like it anywhere",
+          "It was built on a site with no others",
+          "It had no equal in size",
+          "It was built with no mortar"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII named the palace Nonsuch as a boast that nothing like it existed anywhere in the world."
+      },
+      {
+        "q": "Who demolished Nonsuch Palace in 1682?",
+        "opts": [
+          "Barbara Villiers, Duchess of Cleveland, to pay gambling debts",
+          "Oliver Cromwell's forces",
+          "Henry VIII after abandoning it",
+          "The local townspeople"
+        ],
+        "correct": 0,
+        "fact": "Charles II had given Nonsuch to his mistress Barbara Villiers, who demolished it in 1682 to pay her gambling debts."
+      },
+      {
+        "q": "What remains of Nonsuch Palace today?",
+        "opts": [
+          "Only the foundations visible through archaeology",
+          "The gatehouse",
+          "The great hall",
+          "The royal chapel"
+        ],
+        "correct": 0,
+        "fact": "Not a single stone of Nonsuch Palace survives above ground. Only archaeological excavations reveal the foundations beneath Nonsuch Park."
+      }
+    ]
+  },
+  "wordSearches": {
+    "guildford-castle": {
+      "words": [
+        "WILLIAM",
+        "FLINT",
+        "KEEP",
+        "WEY",
+        "BATH"
+      ],
+      "clues": [
+        "The Conqueror who ordered it built",
+        "Building material of the keep",
+        "The surviving tower structure",
+        "The river it guarded",
+        "Henry III's luxury addition"
+      ]
+    },
+    "box-hill": {
+      "words": [
+        "EMMA",
+        "AUSTEN",
+        "BOX",
+        "CHALK",
+        "OLYMPIC"
+      ],
+      "clues": [
+        "Jane Austen novel set here",
+        "The author who set a scene here",
+        "Tree that names the hill",
+        "Rock type the hill is made of",
+        "2012 event held on the hill"
+      ]
+    },
+    "reigate-priory": {
+      "words": [
+        "HOWARD",
+        "ARMADA",
+        "PRIORY",
+        "WARREN",
+        "TUDOR"
+      ],
+      "clues": [
+        "Family who owned it after Dissolution",
+        "The fleet defeated by its most famous resident",
+        "Type of religious house",
+        "Family who founded it",
+        "Era of the painted ceiling"
+      ]
+    },
+    "farnham-castle": {
+      "words": [
+        "BISHOP",
+        "HENRY",
+        "BLOIS",
+        "WINCHESTER",
+        "FLINT"
+      ],
+      "clues": [
+        "Who the castle was built for",
+        "The king who ordered it demolished",
+        "Founder's family name",
+        "The diocese the bishops served",
+        "Material of the castle walls"
+      ]
+    },
+    "polesden-lacey": {
+      "words": [
+        "GREVILLE",
+        "GEORGE",
+        "EDWARDIAN",
+        "TRUST",
+        "HONEY"
+      ],
+      "clues": [
+        "Surname of the famous hostess",
+        "Future king who honeymooned here",
+        "The era of its grandest period",
+        "Organisation that now owns it",
+        "Type of moon spent here"
+      ]
+    },
+    "loseley-park": {
+      "words": [
+        "MORE",
+        "TUDOR",
+        "ELIZABETH",
+        "WAVERLEY",
+        "SURREY"
+      ],
+      "clues": [
+        "Family who have owned it 450 years",
+        "Architectural style of the house",
+        "Queen who visited three times",
+        "Abbey whose stone was reused",
+        "The county it stands in"
+      ]
+    },
+    "waverley-abbey": {
+      "words": [
+        "SCOTT",
+        "CISTERCIAN",
+        "MONKS",
+        "WAVING",
+        "WEY"
+      ],
+      "clues": [
+        "Author who named novels after it",
+        "Order of monks who founded it",
+        "Who founded the abbey",
+        "What Scott's novels were named",
+        "River the ruins stand beside"
+      ]
+    },
+    "clandon-park": {
+      "words": [
+        "LEONI",
+        "FIRE",
+        "ONSLOW",
+        "PALLADIAN",
+        "MARBLE"
+      ],
+      "clues": [
+        "Architect who designed the house",
+        "What devastated it in 2015",
+        "Family who owned it",
+        "Architectural style",
+        "Material of the famous hall"
+      ]
+    },
+    "painshill-park": {
+      "words": [
+        "GROTTO",
+        "HAMILTON",
+        "CRYSTAL",
+        "FOLLY",
+        "VINE"
+      ],
+      "clues": [
+        "Famous garden feature at Painshill",
+        "Creator of the garden",
+        "Glittering material in the grotto",
+        "Decorative garden building",
+        "What Hamilton planted and grew"
+      ]
+    },
+    "hampton-court-palace": {
+      "words": [
+        "WOLSEY",
+        "HENRY",
+        "MAZE",
+        "TUDOR",
+        "WREN"
+      ],
+      "clues": [
+        "Cardinal who first built the palace",
+        "King who seized it",
+        "Famous garden feature",
+        "Architectural period",
+        "Architect who rebuilt the east wing"
+      ]
+    },
+    "leith-hill-tower": {
+      "words": [
+        "HULL",
+        "TOWER",
+        "SURREY",
+        "BLUEBELL",
+        "GOTHIC"
+      ],
+      "clues": [
+        "Builder buried beneath the tower",
+        "Structure on the summit",
+        "County where it stands",
+        "Spring flower in surrounding woods",
+        "Architectural style of the tower"
+      ]
+    },
+    "nonsuch-palace": {
+      "words": [
+        "HENRY",
+        "CUDDINGTON",
+        "VILLIERS",
+        "STUCCO",
+        "PARK"
+      ],
+      "clues": [
+        "King who built the palace",
+        "Village demolished to build it",
+        "Who demolished it in 1682",
+        "Decorative material on the palace",
+        "What the site is today"
+      ]
+    }
+  }
+}

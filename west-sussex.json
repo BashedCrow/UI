@@ -1,0 +1,1333 @@
+{
+  "county": {
+    "id": "west-sussex",
+    "name": "West Sussex",
+    "icon": "\ud83e\udda2",
+    "color": "#1a5c2a"
+  },
+  "sites": [
+    {
+      "id": "arundel-castle",
+      "name": "Arundel Castle",
+      "era": "Norman, 1068 AD",
+      "badge": "\ud83e\udda2",
+      "location": "Arundel, West Sussex",
+      "lat": 50.8527,
+      "lng": -0.5524,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Arundel_Castle_001.jpg/640px-Arundel_Castle_001.jpg",
+      "tagline": "Home of the Dukes of Norfolk for 850 years. One of England's grandest castles.",
+      "description": "Arundel Castle was founded by Roger de Montgomery in 1068. It has been the ancestral home of the Dukes of Norfolk -- England's premier Catholic family -- for over 850 years, surviving reformation, civil war and centuries of religious persecution.",
+      "keyDates": [
+        {
+          "year": "1068",
+          "event": "Founded by Roger de Montgomery"
+        },
+        {
+          "year": "1138",
+          "event": "Passes to the Howard family"
+        },
+        {
+          "year": "1643",
+          "event": "Damaged during Civil War siege"
+        },
+        {
+          "year": "1890s",
+          "event": "Major Victorian restoration"
+        }
+      ],
+      "heroFact": "The Dukes of Norfolk remained openly Catholic through 500 years of Protestant England -- at immense personal and political cost.",
+      "fullHistory": "Arundel Castle was founded in 1068 by Roger de Montgomery, one of William the Conqueror's closest companions. Through inheritance and marriage the castle passed to the Howard family, who have held it ever since as Dukes of Norfolk.\n\nTheir survival as the premier Catholic family through the Reformation and Elizabethan persecutions is one of the most extraordinary stories in English history. Heavily restored in the Victorian era, Arundel today is a magnificent mixture of medieval original and 19th-century grandeur.",
+      "directions": {
+        "drive": "A27 to Arundel, signposted. BN18 9AB.",
+        "train": "Arundel station, 10 min walk. Brighton 35 min.",
+        "bus": "Stagecoach from Chichester and Brighton.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Arundel+Castle,+BN18+9AB",
+          "google": "https://maps.google.com/maps?q=Arundel+Castle"
+        }
+      },
+      "openingHours": "Tue-Sun 10am-5pm (Apr-Oct)",
+      "fees": "Adults \u00a314 \u00b7 Children \u00a38",
+      "events": [
+        {
+          "name": "Arundel Festival",
+          "date": "August 2025",
+          "link": "https://www.arundelcastle.org"
+        }
+      ]
+    },
+    {
+      "id": "fishbourne-roman-palace",
+      "name": "Fishbourne Roman Palace",
+      "era": "Roman, c.75 AD",
+      "badge": "\ud83c\udfdb",
+      "location": "Fishbourne, West Sussex",
+      "lat": 50.8364,
+      "lng": -0.8172,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fishbourne_Roman_Palace_Mosaic.jpg/640px-Fishbourne_Roman_Palace_Mosaic.jpg",
+      "tagline": "The largest Roman building north of the Alps. Hidden under a West Sussex village for 1,700 years.",
+      "description": "Fishbourne Roman Palace is the most remarkable Roman site in Britain -- a vast palace covering 2.5 acres built around 75 AD, probably for the pro-Roman king Togidubnus. Its mosaic floors are among the finest Roman artworks in northern Europe.",
+      "keyDates": [
+        {
+          "year": "43 AD",
+          "event": "Roman military base at Fishbourne"
+        },
+        {
+          "year": "c.75 AD",
+          "event": "Great palace constructed"
+        },
+        {
+          "year": "270s AD",
+          "event": "Palace destroyed by fire"
+        },
+        {
+          "year": "1960",
+          "event": "Discovered by workman digging a water main"
+        }
+      ],
+      "heroFact": "Fishbourne was lost for 1,700 years until 1960, when a workman's pickaxe struck a mosaic floor. Nobody knew it existed.",
+      "fullHistory": "Fishbourne began as a Roman military supply base after the 43 AD invasion. Within 30 years it became the greatest palace in Roman Britain, believed built for Togidubnus, a British king who aligned with Rome.\n\nDestroyed by fire in the late 3rd century, it was completely forgotten until 1960. Today its mosaic floors remain extraordinarily vivid.",
+      "directions": {
+        "drive": "A259 Fishbourne village. PO19 3QR.",
+        "train": "Fishbourne station, 5 min walk.",
+        "bus": "Regular from Chichester.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Fishbourne+Roman+Palace,+PO19+3QR",
+          "google": "https://maps.google.com/maps?q=Fishbourne+Roman+Palace"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (Mar-Oct)",
+      "fees": "Adults \u00a311 \u00b7 Children \u00a36.60",
+      "events": [
+        {
+          "name": "Roman Weekend",
+          "date": "July 2025",
+          "link": "https://www.sussexpast.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "chichester-cathedral",
+      "name": "Chichester Cathedral",
+      "era": "Norman, begun 1076 AD",
+      "badge": "\u26ea",
+      "location": "Chichester, West Sussex",
+      "lat": 50.8365,
+      "lng": -0.7792,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Chichester_Cathedral_from_SW.jpg/640px-Chichester_Cathedral_from_SW.jpg",
+      "tagline": "The only English cathedral visible from the sea. A spire that collapsed in 1861 and was rebuilt.",
+      "description": "Chichester Cathedral was begun in 1076. Its detached bell tower is unique among English cathedrals. In 1861 the spire collapsed without warning and was faithfully rebuilt by Sir George Gilbert Scott.",
+      "keyDates": [
+        {
+          "year": "1076",
+          "event": "Construction begins under Bishop Ralph Luffa"
+        },
+        {
+          "year": "1184",
+          "event": "Damaged by fire and rebuilt"
+        },
+        {
+          "year": "1861",
+          "event": "Spire collapses and is rebuilt by Scott"
+        },
+        {
+          "year": "1966",
+          "event": "Chagall stained glass window installed"
+        }
+      ],
+      "heroFact": "The spire collapsed in dead calm on a February morning in 1861 -- sinking perfectly vertically with no warning at all.",
+      "fullHistory": "Chichester Cathedral was begun by Bishop Ralph de Luffa in 1076. It is the only English cathedral with a detached bell tower, and one of the few visible from the sea.\n\nThe 1861 spire collapse shocked the nation. Scott's faithful rebuilding is a masterpiece of Victorian restoration. Today the cathedral also holds a Marc Chagall window and a John Piper tapestry.",
+      "directions": {
+        "drive": "Chichester city centre. PO19 1PX.",
+        "train": "Chichester station, 10 min walk.",
+        "bus": "Regular from across West Sussex.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Chichester+Cathedral,+PO19+1PX",
+          "google": "https://maps.google.com/maps?q=Chichester+Cathedral"
+        }
+      },
+      "openingHours": "Daily 7:15am-7pm (summer)",
+      "fees": "Free (donations welcome)",
+      "events": [
+        {
+          "name": "Chichester Festivities",
+          "date": "June-July 2025",
+          "link": "https://www.chichestercathedral.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "petworth-house",
+      "name": "Petworth House and Park",
+      "era": "Stuart, rebuilt 1688",
+      "badge": "\ud83e\udd8c",
+      "location": "Petworth, West Sussex",
+      "lat": 50.9699,
+      "lng": -0.6099,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Petworth_House_from_the_north.jpg/640px-Petworth_House_from_the_north.jpg",
+      "tagline": "Turner's favourite subject. 700 acres of deer park designed by Capability Brown.",
+      "description": "Petworth House contains one of the finest art collections in England and sits within a 700-acre deer park by Capability Brown. J.M.W. Turner was a regular guest and produced over 100 works inspired by the extraordinary light across the park.",
+      "keyDates": [
+        {
+          "year": "1688",
+          "event": "Rebuilt by the 6th Duke of Somerset"
+        },
+        {
+          "year": "1750s",
+          "event": "Capability Brown designs the landscape"
+        },
+        {
+          "year": "1800s",
+          "event": "Turner given a studio here"
+        },
+        {
+          "year": "1947",
+          "event": "Given to the National Trust"
+        }
+      ],
+      "heroFact": "Turner produced over 100 sketches and paintings at Petworth. The light across the lake at sunset inspired some of his most revolutionary works.",
+      "fullHistory": "Petworth was rebuilt in 1688 by Charles Seymour, the 6th Duke of Somerset, in French baroque style. Grinling Gibbons carved the interiors.\n\nCapability Brown created the landscape park in the 1750s. Turner's friendship with the 3rd Earl of Egremont gave him a studio and unlimited access. The paintings he made here transformed English landscape art.",
+      "directions": {
+        "drive": "A272 into Petworth. GU28 0AE.",
+        "train": "Pulborough station, 6 miles.",
+        "bus": "Limited from Midhurst.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Petworth+House,+GU28+0AE",
+          "google": "https://maps.google.com/maps?q=Petworth+House"
+        }
+      },
+      "openingHours": "House: Sat-Wed 11am-5pm (Mar-Oct). Park: daily dawn-dusk.",
+      "fees": "Adults \u00a316 \u00b7 Children \u00a38 \u00b7 NT members free",
+      "events": [
+        {
+          "name": "Petworth Park Polo",
+          "date": "June 2025",
+          "link": "https://www.nationaltrust.org.uk/petworth"
+        }
+      ]
+    },
+    {
+      "id": "bramber-castle",
+      "name": "Bramber Castle",
+      "era": "Norman, built 1073 AD",
+      "badge": "\ud83c\udfda",
+      "location": "Bramber, West Sussex",
+      "lat": 50.8827,
+      "lng": -0.3163,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Bramber_Castle_-_geograph.org.uk.jpg/640px-Bramber_Castle_-_geograph.org.uk.jpg",
+      "tagline": "A dramatic Norman tower surrendering slowly to the Sussex countryside.",
+      "description": "Bramber Castle was built in 1073 by William de Braose to control the gap where the River Adur cuts through the South Downs. Only a 22-metre tower fragment survives but it commands views that make the site's strategic importance immediately clear.",
+      "keyDates": [
+        {
+          "year": "1073",
+          "event": "Built by William de Braose"
+        },
+        {
+          "year": "1216",
+          "event": "Damaged in the Barons' War"
+        },
+        {
+          "year": "1643",
+          "event": "Slighted by Parliamentary forces"
+        },
+        {
+          "year": "1966",
+          "event": "Handed to English Heritage"
+        }
+      ],
+      "heroFact": "King John had the de Braose children starved to death at Windsor Castle -- one of the darkest acts of medieval royal cruelty.",
+      "fullHistory": "Bramber Castle was founded in 1073 by William de Braose to command the Adur gap. The de Braose family became one of the most powerful and feared Norman dynasties in England.\n\nTheir conflict with King John ended catastrophically -- Matilda de Braose and her children were imprisoned at Windsor and deliberately starved. The castle was permanently slighted by Parliamentary forces in 1643.",
+      "directions": {
+        "drive": "A283 at Bramber village. BN44 3WE.",
+        "train": "Shoreham-by-Sea, 3 miles.",
+        "bus": "Bus 100 from Brighton or Horsham.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Bramber+Castle,+BN44+3WE",
+          "google": "https://maps.google.com/maps?q=Bramber+Castle"
+        }
+      },
+      "openingHours": "Open access at all times.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "bignor-roman-villa",
+      "name": "Bignor Roman Villa",
+      "era": "Roman, 2nd-4th century AD",
+      "badge": "\ud83c\udfa8",
+      "location": "Bignor, West Sussex",
+      "lat": 50.9052,
+      "lng": -0.5532,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Bignor_Roman_Villa.jpg/640px-Bignor_Roman_Villa.jpg",
+      "tagline": "Roman mosaics so vivid they look freshly laid. Hidden in Sussex for 1,600 years.",
+      "description": "Bignor Roman Villa contains some of the finest Roman mosaics in Britain, including the longest mosaic corridor outside Italy. Its extraordinary floors remained buried until a Sussex farmer struck them with his plough in 1811.",
+      "keyDates": [
+        {
+          "year": "c.190 AD",
+          "event": "First buildings at Bignor"
+        },
+        {
+          "year": "c.300 AD",
+          "event": "Villa reaches greatest size"
+        },
+        {
+          "year": "c.400 AD",
+          "event": "Abandoned as Roman power collapses"
+        },
+        {
+          "year": "1811",
+          "event": "Discovered by farmer George Tupper"
+        }
+      ],
+      "heroFact": "The Ganymede mosaic -- showing a youth carried off by Jupiter's eagle -- is one of the finest Roman mosaics in the world, found under a Sussex field.",
+      "fullHistory": "Bignor grew from a modest 2nd-century farmhouse into one of the grandest rural estates in Roman Britain, covering over 4 acres.\n\nIts mosaic floors survived because the collapsing roof buried them, protecting vivid images of Venus, Ganymede and gladiators. George Tupper's 1811 discovery is one of archaeology's great chance finds.",
+      "directions": {
+        "drive": "A29 north then brown signs to Bignor. RH20 1PH.",
+        "train": "Pulborough station, 6 miles.",
+        "bus": "No direct service. Car recommended.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Bignor+Roman+Villa,+RH20+1PH",
+          "google": "https://maps.google.com/maps?q=Bignor+Roman+Villa"
+        }
+      },
+      "openingHours": "Tue-Sun 10am-5pm (Mar-Oct)",
+      "fees": "Adults \u00a39 \u00b7 Children \u00a34.50",
+      "events": [
+        {
+          "name": "Roman Day at Bignor",
+          "date": "August 2025",
+          "link": "https://www.bignorromanvilla.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "chanctonbury-ring",
+      "name": "Chanctonbury Ring",
+      "era": "Iron Age, c.300 BC",
+      "badge": "\ud83c\udf33",
+      "location": "Washington, West Sussex",
+      "lat": 50.8889,
+      "lng": -0.3875,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Chanctonbury_Ring.jpg/640px-Chanctonbury_Ring.jpg",
+      "tagline": "An Iron Age hillfort crowned with beech trees. The most haunted place in Sussex.",
+      "description": "Chanctonbury Ring is an Iron Age hillfort on the South Downs crowned with a distinctive ring of beech trees planted in 1760. It commands views across the Weald and to the sea.",
+      "keyDates": [
+        {
+          "year": "c.300 BC",
+          "event": "Iron Age earthworks constructed"
+        },
+        {
+          "year": "c.75 AD",
+          "event": "Romano-Celtic temple built within"
+        },
+        {
+          "year": "1760",
+          "event": "Charles Goring plants the beech trees"
+        },
+        {
+          "year": "1987",
+          "event": "Great Storm destroys most trees; replanted"
+        }
+      ],
+      "heroFact": "A teenager named Charles Goring planted the beeches in 1760, climbing the hill regularly to water them. He lived to see them become one of Sussex's great landmarks.",
+      "fullHistory": "Chanctonbury Ring began as an Iron Age hillfort, its ramparts later enclosing a small Romano-Celtic temple during the Roman period.\n\nIn 1760 the young Charles Goring planted beech trees within the ring -- a patient project that took decades to realise. The Great Storm of October 1987 felled most of them overnight. The replanted beeches are slowly regaining the ring's silhouette.",
+      "directions": {
+        "drive": "Park at B2037 near Washington. 45-min walk. RH20 4HU.",
+        "train": "Pulborough station, 6 miles.",
+        "bus": "Bus 1 from Brighton to Washington, then walk.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Chanctonbury+Ring,+West+Sussex",
+          "google": "https://maps.google.com/maps?q=Chanctonbury+Ring"
+        }
+      },
+      "openingHours": "Open access at all times.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "boxgrove-priory",
+      "name": "Boxgrove Priory",
+      "era": "Norman, founded 1117 AD",
+      "badge": "\ud83e\uddb4",
+      "location": "Boxgrove, West Sussex",
+      "lat": 50.8611,
+      "lng": -0.7358,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Boxgrove_Priory.jpg/640px-Boxgrove_Priory.jpg",
+      "tagline": "A beautiful Norman priory -- and where Britain's oldest human was found nearby.",
+      "description": "Boxgrove Priory is one of the most beautiful Norman buildings in Sussex. Just outside the village, a quarry yielded a 500,000-year-old human shin bone -- the oldest human remains ever found in Britain, known as Boxgrove Man.",
+      "keyDates": [
+        {
+          "year": "1117",
+          "event": "Priory founded by Robert de la Haye"
+        },
+        {
+          "year": "1538",
+          "event": "Dissolved by Henry VIII"
+        },
+        {
+          "year": "1993",
+          "event": "Boxgrove Man's tibia found in a quarry"
+        },
+        {
+          "year": "1995",
+          "event": "Teeth from the same individual discovered"
+        }
+      ],
+      "heroFact": "Boxgrove Man is 500,000 years old -- Britain's earliest known human. He was a skilled hunter who made flint tools with remarkable precision.",
+      "fullHistory": "Boxgrove Priory was founded in 1117 as a Benedictine house. Its surviving guest house is one of the finest pieces of Norman architecture in Sussex.\n\nIn 1993 a quarry worker unearthed a tibia of extraordinary age. Boxgrove Man lived on a coastal plain teeming with giant deer and bison, and made flint tools of surprising sophistication.",
+      "directions": {
+        "drive": "A285 north of Chichester. PO18 0ED.",
+        "train": "Barnham station, 4 miles.",
+        "bus": "Limited from Chichester.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Boxgrove+Priory,+PO18+0ED",
+          "google": "https://maps.google.com/maps?q=Boxgrove+Priory"
+        }
+      },
+      "openingHours": "Church open daily. Ruins viewable from outside.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "amberley-castle",
+      "name": "Amberley Castle and Village",
+      "era": "Medieval, 1103 AD",
+      "badge": "\ud83c\udfd4",
+      "location": "Amberley, West Sussex",
+      "lat": 50.9061,
+      "lng": -0.5315,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Amberley_Castle.jpg/640px-Amberley_Castle.jpg",
+      "tagline": "A perfectly preserved medieval castle in a perfectly preserved medieval village.",
+      "description": "Amberley Castle was built for the Bishops of Chichester in 1103. The surrounding village with its thatched cottages and chalk lanes is considered one of the prettiest in Sussex.",
+      "keyDates": [
+        {
+          "year": "1103",
+          "event": "Built for Bishop Ralph Luffa"
+        },
+        {
+          "year": "1380s",
+          "event": "Curtain wall added by Bishop William Rede"
+        },
+        {
+          "year": "1643",
+          "event": "Parliamentary forces occupy the castle"
+        },
+        {
+          "year": "1989",
+          "event": "Converted into a luxury hotel"
+        }
+      ],
+      "heroFact": "The chalk, limestone and sandstone walls are built entirely from materials quarried from the South Downs -- the geology of West Sussex visible in a single building.",
+      "fullHistory": "Amberley Castle was built as a palace for the Bishops of Chichester in 1103. Bishop Rede's fortification of the 1380s -- adding the curtain wall and gatehouse -- was prompted by French coastal raids.\n\nThe castle and village sit at the foot of the South Downs above the Arun flood plain. The chalk paths and flint cottages of the village remain largely unchanged from the medieval period.",
+      "directions": {
+        "drive": "B2139 from Storrington or Arundel. BN18 9LT.",
+        "train": "Amberley station on the Arun Valley line.",
+        "bus": "Limited local services.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Amberley+Castle,+BN18+9LT",
+          "google": "https://maps.google.com/maps?q=Amberley+Castle"
+        }
+      },
+      "openingHours": "Village always accessible. Castle exterior from public footpaths.",
+      "fees": "Free (hotel guests only inside)",
+      "events": []
+    },
+    {
+      "id": "cissbury-ring",
+      "name": "Cissbury Ring",
+      "era": "Neolithic / Iron Age, 4000-250 BC",
+      "badge": "\u26a1",
+      "location": "Findon, West Sussex",
+      "lat": 50.8517,
+      "lng": -0.3802,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cissbury_Ring_from_air.jpg/640px-Cissbury_Ring_from_air.jpg",
+      "tagline": "6,000 years of human activity on one Sussex hilltop. One of England's largest hillforts.",
+      "description": "Cissbury Ring is one of the largest Iron Age hillforts in England, its earthworks enclosing 26 hectares. Beneath the fort, Neolithic flint mines date to 4000 BC -- one of the most continuously occupied prehistoric sites in Britain.",
+      "keyDates": [
+        {
+          "year": "c.4000 BC",
+          "event": "Neolithic flint miners dig shafts up to 12m deep"
+        },
+        {
+          "year": "c.250 BC",
+          "event": "Iron Age earthworks constructed"
+        },
+        {
+          "year": "43 AD",
+          "event": "Brief Roman occupation"
+        },
+        {
+          "year": "1867",
+          "event": "General Pitt Rivers excavates systematically"
+        }
+      ],
+      "heroFact": "Neolithic miners worked by lamplight deep underground at Cissbury, crawling through shafts with antler picks to extract flint -- among the earliest industry in Britain.",
+      "fullHistory": "Cissbury Ring began as a flint mining complex around 4000 BC. Neolithic miners dug up to 200 shafts into the chalk, working underground by lamplight to extract high-quality flint.\n\nAround 250 BC a massive Iron Age hillfort was constructed on the same hill, enclosing 26 hectares. General Pitt Rivers excavated here in 1867, founding modern archaeology.",
+      "directions": {
+        "drive": "Park at Storrington Rise or Findon. 30-min walk. BN14 0RN.",
+        "train": "Worthing station, 4 miles.",
+        "bus": "Bus 1 from Worthing to Findon.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Cissbury+Ring,+West+Sussex",
+          "google": "https://maps.google.com/maps?q=Cissbury+Ring"
+        }
+      },
+      "openingHours": "Open access at all times.",
+      "fees": "Free",
+      "events": []
+    },
+    {
+      "id": "weald-downland-museum",
+      "name": "Weald and Downland Museum",
+      "era": "Medieval to 20th century",
+      "badge": "\ud83c\udfda",
+      "location": "Singleton, West Sussex",
+      "lat": 50.9211,
+      "lng": -0.7542,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Weald_and_Downland_Open_Air_Museum.jpg/640px-Weald_and_Downland_Open_Air_Museum.jpg",
+      "tagline": "Fifty rescued buildings. Seven centuries of Sussex life rebuilt on one hillside.",
+      "description": "The Weald and Downland Museum has rescued over 50 historic buildings from across the South East, dismantled and rebuilt them on a 40-acre site. From a medieval farmstead to a Victorian schoolhouse, it lets visitors walk through seven centuries of everyday life.",
+      "keyDates": [
+        {
+          "year": "1970",
+          "event": "Museum founded to rescue threatened buildings"
+        },
+        {
+          "year": "1971",
+          "event": "Opens to the public"
+        },
+        {
+          "year": "2002",
+          "event": "Award-winning Gridshell building completed"
+        },
+        {
+          "year": "Present",
+          "event": "Over 50 buildings spanning 550 years"
+        }
+      ],
+      "heroFact": "The medieval Bayleaf farmhouse was sawn apart, piece-numbered, transported to Singleton and rebuilt exactly as it stood in 1540.",
+      "fullHistory": "The museum was founded in 1970 to save the vernacular buildings of the South East from demolition. Each building is dismantled, documented and re-erected on the hillside site.\n\nInterpreters in period costume demonstrate crafts and daily life across the centuries. The modern Gridshell building houses the conservation centre where restoration work continues.",
+      "directions": {
+        "drive": "A286 between Chichester and Midhurst. PO18 0EU.",
+        "train": "Chichester station, 7 miles.",
+        "bus": "Bus 60 from Chichester.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Weald+Downland+Museum,+PO18+0EU",
+          "google": "https://maps.google.com/maps?q=Weald+Downland+Museum"
+        }
+      },
+      "openingHours": "Daily 10am-5pm (Mar-Oct), 10am-4pm (Nov-Feb)",
+      "fees": "Adults \u00a316 \u00b7 Children \u00a38.50",
+      "events": [
+        {
+          "name": "Medieval Michaelmas",
+          "date": "September 2025",
+          "link": "https://www.wealddown.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "goodwood-house",
+      "name": "Goodwood House and Estate",
+      "era": "Georgian, rebuilt 1780-1800",
+      "badge": "\ud83c\udfce",
+      "location": "Goodwood, West Sussex",
+      "lat": 50.9016,
+      "lng": -0.7423,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Goodwood_House.jpg/640px-Goodwood_House.jpg",
+      "tagline": "Home of the Dukes of Richmond. Festival of Speed. Glorious Goodwood.",
+      "description": "Goodwood House is the ancestral home of the Dukes of Richmond within a 12,000-acre estate including a famous racecourse, aerodrome and motor circuit. The 1st Duke was the illegitimate son of Charles II.",
+      "keyDates": [
+        {
+          "year": "1697",
+          "event": "1st Duke of Richmond acquires Goodwood"
+        },
+        {
+          "year": "1780-1800",
+          "event": "House rebuilt by James Wyatt"
+        },
+        {
+          "year": "1802",
+          "event": "First Goodwood race meeting"
+        },
+        {
+          "year": "1993",
+          "event": "Festival of Speed begins"
+        }
+      ],
+      "heroFact": "Charles Lennox, 1st Duke of Richmond, was the son of Charles II and his French mistress -- making the Dukes of Richmond direct descendants of the Stuart kings.",
+      "fullHistory": "Goodwood was acquired by Charles Lennox, son of Charles II, in 1697. The 3rd Duke commissioned James Wyatt to rebuild in Portland stone and local flint.\n\nHe also established the racecourse in 1802. The Festival of Speed, begun in 1993 by Lord March, has become one of the world's most celebrated motoring events.",
+      "directions": {
+        "drive": "A285 from Chichester, follow signs. PO18 0PX.",
+        "train": "Chichester station, 5 miles.",
+        "bus": "Limited race day services from Chichester.",
+        "mapsUrl": {
+          "apple": "https://maps.apple.com/?address=Goodwood+House,+PO18+0PX",
+          "google": "https://maps.google.com/maps?q=Goodwood+House"
+        }
+      },
+      "openingHours": "House open selected Sundays and event days.",
+      "fees": "Adults \u00a314 \u00b7 Children \u00a37",
+      "events": [
+        {
+          "name": "Festival of Speed",
+          "date": "June 2025",
+          "link": "https://www.goodwood.com"
+        },
+        {
+          "name": "Glorious Goodwood",
+          "date": "July 2025",
+          "link": "https://www.goodwood.com"
+        }
+      ]
+    }
+  ],
+  "quizzes": {
+    "arundel-castle": [
+      {
+        "q": "Who built Arundel Castle in 1068?",
+        "opts": [
+          "Roger de Montgomery",
+          "William the Conqueror",
+          "William de Braose",
+          "Robert de Mortain"
+        ],
+        "correct": 0,
+        "fact": "Roger de Montgomery, one of William's most trusted companions, built Arundel Castle just two years after the Conquest."
+      },
+      {
+        "q": "Which family has owned Arundel Castle for over 850 years?",
+        "opts": [
+          "The Howards, Dukes of Norfolk",
+          "The Percys, Dukes of Northumberland",
+          "The Stanleys, Earls of Derby",
+          "The Nevilles, Earls of Warwick"
+        ],
+        "correct": 0,
+        "fact": "The Howard family, Dukes of Norfolk, have held Arundel through every period of English history."
+      },
+      {
+        "q": "What religious faith did the Dukes of Norfolk maintain through centuries of persecution?",
+        "opts": [
+          "Roman Catholic",
+          "Anglican",
+          "Quaker",
+          "Methodist"
+        ],
+        "correct": 0,
+        "fact": "The Howards remained openly Catholic through the Reformation and Elizabethan persecutions at immense personal cost."
+      },
+      {
+        "q": "What happened to Arundel Castle during the Civil War?",
+        "opts": [
+          "It was besieged and damaged",
+          "It was burned to the ground",
+          "It surrendered without fighting",
+          "It was used as a Parliament headquarters"
+        ],
+        "correct": 0,
+        "fact": "Parliamentary forces besieged Arundel in 1643. The castle suffered significant damage before the garrison surrendered."
+      }
+    ],
+    "fishbourne-roman-palace": [
+      {
+        "q": "When was Fishbourne Roman Palace discovered?",
+        "opts": [
+          "1960",
+          "1840",
+          "1900",
+          "2001"
+        ],
+        "correct": 0,
+        "fact": "Fishbourne was completely unknown until 1960, when a workman digging a water main struck a mosaic floor."
+      },
+      {
+        "q": "Who probably lived at Fishbourne Palace?",
+        "opts": [
+          "Togidubnus, a pro-Roman British king",
+          "Julius Caesar",
+          "Emperor Claudius",
+          "Governor Agricola"
+        ],
+        "correct": 0,
+        "fact": "The palace is believed to have been built for Togidubnus, a client king who cooperated with Rome."
+      },
+      {
+        "q": "What makes Fishbourne unique in Britain?",
+        "opts": [
+          "It is the largest Roman building found north of the Alps",
+          "It has the oldest mosaics in Europe",
+          "It was the seat of the Roman Governor",
+          "It has a Roman garden still growing"
+        ],
+        "correct": 0,
+        "fact": "Fishbourne is the largest Roman residential building ever found north of the Alps, covering 2.5 acres."
+      },
+      {
+        "q": "What destroyed Fishbourne Palace?",
+        "opts": [
+          "Fire",
+          "Flooding",
+          "A Saxon raid",
+          "Deliberate demolition"
+        ],
+        "correct": 0,
+        "fact": "The palace was destroyed by fire in the late 3rd century -- which preserved its mosaic floors under the debris."
+      }
+    ],
+    "chichester-cathedral": [
+      {
+        "q": "What is unique about Chichester Cathedral?",
+        "opts": [
+          "It has a detached bell tower",
+          "It is the oldest cathedral",
+          "It was built entirely of flint",
+          "It has two equal spires"
+        ],
+        "correct": 0,
+        "fact": "Chichester is the only English medieval cathedral with a detached bell tower."
+      },
+      {
+        "q": "What happened to the spire in 1861?",
+        "opts": [
+          "It collapsed vertically with no warning",
+          "It was struck by lightning",
+          "It was deliberately demolished",
+          "It was blown off in a gale"
+        ],
+        "correct": 0,
+        "fact": "The spire collapsed on a calm February morning, sinking perfectly vertically with no warning."
+      },
+      {
+        "q": "Which artist's window was installed in 1966?",
+        "opts": [
+          "Marc Chagall",
+          "Henri Matisse",
+          "Pablo Picasso",
+          "David Hockney"
+        ],
+        "correct": 0,
+        "fact": "Marc Chagall's stained glass window, depicting Psalm 150, was installed in 1966."
+      },
+      {
+        "q": "What year was Chichester Cathedral begun?",
+        "opts": [
+          "1076",
+          "1066",
+          "1100",
+          "1189"
+        ],
+        "correct": 0,
+        "fact": "Construction began in 1076 under Bishop Ralph de Luffa, just a decade after the Norman Conquest."
+      }
+    ],
+    "petworth-house": [
+      {
+        "q": "Which famous artist was a regular guest at Petworth?",
+        "opts": [
+          "J.M.W. Turner",
+          "John Constable",
+          "Thomas Gainsborough",
+          "William Hogarth"
+        ],
+        "correct": 0,
+        "fact": "Turner was given a studio at Petworth and produced over 100 works inspired by the house and park."
+      },
+      {
+        "q": "Who designed Petworth's landscape park?",
+        "opts": [
+          "Capability Brown",
+          "Humphry Repton",
+          "William Kent",
+          "John Nash"
+        ],
+        "correct": 0,
+        "fact": "Lancelot 'Capability' Brown transformed the grounds in the 1750s."
+      },
+      {
+        "q": "Who rebuilt Petworth House in 1688?",
+        "opts": [
+          "The 6th Duke of Somerset",
+          "The 3rd Earl of Egremont",
+          "The 1st Duke of Norfolk",
+          "The 4th Duke of Richmond"
+        ],
+        "correct": 0,
+        "fact": "Charles Seymour, the 6th Duke of Somerset, rebuilt Petworth in French baroque style in 1688."
+      },
+      {
+        "q": "What animals roam Petworth's 700-acre park today?",
+        "opts": [
+          "Fallow deer",
+          "Red deer",
+          "Wild ponies",
+          "Highland cattle"
+        ],
+        "correct": 0,
+        "fact": "Petworth's park still holds a large herd of fallow deer, visible from the windows."
+      }
+    ],
+    "bramber-castle": [
+      {
+        "q": "Who built Bramber Castle in 1073?",
+        "opts": [
+          "William de Braose",
+          "Roger de Montgomery",
+          "William de Warenne",
+          "Hugh de Mortimer"
+        ],
+        "correct": 0,
+        "fact": "William de Braose built Bramber Castle to control the Adur gap in the South Downs."
+      },
+      {
+        "q": "What terrible fate did King John inflict on the de Braose family?",
+        "opts": [
+          "He had their children starved to death",
+          "He seized their castle and burned it",
+          "He exiled the family to France",
+          "He imprisoned the duke in the Tower"
+        ],
+        "correct": 0,
+        "fact": "John had Matilda de Braose and her children imprisoned at Windsor Castle and deliberately starved to death in 1210."
+      },
+      {
+        "q": "Why did Parliament damage Bramber Castle in 1643?",
+        "opts": [
+          "To prevent future military use",
+          "During an attack on the garrison",
+          "To salvage building materials",
+          "As punishment for rebellion"
+        ],
+        "correct": 0,
+        "fact": "Parliament 'slighted' Bramber -- deliberately demolishing parts -- to prevent it being used as a Royalist stronghold."
+      },
+      {
+        "q": "What is the most dramatic thing about the surviving tower?",
+        "opts": [
+          "It leans at an angle",
+          "It is completely hollow",
+          "It still has its original roof",
+          "It stands 40 metres tall"
+        ],
+        "correct": 0,
+        "fact": "The surviving 22-metre tower fragment leans dramatically, a haunting reminder of the castle's former scale."
+      }
+    ],
+    "bignor-roman-villa": [
+      {
+        "q": "When was Bignor Roman Villa discovered?",
+        "opts": [
+          "1811",
+          "1960",
+          "1750",
+          "1890"
+        ],
+        "correct": 0,
+        "fact": "George Tupper discovered the villa in 1811 when his plough struck the edge of a mosaic floor."
+      },
+      {
+        "q": "What is depicted in Bignor's most famous mosaic?",
+        "opts": [
+          "Ganymede carried by Jupiter's eagle",
+          "The god Neptune",
+          "A gladiatorial combat",
+          "Emperor Hadrian"
+        ],
+        "correct": 0,
+        "fact": "The Ganymede mosaic shows the youth being carried to Olympus by Jupiter in the form of an eagle."
+      },
+      {
+        "q": "What makes Bignor's corridor remarkable?",
+        "opts": [
+          "It is the longest mosaic corridor outside Italy",
+          "It has the oldest intact Roman floor in Britain",
+          "It is the widest Roman corridor found",
+          "It has original painted walls still intact"
+        ],
+        "correct": 0,
+        "fact": "Bignor's mosaic corridor, at 24 metres, is the longest Roman mosaic corridor outside Italy."
+      },
+      {
+        "q": "Why did Bignor's mosaics survive so well?",
+        "opts": [
+          "The collapsing roof buried and protected them",
+          "They were sealed under a later building",
+          "The chalk soil preserved them",
+          "They were deliberately covered over"
+        ],
+        "correct": 0,
+        "fact": "When the villa fell into ruin, its roof collapsed onto the floors, burying and protecting the mosaics for 1,600 years."
+      }
+    ],
+    "chanctonbury-ring": [
+      {
+        "q": "Who planted Chanctonbury's famous beech trees in 1760?",
+        "opts": [
+          "Charles Goring",
+          "The Earl of Egremont",
+          "A farmer named Tupper",
+          "The Bishop of Chichester"
+        ],
+        "correct": 0,
+        "fact": "The teenage Charles Goring planted the beeches in 1760, climbing the hill to water them as they grew."
+      },
+      {
+        "q": "What was Chanctonbury Ring first built as?",
+        "opts": [
+          "An Iron Age hillfort",
+          "A Roman signal station",
+          "A Saxon watchtower",
+          "A Bronze Age burial mound"
+        ],
+        "correct": 0,
+        "fact": "Chanctonbury began as an Iron Age hillfort, its earthwork ramparts constructed around 300 BC."
+      },
+      {
+        "q": "What additional structure sits within the earthworks?",
+        "opts": [
+          "A Romano-Celtic temple",
+          "A Saxon chapel",
+          "A medieval hermitage",
+          "A Bronze Age stone circle"
+        ],
+        "correct": 0,
+        "fact": "A small Romano-Celtic temple was built within the Iron Age earthworks during the Roman period."
+      },
+      {
+        "q": "What happened in October 1987?",
+        "opts": [
+          "The Great Storm destroyed most of the trees",
+          "They were felled for safety",
+          "Disease killed them",
+          "They were burned in a wildfire"
+        ],
+        "correct": 0,
+        "fact": "The Great Storm of October 1987 destroyed the majority of Chanctonbury's beeches overnight."
+      }
+    ],
+    "boxgrove-priory": [
+      {
+        "q": "How old is Boxgrove Man?",
+        "opts": [
+          "500,000 years",
+          "100,000 years",
+          "250,000 years",
+          "750,000 years"
+        ],
+        "correct": 0,
+        "fact": "Boxgrove Man's tibia, found in 1993, is approximately 500,000 years old -- the oldest human remains in Britain."
+      },
+      {
+        "q": "What tools did Boxgrove Man make?",
+        "opts": [
+          "Precisely knapped flint tools",
+          "Bronze weapons",
+          "Bone spears",
+          "Wooden clubs"
+        ],
+        "correct": 0,
+        "fact": "Flint tools of remarkable precision were found at Boxgrove, showing these early humans were skilled craftspeople."
+      },
+      {
+        "q": "When was Boxgrove Priory founded?",
+        "opts": [
+          "1117",
+          "1066",
+          "1189",
+          "1350"
+        ],
+        "correct": 0,
+        "fact": "Boxgrove Priory was founded in 1117 as a Benedictine monastery by Robert de la Haye."
+      },
+      {
+        "q": "What happened to Boxgrove Priory in 1538?",
+        "opts": [
+          "Dissolved by Henry VIII, partly demolished",
+          "Burned in a French raid",
+          "Abandoned due to plague",
+          "Converted to a hospital"
+        ],
+        "correct": 0,
+        "fact": "Henry VIII dissolved Boxgrove in 1538. Parts were demolished, though the priory church survived."
+      }
+    ],
+    "amberley-castle": [
+      {
+        "q": "Who built Amberley Castle in 1103?",
+        "opts": [
+          "Bishop Ralph Luffa of Chichester",
+          "The Duke of Norfolk",
+          "William de Braose",
+          "King Henry I"
+        ],
+        "correct": 0,
+        "fact": "Amberley was built in 1103 by Bishop Ralph Luffa -- the same bishop who began Chichester Cathedral."
+      },
+      {
+        "q": "Why were the curtain walls added in the 1380s?",
+        "opts": [
+          "To defend against French coastal raids",
+          "To impress a royal visitor",
+          "To imprison political enemies",
+          "To expand the living quarters"
+        ],
+        "correct": 0,
+        "fact": "Bishop William Rede added the curtain wall and gatehouse following French raids on the Sussex coast."
+      },
+      {
+        "q": "What material are Amberley's walls built from?",
+        "opts": [
+          "Chalk, limestone and local sandstone",
+          "Flint and brick",
+          "Portland stone",
+          "Kentish ragstone"
+        ],
+        "correct": 0,
+        "fact": "Amberley's walls are built from chalk, limestone and ironstone -- the local geology of the South Downs made visible."
+      },
+      {
+        "q": "What does Amberley castle overlook?",
+        "opts": [
+          "The Amberley Wild Brooks wetlands",
+          "The English Channel",
+          "The Weald forest",
+          "The South Downs ridge"
+        ],
+        "correct": 0,
+        "fact": "Amberley sits above the Arun flood plain, overlooking the Wild Brooks -- a rich wetland nature reserve."
+      }
+    ],
+    "cissbury-ring": [
+      {
+        "q": "How old are the Neolithic flint mines at Cissbury?",
+        "opts": [
+          "6,000 years",
+          "2,500 years",
+          "4,000 years",
+          "10,000 years"
+        ],
+        "correct": 0,
+        "fact": "The Cissbury flint mines date from around 4000 BC -- among the oldest industrial sites in Britain."
+      },
+      {
+        "q": "What tool did Neolithic miners use to dig the shafts?",
+        "opts": [
+          "Antler picks",
+          "Iron chisels",
+          "Wooden spades",
+          "Flint hammers"
+        ],
+        "correct": 0,
+        "fact": "Neolithic miners used picks made from red deer antlers to excavate shafts up to 12 metres deep."
+      },
+      {
+        "q": "How large is the Iron Age hillfort at Cissbury?",
+        "opts": [
+          "26 hectares",
+          "5 hectares",
+          "50 hectares",
+          "15 hectares"
+        ],
+        "correct": 0,
+        "fact": "Cissbury Ring encloses 26 hectares -- one of the largest Iron Age hillforts in England."
+      },
+      {
+        "q": "Who excavated Cissbury Ring scientifically in 1867?",
+        "opts": [
+          "General Pitt Rivers",
+          "Sir Mortimer Wheeler",
+          "William Stukeley",
+          "Thomas Hardy"
+        ],
+        "correct": 0,
+        "fact": "General Pitt Rivers excavated Cissbury in 1867, establishing recording methods that founded modern archaeology."
+      }
+    ],
+    "weald-downland-museum": [
+      {
+        "q": "When was the Weald and Downland Museum founded?",
+        "opts": [
+          "1970",
+          "1945",
+          "1985",
+          "1920"
+        ],
+        "correct": 0,
+        "fact": "The museum was founded in 1970 to save vernacular buildings threatened by demolition."
+      },
+      {
+        "q": "How many rescued buildings does the museum hold?",
+        "opts": [
+          "Over 50",
+          "Around 20",
+          "Exactly 30",
+          "More than 100"
+        ],
+        "correct": 0,
+        "fact": "The museum has rescued and re-erected over 50 historic buildings spanning seven centuries."
+      },
+      {
+        "q": "What happened to the Bayleaf farmhouse?",
+        "opts": [
+          "It was dismantled piece by piece and rebuilt at Singleton",
+          "It was moved whole on a lorry",
+          "It was a purpose-built replica",
+          "It was found already at the museum site"
+        ],
+        "correct": 0,
+        "fact": "The medieval Bayleaf farmhouse was carefully dismantled, piece-numbered, transported and rebuilt exactly as it stood."
+      },
+      {
+        "q": "What is the Gridshell building?",
+        "opts": [
+          "An award-winning modern conservation workshop",
+          "A Victorian schoolhouse replica",
+          "A reconstructed Roman barn",
+          "A medieval great hall"
+        ],
+        "correct": 0,
+        "fact": "The Gridshell, completed in 2002, is a modern building whose innovative timber shell structure won multiple architectural awards."
+      }
+    ],
+    "goodwood-house": [
+      {
+        "q": "Who was the 1st Duke of Richmond?",
+        "opts": [
+          "The illegitimate son of King Charles II",
+          "A general who fought at Waterloo",
+          "A Tudor merchant prince",
+          "A Norman baron"
+        ],
+        "correct": 0,
+        "fact": "Charles Lennox, 1st Duke of Richmond, was the son of Charles II and his French mistress Louise de Kerouaille."
+      },
+      {
+        "q": "When was the first Goodwood race meeting?",
+        "opts": [
+          "1802",
+          "1750",
+          "1870",
+          "1900"
+        ],
+        "correct": 0,
+        "fact": "The 3rd Duke of Richmond established the Goodwood racecourse in 1802, making it one of the oldest in Britain."
+      },
+      {
+        "q": "Who designed the current Goodwood House?",
+        "opts": [
+          "James Wyatt",
+          "Christopher Wren",
+          "Capability Brown",
+          "Inigo Jones"
+        ],
+        "correct": 0,
+        "fact": "James Wyatt designed the current house for the 3rd Duke between 1780 and 1800 in flint and Portland stone."
+      },
+      {
+        "q": "What modern event made Goodwood internationally famous?",
+        "opts": [
+          "The Festival of Speed",
+          "The British Grand Prix",
+          "The Goodwood Revival",
+          "The Tour de France prologue"
+        ],
+        "correct": 0,
+        "fact": "The Festival of Speed, begun in 1993 by Lord March, is now one of the world's most celebrated motoring events."
+      }
+    ]
+  },
+  "wordSearches": {
+    "arundel-castle": {
+      "words": [
+        "NORFOLK",
+        "HOWARD",
+        "CASTLE",
+        "MOTTE",
+        "CATHOLIC"
+      ],
+      "clues": [
+        "Ducal title at Arundel",
+        "Family who own it for 850 years",
+        "Type of building",
+        "The earthen mound beneath",
+        "The faith the family defended"
+      ]
+    },
+    "fishbourne-roman-palace": {
+      "words": [
+        "MOSAIC",
+        "PALACE",
+        "TOGIDUBNUS",
+        "ROMAN",
+        "GARDEN"
+      ],
+      "clues": [
+        "Decorative floor art",
+        "Type of building",
+        "Probable owner",
+        "Who built it",
+        "Feature surrounding the building"
+      ]
+    },
+    "chichester-cathedral": {
+      "words": [
+        "SPIRE",
+        "BISHOP",
+        "CHAGALL",
+        "TOWER",
+        "NAVE"
+      ],
+      "clues": [
+        "Collapsed in 1861",
+        "Who the cathedral serves",
+        "Artist with a window here",
+        "Unique detached structure",
+        "Central body of the church"
+      ]
+    },
+    "petworth-house": {
+      "words": [
+        "TURNER",
+        "DEER",
+        "BROWN",
+        "EGREMONT",
+        "PARK"
+      ],
+      "clues": [
+        "Artist who painted here",
+        "Animals in the grounds",
+        "Landscape designer",
+        "Patron who gave Turner a studio",
+        "The 700-acre estate"
+      ]
+    },
+    "bramber-castle": {
+      "words": [
+        "BRAOSE",
+        "ADUR",
+        "TOWER",
+        "SLIGHTED",
+        "JOHN"
+      ],
+      "clues": [
+        "Family who built it",
+        "River it controlled",
+        "Surviving fragment",
+        "What Parliament did to it",
+        "King who persecuted the owners"
+      ]
+    },
+    "bignor-roman-villa": {
+      "words": [
+        "MOSAIC",
+        "GANYMEDE",
+        "VENUS",
+        "TUPPER",
+        "VILLA"
+      ],
+      "clues": [
+        "The art form preserved",
+        "Mythical figure in the floors",
+        "Goddess depicted",
+        "Farmer who found it",
+        "Type of Roman building"
+      ]
+    },
+    "chanctonbury-ring": {
+      "words": [
+        "BEECH",
+        "GORING",
+        "IRON",
+        "TEMPLE",
+        "STORM"
+      ],
+      "clues": [
+        "Tree species in the ring",
+        "Family who planted them",
+        "Age of the earthworks",
+        "Roman structure inside",
+        "1987 disaster"
+      ]
+    },
+    "boxgrove-priory": {
+      "words": [
+        "TIBIA",
+        "FLINT",
+        "ANCIENT",
+        "PRIORY",
+        "HUNTER"
+      ],
+      "clues": [
+        "Bone found in 1993",
+        "Tool material made here",
+        "Age of Boxgrove Man",
+        "Norman building in the village",
+        "What Boxgrove Man was"
+      ]
+    },
+    "amberley-castle": {
+      "words": [
+        "CHALK",
+        "BISHOP",
+        "CURTAIN",
+        "ARUN",
+        "REDE"
+      ],
+      "clues": [
+        "Stone in the walls",
+        "Who built the castle",
+        "Defensive wall type",
+        "The river below",
+        "Bishop who fortified it"
+      ]
+    },
+    "cissbury-ring": {
+      "words": [
+        "FLINT",
+        "ANTLER",
+        "SHAFT",
+        "HILLFORT",
+        "NEOLITHIC"
+      ],
+      "clues": [
+        "Material mined here",
+        "Tool used underground",
+        "What miners dug",
+        "Type of Iron Age monument",
+        "Stone Age period"
+      ]
+    },
+    "weald-downland-museum": {
+      "words": [
+        "TIMBER",
+        "BAYLEAF",
+        "CRAFT",
+        "RESCUE",
+        "MUSEUM"
+      ],
+      "clues": [
+        "Main building material",
+        "Famous farmhouse here",
+        "Traditional skills shown",
+        "What it does for old buildings",
+        "What type of place it is"
+      ]
+    },
+    "goodwood-house": {
+      "words": [
+        "RICHMOND",
+        "RACING",
+        "SPEED",
+        "WYATT",
+        "LENNOX"
+      ],
+      "clues": [
+        "Ducal title at Goodwood",
+        "Sport here since 1802",
+        "What the festival celebrates",
+        "Architect who designed house",
+        "The family surname"
+      ]
+    }
+  }
+}
